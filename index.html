@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ski Resort Tracker</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+body { background: #0f172a; color: #f8fafc; display: flex; flex-direction: column; height: 100vh; }
+header {
+padding: 14px 20px; background: #1e293b; border-bottom: 1px solid #334155;
+display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+}
+.stats { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+.stat-box { background: #0f172a; padding: 8px 14px; border-radius: 8px; border: 1px solid #334155; }
+.stat-box span { font-size: 1.15rem; font-weight: 700; color: #22c55e; }
+.controls { display: flex; gap: 10px; align-items: center; }
+input, select {
+background: #0f172a; color: #f8fafc; border: 1px solid #475569;
+padding: 8px 12px; border-radius: 6px; font-size: 0.9rem;
+}
+#map { flex: 1; width: 100%; min-height: 55vh; }
+.table-wrap { max-height: 30vh; overflow-y: auto; background: #1e293b; border-top: 1px solid #334155; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { padding: 10px 16px; text-align: left; border-bottom: 1px solid #334155; }
+th { background: #0f172a; position: sticky; top: 0; color: #94a3b8; }
+tr:hover { background: #273549; cursor: pointer; }
+.badge-visited { background: #166534; color: #bbf7d0; padding: 2px 8px; border-radius: 999px; font-size: 0.78rem; }
+.badge-unvisited { background: #7f1d1d; color: #fecaca; padding: 2px 8px; border-radius: 999px; font-size: 0.78rem; }
+</style>
+</head>
+<body>
+
+<header>
+<div><h1 style="font-size: 1.2rem;">Ski Resort Progress Map</h1></div>
+<div class="stats">
+<div class="stat-box">US Progress: <span id="us-count">Loading...</span></div>
+<div class="stat-box">Total Visited: <span id="total-count">0</span></div>
+<div class="stat-box">Total Days: <span id="days-count">0</span></div>
+</div>
+<div class="controls">
+<input type="text" id="search" placeholder="Search resort or state..." />
+<select id="filter">
+<option value="all">Show All</option>
+<option value="visited">Visited Only</option>
+<option value="unvisited">Unvisited Only</option>
+</select>
+</div>
+</header>
+
+<div id="map"></div>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Resort Name</th>
+<th>State</th>
+<th>Days Ridden</th>
+</tr>
+</thead>
+<tbody id="resort-table"></tbody>
+</table>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
+<script>
+let resorts = [];
+const map = L.map("map").setView([40.5, -98.0], 4);
+L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+attribution: '&copy; OpenStreetMap &copy; CARTO'
+}).addTo(map);
+
+const markerLayer = L.layerGroup().addTo(map);
+
+Papa.parse("resorts.csv", {
+download: true,
+header: true,
+skipEmptyLines: true,
+complete: function(results) {
+resorts = results.data
+.filter(r => r.lat && r.lng)
+.map(r => ({
+name: r.name.trim(),
+state: (r.state || "").trim(),
+lat: parseFloat(r.lat),
+lng: parseFloat(r.lng),
+visited: String(r.visited).trim().toLowerCase() === "true",
+days: parseInt(r.days, 10) || 0
+}));
+updateStats();
+render();
+}
+});
+
+function updateStats() {
+const visitedAll = resorts.filter(r => r.visited);
+const totalUS = resorts.filter(r => r.state !== "ON").length || 500;
+const visitedUS = visitedAll.filter(r => r.state !== "ON").length;
+const totalDays = visitedAll.reduce((sum, r) => sum + r.days, 0);
+const pct = ((visitedUS / totalUS) * 100).toFixed(1);
+
+document.getElementById("us-count").textContent = `${visitedUS} / ${totalUS} (${pct}%)`;
+document.getElementById("total-count").textContent = visitedAll.length;
+document.getElementById("days-count").textContent = totalDays;
+}
+
+function render() {
+const query = document.getElementById("search").value.toLowerCase();
+const filter = document.getElementById("filter").value;
+const tbody = document.getElementById("resort-table");
+
+markerLayer.clearLayers();
+tbody.innerHTML = "";
+
+resorts
+.filter(r => {
+const matchesText = r.name.toLowerCase().includes(query) || r.state.toLowerCase().includes(query);
+const matchesFilter = filter === "all" || (filter === "visited" && r.visited) || (filter === "unvisited" && !r.visited);
+return matchesText && matchesFilter;
+})
+.forEach(r => {
+const marker = L.circleMarker([r.lat, r.lng], {
+radius: r.visited ? 8 : 5,
+fillColor: r.visited ? "#22c55e" : "#ef4444",
+color: "#0f172a",
+weight: 1.5,
+fillOpacity: r.visited ? 0.95 : 0.65
+}).bindPopup(`
+<strong>${r.name}</strong> (${r.state})<br/>
+${r.visited ? `Visited (${r.days} ${r.days === 1 ? "day" : "days"})` : "Not visited yet"}
+`);
+
+marker.addTo(markerLayer);
+
+const tr = document.createElement("tr");
+tr.innerHTML = `
+<td><span class="${r.visited ? "badge-visited" : "badge-unvisited"}">${r.visited ? "Visited" : "Unvisited"}</span></td>
+<td><strong>${r.name}</strong></td>
+<td>${r.state}</td>
+<td>${r.days}</td>
+`;
+tr.onclick = () => {
+map.setView([r.lat, r.lng], 9);
+marker.openPopup();
+};
+tbody.appendChild(tr);
+});
+}
+
+document.getElementById("search").addEventListener("input", render);
+document.getElementById("filter").addEventListener("change", render);
+</script>
+</body>
+</html>

@@ -1,0 +1,508 @@
+name,state,lat,lng,visited,days
+"Big Moose Mountain Ski Area, ME",ME,45.49915,-69.70622,FALSE,0
+"Hunter Mountain, NY",NY,42.2035,-74.2276,FALSE,0
+"Saddleback Mountain, ME",ME,44.9429,-70.5247,FALSE,0
+"Cranor Hill Municipal Ski Hill, CO",CO,38.58495,-106.89598,FALSE,0
+"Bousquet Mountain, MA",MA,42.415,-73.27964,FALSE,0
+"Aspen Highlands, CO",CO,39.15136,-106.86618,FALSE,0
+"Mont du Lac, WI",WI,46.65007,-92.28411,FALSE,0
+"Hidden Valley Resort, PA",PA,40.05892,-79.25252,FALSE,0
+"Wolf Creek Ski Area, CO",CO,37.46296,-106.78625,FALSE,0
+"Sierra-at-Tahoe Ski Resort, CA",CA,38.7963,-120.0746,FALSE,0
+"Middlebury College Snow Bowl, VT",VT,43.93265,-72.95558,FALSE,0
+"Hidden Valley, MO",MO,38.53656,-90.6535,FALSE,0
+"Chestnut Mountain Resort, IL",IL,42.31781,-90.39793,TRUE,2
+"Tamarack Resort, ID",ID,44.68307,-116.14055,TRUE,1
+"Holiday Valley, NY",NY,42.25749,-78.6767,FALSE,0
+"Quarry Road Trails, ME",ME,44.5836,-69.65694,FALSE,0
+"Blacktail Mountain Ski Area, MT",MT,48.02288,-114.37408,FALSE,0
+"Summit Mountain, MI",MI,44.94717,-85.18742,FALSE,0
+"Copper Mountain, CO",CO,39.47859,-106.16511,FALSE,0
+"Ober Mountain, TN",TN,35.70167,-83.56026,FALSE,0
+"Hermon Mountain, ME",ME,44.7797,-68.96002,FALSE,0
+"Cranmore Mountain Resort, NH",NH,44.05877,-71.09921,FALSE,0
+"Wildcat Mountain, NH",NH,44.25798,-71.23153,FALSE,0
+"Antelope Butte, WY",WY,44.60498,-107.51217,FALSE,0
+"Snobowl Bike and Ski area, NV",NV,40.90833,-115.85781,FALSE,0
+"Spruce Mountain Ski Slope, ME",ME,44.47733,-70.20528,FALSE,0
+"Schweitzer Mountain Resort, ID",ID,48.37882,-116.61502,FALSE,0
+"Birch Hill Ski and Snowboard Area, AK",AK,64.8616,-147.62459,FALSE,0
+"Skytop’s Ski Hill, PA",PA,41.23997,-75.23516,FALSE,0
+"Pomerelle Mountain Resort, ID",ID,42.31398,-113.61339,TRUE,2
+"Saw Creek Estates Ski Area, PA",PA,41.12679,-75.0503,FALSE,0
+"Stowe Mountain Resort, VT",VT,44.52963,-72.79086,FALSE,0
+"Mt. McSauba, MI",MI,45.33489,-85.24621,FALSE,0
+"Bolton Valley Resort, VT",VT,44.39589,-72.85353,FALSE,0
+"Montana Snowbowl, MT",MT,47.02147,-114.00395,TRUE,2
+"Mountain Creek, NJ",NJ,41.17811,-74.51618,FALSE,0
+"Buffalo Ski Club, NY",NY,42.6773,-78.69603,FALSE,0
+"Steamboat Ski Resort, CO",CO,40.45649,-106.7628,FALSE,0
+"Wild Mountain, MN",MN,45.488,-92.70904,FALSE,0
+"Sun Valley - Dollar Mountain, ID",ID,43.68219,-114.34338,FALSE,0
+"Loveland Basin Ski Area, CO",CO,39.67847,-105.91046,TRUE,4
+"Arapahoe Basin, CO",CO,39.6287,-105.87581,TRUE,1
+"Villa Olivia, IL",IL,42.0128,-88.22103,FALSE,0
+"Eldora, CO",CO,39.9406,-105.59586,FALSE,0
+"Powderhouse Hill Ski Area, ME",ME,43.23615,-70.8022,FALSE,0
+"Sapphire Valley Ski Resort, NC",NC,35.12313,-83.05936,FALSE,0
+"Alpine Valley, OH",OH,41.52839,-81.26112,FALSE,0
+"Mt. Holly Ski & Snowboard Resort, MI",MI,42.82923,-83.56491,FALSE,0
+"Camden Snow Bowl, ME",ME,44.21363,-69.14031,FALSE,0
+"Hard'Ack Ski Area, VT",VT,44.81586,-73.06709,FALSE,0
+"Mount Peter, NY",NY,41.24675,-74.29346,FALSE,0
+"Gladstone Ski Hill, MI",MI,45.86057,-87.03647,FALSE,0
+"Cottonwood Butte Ski Hill, ID",ID,46.07326,-116.45754,FALSE,0
+"Canaan Valley Ski Resort, WV",WV,39.00531,-79.43762,FALSE,0
+"Cascade Mountain, WI",WI,43.49933,-89.51396,FALSE,0
+"The Homestead Ski Area, VA",VA,37.99495,-79.81926,FALSE,0
+"Magic Mountain Resort, ID",ID,42.18644,-114.28687,FALSE,0
+"Rotarun Ski Area, ID",ID,43.49481,-114.36542,FALSE,0
+"Plymouth Notch, VT",VT,43.53081,-72.75056,FALSE,0
+"Mount Eyak Ski Area, AK",AK,60.55198,-145.74051,FALSE,0
+"Eaglecrest Ski Area, AK",AK,58.26754,-134.51101,FALSE,0
+"Chipmunk Ski Hill, ID",ID,44.46931,-114.32176,FALSE,0
+"Arctic Valley Ski Area, AK",AK,61.24635,-149.52294,FALSE,0
+"Aspen Mountain, CO",CO,39.16622,-106.82014,FALSE,0
+"Alpental, WA",WA,47.43991,-121.43473,FALSE,0
+"Jackson Hole Mountain Resort, WY",WY,43.59596,-110.84706,FALSE,0
+"Blackhawk Ski Club, WI",WI,43.08477,-89.56861,FALSE,0
+"Mad River Mountain, OH",OH,40.31607,-83.67553,FALSE,0
+"Bear Creek Mountain Resort Ski Slopes, PA",PA,40.47495,-75.62977,FALSE,0
+"Titus Mountain, NY",NY,44.75407,-74.24,FALSE,0
+"Great Divide Ski Area, MT",MT,46.75173,-112.32478,TRUE,1
+"Alta Ski Area, UT",UT,40.5815,-111.62292,FALSE,0
+"Ski Quechee, VT",VT,43.65978,-72.4455,FALSE,0
+"Angel Fire Resort, NM",NM,36.37989,-105.24362,FALSE,0
+"Shawnee Mountain, PA",PA,41.03589,-75.07907,FALSE,0
+"McCauley Mountain Ski Area, NY",NY,43.69567,-74.96178,FALSE,0
+"Labrador Mountain, NY",NY,42.73966,-76.03553,FALSE,0
+"Pine Knob Ski & Snowboard Resort, MI",MI,42.74389,-83.36613,FALSE,0
+"Afton Alps, MN",MN,44.85388,-92.78558,FALSE,0
+"Andes Tower Hills, MN",MN,45.8512,-95.62063,FALSE,0
+"Park City Mountain Resort, UT",UT,40.65339,-111.55393,FALSE,0
+"Black Mountain of Maine, ME",ME,44.57973,-70.6215,FALSE,0
+"Christmas Mountain, WI",WI,43.60708,-89.86279,FALSE,0
+"Heavenly Mountain Resort, NV",CA,38.93386,-119.90748,FALSE,0
+"Snow Snake Ski Resort, MI",MI,43.95855,-84.7825,FALSE,0
+"Dry Hill Ski Area, NY",NY,43.92974,-75.90187,FALSE,0
+"Sleeping Giant Winter Sports Area, WY",WY,44.49001,-109.94401,FALSE,0
+"Kelly Canyon Ski Resort, ID",ID,43.63947,-111.62327,TRUE,1
+"Ausblick Ski Hill, WI",WI,43.13385,-88.2666,FALSE,0
+"Crotched Mountain Ski & Ride, NH",NH,43.00768,-71.87829,FALSE,0
+"Northeast Slopes, VT",VT,44.07113,-72.25277,FALSE,0
+"Snowbasin Resort, UT",UT,41.19932,-111.86262,FALSE,0
+"Huff Hills Ski Resort, ND",ND,46.62517,-100.7263,FALSE,0
+"Cherry Peak Ski Area, UT",UT,41.92197,-111.75449,FALSE,0
+"Four Lakes Village, IL",IL,41.78067,-88.08376,FALSE,0
+"Lost Trail, ID",MT,45.69703,-113.9575,FALSE,0
+"Boyne Mountain, MI",MI,45.16749,-84.94407,FALSE,0
+"Black River Basin, MI",MI,46.5024,-90.00323,FALSE,0
+"Appalachian Mountain Ski Area, NC",NC,36.17416,-81.66264,FALSE,0
+"Granite Peak Ski Area, WI",WI,44.92531,-89.68406,FALSE,0
+"Leavenworth Ski Hill, WA",WA,47.6142,-120.66948,FALSE,0
+"Wisp Resort, MD",MD,39.54986,-79.372,FALSE,0
+"Spring Mountain Ski Area, PA",PA,40.27075,-75.4536,FALSE,0
+"Echo Valley Ski Area, WA",WA,47.9372,-120.05839,FALSE,0
+"Timberline Lodge Ski Area, OR",OR,45.33457,-121.71429,FALSE,0
+"Waterville Valley Resort, NH",NH,43.96008,-71.53482,FALSE,0
+"Little Ski Hill, ID",ID,44.92811,-116.16123,FALSE,0
+"Peek'n Peak Ski Area, NY",NY,42.06384,-79.74043,FALSE,0
+"Blue Mountain Resort, PA",PA,40.81538,-75.51159,FALSE,0
+"Anthony Lakes Mountain Resort, OR",OR,44.96036,-118.23998,FALSE,0
+"Tyrol Basin Ski And Snowboard Area, WI",WI,43.04583,-89.78492,FALSE,0
+"Smugglers' Notch Resort, VT",VT,44.57114,-72.76987,FALSE,0
+"Bear Canyon, MT",MT,45.60359,-110.92322,FALSE,0
+"Mt. Hood Skibowl, OR",OR,45.29342,-121.77479,FALSE,0
+"Jack Frost Mountain Resort, PA",PA,41.11026,-75.65176,FALSE,0
+"Sugarbush Resort, VT",VT,44.15237,-72.91127,FALSE,0
+"Attitash Mountain Resort, NH",NH,44.07485,-71.23735,FALSE,0
+"Bittersweet, MI",MI,42.46489,-85.76113,FALSE,0
+"Pico Mountain Resort, VT",VT,43.6517,-72.84051,FALSE,0
+"Mt. La Crosse, WI",WI,43.74464,-91.18521,FALSE,0
+"Stevens Pass, WA",WA,47.7355,-121.08754,FALSE,0
+"Bruce Mound Winter Sports Area, WI",WI,44.44522,-90.79055,FALSE,0
+"Big Snow American Dream, NJ",NJ,40.81029,-74.07035,FALSE,0
+"Blizzard Mountain, ID",ID,43.50629,-113.56354,FALSE,0
+"Mad River Glen, VT",VT,44.19869,-72.92576,FALSE,0
+"Tahoe Donner Downhill Ski Area, CA",CA,39.35111,-120.26354,FALSE,0
+"Porcupine Mountains Winter Sports Complex, MI",MI,46.81481,-89.65419,FALSE,0
+"Seven Springs Mountain Resort, PA",PA,40.02282,-79.30138,FALSE,0
+"Wilmot Mountain, WI",WI,42.49858,-88.1913,FALSE,0
+"Sahalie Ski Club, WA",WA,47.43164,-121.41593,FALSE,0
+"Mount Abram, ME",ME,44.37629,-70.71115,FALSE,0
+"Dutch Henry Ski Hill, CO",CO,39.23777,-106.30378,FALSE,0
+"Pocono Ranch Lands Ski Mountain, PA",PA,41.16339,-74.961,FALSE,0
+"Sleepy Hollow Sports Park, IA",IA,41.58814,-93.53463,FALSE,0
+"Mohawk Mountain Ski Area, CT",CT,41.83586,-73.31049,FALSE,0
+"Nashoba Valley Ski Area, MA",MA,42.5426,-71.44876,FALSE,0
+"Lookout Pass, ID",MT,47.45034,-115.71601,FALSE,0
+"Terry Peak Ski Area, SD",SD,44.3331,-103.83171,TRUE,2
+"Abenaki Ski Area, NH",NH,43.60441,-71.22644,FALSE,0
+"Cedar Pass, CA",CA,41.55435,-120.26614,FALSE,0
+"Granite Gorge Ski Area, NH",NH,42.96877,-72.21268,FALSE,0
+"Sipapu Ski and Summer Resort, NM",NM,36.1498,-105.55304,FALSE,0
+"Purgatory Resort, CO",CO,37.62572,-107.83783,FALSE,0
+"Roundtop Mountain Resort, PA",PA,40.10824,-76.92884,FALSE,0
+"Berkshire East Ski Resort, MA",MA,42.61492,-72.87219,FALSE,0
+"King Pine, NH",NH,43.8669,-71.08709,FALSE,0
+"Ski Butternut, MA",MA,42.17858,-73.31902,FALSE,0
+"Baker Mountain Ski Area, ME",ME,45.08693,-69.90946,FALSE,0
+"Bristol Mountain Ski Resort, NY",NY,42.74314,-77.41487,FALSE,0
+"Willard Mountain, NY",NY,43.0212,-73.5197,FALSE,0
+"Soldier Mountain Ski Area, ID",ID,43.4895,-114.84016,FALSE,0
+"Elk Mountain Ski Resort, PA",PA,41.71967,-75.55791,FALSE,0
+"Sugar Bowl Resort, CA",CA,39.29929,-120.33245,FALSE,0
+"Cortina Valley, NY",NY,42.18442,-74.11978,FALSE,0
+"Hillberg Ski Area, AK",AK,61.27448,-149.8171,FALSE,0
+"Veterans Memorial Ski Area, NH",NH,43.44298,-71.69112,FALSE,0
+"Cloudmont Ski Hill, AL",AL,34.53435,-85.60133,FALSE,0
+"Loup Loup Ski Bowl, WA",WA,48.392,-119.91863,FALSE,0
+"Beaver Creek, CO",CO,39.59784,-106.53042,FALSE,0
+"Beartooth Basin Summer Ski Area, WY",WY,44.9772,-109.43536,FALSE,0
+"49° North Mountain Resort, WA",WA,48.29194,-117.56613,FALSE,0
+"Northstar at Tahoe Resort, CA",CA,39.25648,-120.13921,FALSE,0
+"Kirkwood Mountain Resort, CA",CA,38.67586,-120.06496,FALSE,0
+"Detroit Mountain, MN",MN,46.81537,-95.78406,FALSE,0
+"Wissahickon Ski Club, PA",PA,40.07455,-75.27508,FALSE,0
+"Pinnacle Ski Club, ME",ME,44.79577,-69.38867,FALSE,0
+"Sundance Resort, UT",UT,40.37928,-111.58658,FALSE,0
+"Mount Snow, VT",VT,42.9614,-72.90767,FALSE,0
+"Greek Peak Mountain Resort, NY",NY,42.50107,-76.14295,FALSE,0
+"National Winter Activity Center, NJ",NJ,41.18404,-74.47997,FALSE,0
+"Lee's Ski Hill, CO",CO,38.0189,-107.66893,FALSE,0
+"Brantling Ski Slopes, NY",NY,43.14911,-77.067,FALSE,0
+"Schuss Mountain, MI",MI,44.94369,-85.13627,FALSE,0
+"Hilltop Ski Area, AK",AK,61.14087,-149.73914,FALSE,0
+"Burke Mountain Resort, VT",VT,44.58023,-71.89926,FALSE,0
+"Mount Pleasant of Edinboro, PA",PA,41.85126,-80.07449,FALSE,0
+"Ragged Mountain Resort, NH",NH,43.47869,-71.84403,FALSE,0
+"Black Mountain, NH",NH,44.1726,-71.16527,FALSE,0
+"Red Hill Outing Club, NH",NH,43.74875,-71.41771,FALSE,0
+"Big Bear Ski Resort, PA",PA,41.52561,-75.02108,FALSE,0
+"Hunt Hollow Ski Club, NY",NY,42.6425,-77.48254,FALSE,0
+"Norway Mountain Ski Resort, MI",MI,45.79122,-87.86761,FALSE,0
+"Ski Santa Fe, Santa Fe, Q38555, NM",NM,35.79045,-105.78965,FALSE,0
+"Alpine Valley Ski Area, MI",MI,42.65388,-83.52286,FALSE,0
+"Bald Mountain Ski Area, ID",ID,46.56955,-115.87155,FALSE,0
+"Quoggy Jo Ski Center, ME",ME,46.72386,-67.92893,FALSE,0
+"Tenney Mountain Resort, NH",NH,43.74458,-71.77053,FALSE,0
+"Mission Ridge, WA",WA,47.28242,-120.40926,FALSE,0
+"Sitzmark Ski Hill, WA",WA,48.86329,-119.16084,FALSE,0
+"Keystone, CO",CO,39.56778,-105.9351,TRUE,1
+"Buena Vista Ski Area, MN",MN,47.65837,-94.87699,FALSE,0
+"Mount Rose Ski Tahoe, NV",NV,39.31844,-119.88258,FALSE,0
+"Great Bear Recreation Park, SD",SD,43.5771,-96.6646,FALSE,0
+"Mount Sunapee, NH",NH,43.32436,-72.07539,FALSE,0
+"Heiliger Huegel Ski Club, WI",WI,43.25265,-88.31272,FALSE,0
+"Plattekill Mountain Ski Area, NY",NY,42.28738,-74.65691,FALSE,0
+"Sunburst Ski Area, WI",WI,43.49528,-88.2241,FALSE,0
+"Teton Pass Ski Resort, MT",MT,47.93066,-112.81122,FALSE,0
+"Harrington Hill, VT",VT,43.83513,-72.37116,FALSE,0
+"Loon Mountain Resort, NH",NH,44.04456,-71.635,FALSE,0
+"Grand Targhee Resort, WY",WY,43.78253,-110.94526,FALSE,0
+"Snowflex, VA",VA,37.35282,-79.16591,FALSE,0
+"Stratton Mountain Resort, VT",VT,43.1005,-72.90385,FALSE,0
+"Dartmouth Skiway, NH",NH,43.78745,-72.09384,FALSE,0
+"Palisades Tahoe Alpine Meadows, CA",CA,39.15422,-120.23848,FALSE,0
+"Tubing Hill, AK",AK,64.65031,-146.97934,FALSE,0
+"Snow Creek, MO",MO,39.46547,-94.96901,FALSE,0
+"Vail, CO",CO,39.60174,-106.349,TRUE,1
+"Saskadena Six, VT",VT,43.66289,-72.54703,FALSE,0
+"The Hermitage Club at Haystack Mountain, VT",VT,42.92378,-72.90139,FALSE,0
+"Crystal Mountain, WA",WA,46.93368,-121.49114,FALSE,0
+"Echo Mountain, CO",CO,39.68549,-105.52071,FALSE,0
+"Eagle Rock Ski Resort, PA",PA,40.9266,-76.10681,FALSE,0
+"Cannonsburg Ski Area, MI",MI,43.05117,-85.50225,FALSE,0
+"Big Powderhorn Mountain Resort, MI",MI,46.5064,-90.0938,FALSE,0
+"Snowbird, UT",UT,40.56645,-111.65258,FALSE,0
+"Skeetawk, AK",AK,61.74314,-149.23724,FALSE,0
+"Ski Sundown, CT",CT,41.88293,-72.9422,FALSE,0
+"Mt. Spokane, WA",WA,47.92653,-117.10916,FALSE,0
+"Taos Ski Valley, NM",NM,36.58053,-105.451,FALSE,0
+"Mount Pisgah Ski Center, NY",NY,44.34402,-74.12664,FALSE,0
+"Granby Ranch, CO",CO,40.03057,-105.90286,TRUE,2
+"Brundage Mountain, ID",ID,45.00108,-116.14345,TRUE,2
+"Willamette Pass, OR",OR,43.60627,-122.02243,FALSE,0
+"Bretton Woods Ski Area, NH",NH,44.25067,-71.46665,FALSE,0
+"Woods Valley, NY",NY,43.2992,-75.37969,FALSE,0
+"Lutsen Mountains, MN",MN,47.65853,-90.72199,FALSE,0
+"Snowhaven, ID",ID,45.86782,-116.09315,FALSE,0
+"Lee Canyon, NV",NV,36.30014,-115.67997,FALSE,0
+"Chapman Hill Recreation Area, CO",CO,37.28219,-107.86813,FALSE,0
+"Woodward, UT",UT,40.75237,-111.58347,FALSE,0
+"Meadowlark Ski Area, WY",WY,44.16091,-107.2174,FALSE,0
+"West Mountain Ski Resort, NY",NY,43.28882,-73.7349,FALSE,0
+"Powder Ridge, MN",MN,45.34383,-94.30783,FALSE,0
+"Nordic Mountain, WI",WI,44.12021,-89.18206,FALSE,0
+"The Hideout, PA",PA,41.43098,-75.35792,FALSE,0
+"Victor Constant Ski Area, NY",NY,41.39288,-73.98207,FALSE,0
+"Windham Mountain Club, NY",NY,42.2931,-74.25757,FALSE,0
+"Hatley Pointe, NC",NC,35.95062,-82.50863,FALSE,0
+"Fox Hill Ski Area, WI",WI,43.3745,-88.25193,FALSE,0
+"Mount Bohemia, MI",MI,47.39011,-88.0101,FALSE,0
+"Hyland Hills Ski Area, MN",MN,44.84362,-93.36485,FALSE,0
+"Ski Cloudcroft, NM",NM,32.94853,-105.70801,FALSE,0
+"Montage Mountain Ski Area, PA",PA,41.35269,-75.65887,FALSE,0
+"Cochran's Ski Area, VT",VT,44.39279,-72.98173,FALSE,0
+"Ski Brule, MI",MI,46.02842,-88.70572,FALSE,0
+"Whitefish Mountain Resort, MT",MT,48.49387,-114.34495,FALSE,0
+"Villa Roma Ski Area, NY",NY,41.76338,-74.97101,FALSE,0
+"Warner Canyon Ski Area, OR",OR,42.23317,-120.29707,FALSE,0
+"Brighton Resort, UT",UT,40.59272,-111.57788,FALSE,0
+"Aspen Snowmass, CO",CO,39.1862,-106.94829,FALSE,0
+"Crystal Mountain, MI",MI,44.52318,-85.99762,FALSE,0
+"Brandywine Ski Resort, OH",OH,41.28385,-81.55531,FALSE,0
+"Newcomb Ski Slope, NY",NY,43.96002,-74.17569,FALSE,0
+"Killington Resort, VT",VT,43.61032,-72.79578,FALSE,0
+"Hoodoo Ski Area, OR",OR,44.40413,-121.87998,FALSE,0
+"Buck Hill, MN",MN,44.72348,-93.28546,FALSE,0
+"Mystic Mountain Ski Area, PA",PA,39.81421,-79.54905,FALSE,0
+"Buttermilk, CO",CO,39.19065,-106.87023,FALSE,0
+"Mont Ripley Ski Area, MI",MI,47.13053,-88.56015,FALSE,0
+"Sugar Mountain Resort, NC",NC,36.12776,-81.86686,FALSE,0
+"Ski Bradford, MA",MA,42.74342,-71.05687,FALSE,0
+"The Mountain Top at Grand Geneva Resort & Spa, WI",WI,42.61102,-88.38787,FALSE,0
+"Solitude Mountain Resort, UT",UT,40.61262,-111.60414,FALSE,0
+"Lyndon Outing Club, VT",VT,44.53207,-71.98355,FALSE,0
+"Ski Sawmill Family Resort, PA",PA,41.51745,-77.29161,FALSE,0
+"Magic Mountain Ski Area, VT",VT,43.19623,-72.76535,FALSE,0
+"Mount Zion Ski Area, MI",MI,46.47561,-90.16526,FALSE,0
+"Whitecap Mountain, WI",WI,46.40446,-90.40493,FALSE,0
+"Pleasant Mountain, ME",ME,44.05202,-70.81691,FALSE,0
+"Deer Valley Resort, UT",UT,40.61147,-111.47461,FALSE,0
+"Sun Valley - Bald Mountain, ID",ID,43.65961,-114.39198,FALSE,0
+"Mammoth Mountain, CA",CA,37.63954,-119.02601,FALSE,0
+"Sugarloaf, ME",ME,45.04947,-70.31567,FALSE,0
+"Grill Hill, VT",VT,43.72862,-72.28058,FALSE,0
+"Storrs Hill Ski Area, NH",NH,43.63357,-72.25219,FALSE,0
+"Alyeska Resort, AK",AK,60.9607,-149.08345,FALSE,0
+"Blue Knob, PA",PA,40.29294,-78.55919,FALSE,0
+"Mount Greylock Ski Club, MA",MA,42.63239,-73.21409,FALSE,0
+"Three Summits, WA",WA,47.40258,-121.41489,FALSE,0
+"Arrowhead Recreation Area, NH",NH,43.35996,-72.33142,FALSE,0
+"Brattleboro Ski Hill, VT",VT,42.84642,-72.58579,FALSE,0
+"Caberfae Peaks, MI",MI,44.24198,-85.71801,FALSE,0
+"Telluride Ski Area, CO",CO,37.91572,-107.83895,FALSE,0
+"Seven Oaks, IA",IA,42.02975,-93.95458,TRUE,5
+"Boyce Park Ski Area, PA",PA,40.45981,-79.74863,FALSE,0
+"Silverton Mountain, CO",CO,37.87306,-107.65685,FALSE,0
+"Discovery Ski Area, MT",MT,46.26529,-113.25104,FALSE,0
+"Beaver Mountain, UT",UT,41.97206,-111.55221,TRUE,2
+"Sunlight Mountain Resort, CO",CO,39.39232,-107.33889,TRUE,1
+"Snow King Mountain, WY",WY,43.46515,-110.75817,TRUE,1
+"Buckskin Hills Ski + Tubing Hill, UT",UT,40.47898,-109.4316,FALSE,0
+"Laurel Mountain Ski Resort, PA",PA,40.16712,-79.1692,FALSE,0
+"Titcomb Mountain, ME",ME,44.64825,-70.17141,FALSE,0
+"Red Lodge Mountain, MT",MT,45.18811,-109.35471,TRUE,2
+"Jiminy Peak Resort, MA",MA,42.5498,-73.28634,FALSE,0
+"Crested Butte Mountain Resort, CO",CO,38.89652,-106.94293,FALSE,0
+"Whaleback Mountain, NH",NH,43.59802,-72.18295,FALSE,0
+"Cuchara Mountain Resort, CO",CO,37.34266,-105.131,FALSE,0
+"Ski Cooper, CO",CO,39.35533,-106.2865,TRUE,1
+"Catamount Mountain Resort, NY",MA,42.16581,-73.47862,FALSE,0
+"Monarch Mountain, CO",CO,38.51373,-106.34162,FALSE,0
+"Boston Mills Ski Resort, OH",OH,41.26443,-81.56543,FALSE,0
+"Mt. Holiday, MI",MI,44.74166,-85.51546,FALSE,0
+"Holimont, NY",NY,42.2697,-78.68683,FALSE,0
+"Gunstock Recreation Area, NH",NH,43.53567,-71.36643,FALSE,0
+"Devil's Head Ski Area, WI",WI,43.42245,-89.62789,FALSE,0
+"Hesperus Ski Area, CO",CO,37.29696,-108.05697,FALSE,0
+"Brian Head Resort, UT",UT,37.69122,-112.84688,FALSE,0
+"Campgaw Mountain Ski Area, NJ",NJ,41.05939,-74.1971,FALSE,0
+"Mount Kato Ski Area, MN",MN,44.13034,-94.03663,FALSE,0
+"Silver Mountain Resort, ID",ID,47.49825,-116.12898,TRUE,1
+"Mt Baker, WA",WA,48.85451,-121.66594,FALSE,0
+"Maple Ski Ridge, NY",NY,42.81596,-74.03372,FALSE,0
+"Perfect North Slopes, IN",IN,39.14677,-84.88718,FALSE,0
+"Giants Ridge Resort, MN",MN,47.56729,-92.31532,FALSE,0
+"Hogadon Basin Ski Area, WY",WY,42.74725,-106.34073,FALSE,0
+"Big Sky Resort, MT",MT,45.28175,-111.41594,FALSE,0
+"Ferguson Ridge Ski Area, OR",OR,45.27816,-117.11415,FALSE,0
+"Lost Valley Ski Area, ME",ME,44.13996,-70.28414,FALSE,0
+"Boyne Highlands Resort, MI",MI,45.47666,-84.94344,FALSE,0
+"Locust Lake Village Ski Hill, PA",PA,41.14247,-75.55993,FALSE,0
+"Big Boulder Ski Resort Area, PA",PA,41.04832,-75.60144,FALSE,0
+"Whiteface Mountain Ski Center, NY",NY,44.36676,-73.88315,FALSE,0
+"White Pass Ski Area, WA",WA,46.62208,-121.39679,FALSE,0
+"Kanc Recreation Area, NH",NH,44.05381,-71.66288,FALSE,0
+"Mt. Bachelor, OR",OR,43.98752,-121.68571,FALSE,0
+"Loveland Valley Ski Area, CO",CO,39.68231,-105.87937,FALSE,0
+"Welch Village, MN",MN,44.55564,-92.73045,FALSE,0
+"Powder Mountain Ski Resort, UT",UT,41.37928,-111.7618,FALSE,0
+"Jay Peak Resort, VT",VT,44.93641,-72.51369,FALSE,0
+"Breckenridge, CO",CO,39.47494,-106.07991,FALSE,0
+"Gore Mountain, NY",NY,43.68027,-74.01808,FALSE,0
+"Oglebay Ski and Snowboard Area, WV",WV,40.1095,-80.65204,FALSE,0
+"Pats Peak, NH",NH,43.15666,-71.79468,FALSE,0
+"Mount Ski Gull, MN",MN,46.44553,-94.37811,FALSE,0
+"Mount Jefferson Ski Area, ME",ME,45.35433,-68.28248,FALSE,0
+"Kendall Mountain Recreation Area, CO",CO,37.81153,-107.65553,FALSE,0
+"Kissing Bridge, NY",NY,42.59971,-78.65788,FALSE,0
+"McIntyre Ski Area, NH",NH,43.00561,-71.4405,FALSE,0
+"Lake City Ski Hill, CO",CO,38.01026,-107.31379,FALSE,0
+"The Vermont Tech Rope Tow, VT",VT,43.93649,-72.61127,FALSE,0
+"Pine Mountain Ski Hill, MI",MI,45.83726,-88.08684,FALSE,0
+"Nordic Valley Resort (Wolf Mountain), UT",UT,41.3006,-111.86722,FALSE,0
+"Howelson Hill Ski Area, CO",CO,40.48159,-106.83964,FALSE,0
+"Winter Park Resort, CO",CO,39.87293,-105.786,FALSE,0
+"Mt Brighton, MI",MI,42.53964,-83.80899,FALSE,0
+"Big Rock Mountain, ME",ME,46.52387,-67.82191,FALSE,0
+"Thrill Hills, ND",ND,46.53169,-97.93852,FALSE,0
+"Frost Fire Park, ND",ND,48.91093,-98.06702,FALSE,0
+"Mt. Hood Meadows Ski Resort, OR",OR,45.3398,-121.66482,FALSE,0
+"Bogus Basin Mountain Recreation Area, ID",ID,43.76903,-116.09322,FALSE,0
+"Belleayre Mountain Ski Center, NY",NY,42.12894,-74.50248,FALSE,0
+"Jackson Creek Summit, MI",MI,46.50357,-89.97361,FALSE,0
+"Ascutney Outdoors, VT",VT,43.46247,-72.46388,FALSE,0
+"Bellows Falls Ski Tow, VT",VT,43.12836,-72.45457,FALSE,0
+"Camelback Mountain Resort, PA",PA,41.0486,-75.35092,FALSE,0
+"Homewood Ski Area, CA",CA,39.07794,-120.17299,FALSE,0
+"Bear Valley, CA",CA,38.48488,-120.04887,FALSE,0
+"Mount Southington Ski Area, CT",CT,41.58137,-72.92914,FALSE,0
+"Wintergreen Ski Resort, VA",VA,37.9179,-78.93956,FALSE,0
+"Okemo Mountain, VT",VT,43.40859,-72.73278,FALSE,0
+"Alpine Valley Resort, WI",WI,42.73342,-88.42738,FALSE,0
+"Nub's Nob, MI",MI,45.46706,-84.90147,TRUE,1
+"Mount Prospect Ski Tow, NH",NH,44.45592,-71.57392,FALSE,0
+"Bromley Mountain Ski Resort;Bromley Mountain, VT",VT,43.22073,-72.93753,FALSE,0
+"Song Mountain Resort, NY",NY,42.77076,-76.16198,FALSE,0
+"Wasatch Peaks Ranch, UT",UT,41.09662,-111.83233,FALSE,0
+"Palisades Tahoe Olympic Valley, CA",CA,39.19191,-120.25513,FALSE,0
+"Campton Mountain, NH",NH,43.86631,-71.60984,FALSE,0
+"Powder Ridge Ski Area, CT",CT,41.50225,-72.73887,FALSE,0
+"Summit West, WA",WA,47.42084,-121.42132,FALSE,0
+"Cannon Mountain, NH",NH,44.16953,-71.70188,FALSE,0
+"Sundown Mountain Resort, IA",IA,42.51662,-90.82291,FALSE,0
+"Bridger Bowl, MT",MT,45.81585,-110.91359,TRUE,2
+"Utah Olympic Park, UT",UT,40.70803,-111.56533,FALSE,0
+"Hickory Ski Center, NY",NY,43.47427,-73.81705,FALSE,0
+"Missaukee Mountain, MI",MI,44.3923,-85.22792,FALSE,0
+"Paul Bunyan, WI",WI,45.32553,-88.52427,FALSE,0
+"Bryce Resort, VA",VA,38.81373,-78.76671,FALSE,0
+"Cazenovia Ski Club, NY",NY,42.97715,-75.8527,FALSE,0
+"Massanutten Resort, VA",VA,38.39785,-78.76048,FALSE,0
+"White Pine Resort, WY",WY,42.973,-109.75102,TRUE,1
+"Badger Mountain Ski Area, WA",WA,47.61128,-120.12962,FALSE,0
+"Pine Creek Ski Area, WY",WY,42.10297,-110.82883,FALSE,0
+"Snow Valley Mountain Resort, CA",CA,34.21448,-117.0363,FALSE,0
+"Sunrise Park Resort, AZ",AZ,33.95546,-109.56691,FALSE,0
+"Dodge Ridge Ski Area, CA",CA,38.18992,-119.93933,FALSE,0
+"Bottineau Winter Park, ND",ND,48.95052,-100.47194,FALSE,0
+"Triangle Sports Area, WI",WI,44.51098,-87.95001,FALSE,0
+"Oak Mountain Ski Center, NY",NY,43.51719,-74.36216,FALSE,0
+"Yawgoo Valley Ski Area, RI",RI,41.51703,-71.52976,FALSE,0
+"Treetops Sylvan Resort, MI",MI,45.03808,-84.59176,FALSE,0
+"Ski Land (Mt Aurora), AK",AK,65.04578,-147.40992,FALSE,0
+"Plumtree, IL",IL,42.16597,-89.89081,FALSE,0
+"Dixie Summit, OR",OR,44.53821,-118.5977,FALSE,0
+"June Mountain, CA",CA,37.75366,-119.07566,FALSE,0
+"Snowshoe Mountain, WV",WV,38.42216,-79.99334,FALSE,0
+"Ski Ward, MA",MA,42.30001,-71.68111,FALSE,0
+"Camp Ethan Allen, VT",VT,44.47648,-72.9448,FALSE,0
+"Mulligan's Hollow, MI",MI,43.05618,-86.23915,FALSE,0
+"Proctor Ski area, NH",NH,43.43085,-71.83045,FALSE,0
+"Mountain Green, UT",UT,41.165,-111.72842,FALSE,0
+"Mt. Baldy, CA",CA,34.27243,-117.61025,FALSE,0
+"Powers Bluff, WI",WI,44.52977,-90.07175,FALSE,0
+"Little Switzerland, WI",WI,43.3383,-88.2807,FALSE,0
+"Granlibakken Ski Resort, CA",CA,39.15436,-120.15378,FALSE,0
+"Diamond Peak, NV",NV,39.25359,-119.91605,FALSE,0
+"Colorado Adventure Park, CO",CO,39.93792,-105.81799,FALSE,0
+"Thunder Ridge, NY",NY,41.50829,-73.58098,FALSE,0
+"Keyes Peak Ski Area, WI",WI,45.89536,-88.29909,FALSE,0
+"Silver Mountain, MI",MI,45.88944,-84.82932,FALSE,0
+"Steeplechase Ski & Snowboard, MN",MN,44.245,-92.51437,FALSE,0
+"Big Creek Ski Area, OH",OH,41.64709,-81.18388,FALSE,0
+"Swiss Valley Ski Lodge, MI",MI,41.95285,-85.82502,FALSE,0
+"Badger Pass Ski Area, CA",CA,37.65917,-119.66232,FALSE,0
+"Coffee Mill, MN",MN,44.36049,-92.0426,FALSE,0
+"Beartown Ski Area, NY",NY,44.76407,-73.5837,FALSE,0
+"Wachusett Mountain Ski Area, MA",MA,42.49561,-71.88679,FALSE,0
+"Sunday River, ME",ME,44.46687,-70.87441,FALSE,0
+"Snow Summit, CA",CA,34.22764,-116.8905,FALSE,0
+"Dynamite Hill, NY",NY,43.65908,-73.79694,FALSE,0
+"Big Valley, MI",MI,46.33505,-85.52221,FALSE,0
+"Crystella Ski Hill, MI",MI,46.09269,-88.34082,FALSE,0
+"Cooper Spur Ski Area, OR",OR,45.4125,-121.6054,FALSE,0
+"Pajarito Mountain, NM",NM,35.89093,-106.39257,FALSE,0
+"Spirit Mountain, MN",MN,46.71384,-92.21406,TRUE,1
+"Cataloochee Ski Area, NC",NC,35.55875,-83.08958,FALSE,0
+"Sault Seal, MI",MI,46.47604,-84.34548,FALSE,0
+"Soda Springs, CA",CA,39.31916,-120.38422,FALSE,0
+"Cockaigne Ski Resort, NY",NY,42.26445,-79.16645,FALSE,0
+"Camp 10, WI",WI,45.55015,-89.50403,FALSE,0
+"Liberty Mountain Resort, PA",PA,39.75909,-77.36847,FALSE,0
+"Chester Bowl, MN",MN,46.8124,-92.09666,FALSE,0
+"Eagle Point, UT",UT,38.32223,-112.37802,FALSE,0
+"Snow Park at Alpine Hills, IL",IL,42.2593,-89.03149,FALSE,0
+"Northampton Park, NY",NY,43.18541,-77.87542,FALSE,0
+"Bear Mountain, CA",CA,34.21973,-116.8605,FALSE,0
+"Mount Ashland, OR",OR,42.08326,-122.71284,FALSE,0
+"Boreal Mountain Resort, CA",CA,39.33145,-120.34812,FALSE,0
+"Royal Mountain, NY",NY,43.08362,-74.50713,FALSE,0
+"Donner Ski Ranch, CA",CA,39.32132,-120.33698,FALSE,0
+"Lakeridge, CT",CT,41.87389,-73.10077,FALSE,0
+"Hickory Hills, MI",MI,44.7691,-85.66583,FALSE,0
+"Timber Ridge Ski Area, MI",MI,42.39139,-85.78159,FALSE,0
+"Otis Ridge, MA",MA,42.19546,-73.10131,FALSE,0
+"Winterplace Ski Resort, WV",WV,37.59514,-81.11927,FALSE,0
+"Beech Mountain Resort, NC",NC,36.18888,-81.87949,FALSE,0
+"Lonesome Pine Trails, ME",ME,47.24245,-68.59487,FALSE,0
+"Camillus, NY",NY,43.03577,-76.28538,FALSE,0
+"Val Bialas Ski Center, NY",NY,43.08451,-75.24995,FALSE,0
+"Whitetail Resort, PA",PA,39.74369,-77.93768,FALSE,0
+"Cosmic Hill, VT",VT,44.25448,-72.75198,FALSE,0
+"Bluewood, WA",WA,46.07638,-117.85119,FALSE,0
+"China Peak Mountain Resort, CA",CA,37.22644,-119.15805,FALSE,0
+"Snowy Range, WY",WY,41.3377,-106.18015,FALSE,0
+"Petoskey Winter Sports Park, MI",MI,45.37597,-84.94497,FALSE,0
+"Paoli Peaks, IN",IN,38.55778,-86.51028,FALSE,0
+"Powderhorn, CO",CO,39.06057,-108.1522,FALSE,0
+"Swain Ski & Snowboard Resort, NY",NY,42.47311,-77.85496,FALSE,0
+"Ski Apache, NM",NM,33.39427,-105.80119,FALSE,0
+"Alta Sierra Ski Resort, CA",CA,35.71003,-118.55931,FALSE,0
+"The Homestead, MI",MI,44.91629,-85.96508,FALSE,0
+"Holiday Mountain, NY",NY,41.62767,-74.61073,FALSE,0
+"Mount Itasca, MN",MN,47.284,-93.44891,FALSE,0
+"Arizona Snowbowl, AZ",AZ,35.32924,-111.69799,FALSE,0
+"Snow Trails, OH",OH,40.67107,-82.50187,FALSE,0
+"Chestnut Ridge, NY",NY,42.72205,-78.74579,FALSE,0
+"Red River Ski Area, NM",NM,36.70077,-105.40867,FALSE,0
+"Hurricane Ridge, WA",WA,47.97098,-123.49448,FALSE,0
+"Sandia Peak Ski Area, NM",NM,35.20141,-106.42333,FALSE,0
+"Mount Lemmon Ski Valley, AZ",AZ,32.44574,-110.78049,FALSE,0
+"Deer Mountain Village, SD",SD,44.30843,-103.81844,FALSE,0
+"Christie Mountain Ski Area, WI",WI,45.50755,-91.38342,FALSE,0
+"Otsego Club, MI",MI,45.03208,-84.65095,FALSE,0
+"Blue Hills Ski Area, MA",MA,42.21528,-71.11917,FALSE,0
+"Meany Lodge, WA",WA,47.2786,-121.31957,FALSE,0
+"Mt. Shasta Ski Park, CA",CA,41.32734,-122.20077,FALSE,0
+"Trollhaugen Ski Area, WI",WI,45.34961,-92.62196,FALSE,0
+"Timberline Mountain, WV",WV,39.03652,-79.39684,FALSE,0
+"Crescent Hill, IA",IA,41.39437,-95.86208,FALSE,0
+"Ski Snowstar, IL",IL,41.42458,-90.7475,TRUE,1
+"Covington Ski Hill, MI",MI,46.54461,-88.55783,FALSE,0
+"Pebble Creek, ID",ID,42.77376,-112.15168,FALSE,0
+"Mountain High, CA",CA,34.37005,-117.68953,FALSE,0
+"Forest Springs, WI",WI,45.35728,-90.22093,FALSE,0
+"Ridin-Hy, NY",NY,43.63267,-73.74002,FALSE,0
+"Skaneateles Ski Club, NY",NY,42.91564,-76.33189,FALSE,0
+"Double H Ranch (Hidden Valley), NY",NY,43.37595,-73.78972,FALSE,0
+"Sky Tavern, NV",NV,39.33687,-119.87273,FALSE,0
+"Kewaunee County Winter Park, WI",WI,44.46031,-87.55902,FALSE,0
+"Kettlebowl, WI",WI,45.27181,-88.90008,FALSE,0
+"Easton Ski Area, MA",MA,42.53991,-72.59555,FALSE,0
+"Mount Ashwabay, WI",WI,46.77568,-90.89685,FALSE,0
+"Turner Mountain, MT",MT,48.60632,-115.64145,FALSE,0
+"Marquette Mountain, MI",MI,46.50833,-87.42,FALSE,0
+"Snow Ridge, NY",NY,43.6398,-75.42063,FALSE,0
+"Coppervale, CA",CA,40.34551,-120.90423,FALSE,0
+"Maverick Mountain Ski Area, MT",MT,45.43406,-113.12768,FALSE,0
+"Bear Paw Ski Bowl, MT",MT,48.1642,-109.67016,FALSE,0
+"Yellowstone Club, MT",MT,45.23966,-111.43264,FALSE,0
+"Mt. Eustis, NH",NH,44.29715,-71.77577,FALSE,0
+"Showdown, MT",MT,46.83607,-110.70837,FALSE,0
+"Adventure Mountain, MI",MI,46.77189,-89.09017,FALSE,0
+"Tussey Mountain, PA",PA,40.76839,-77.75262,FALSE,0
+"Crystal Ridge (Rock Snowpark), WI",WI,42.92042,-88.01628,FALSE,0
+Loch Lomond,ON,48.3069,-89.3353,TRUE,1
