@@ -9,150 +9,336 @@
 * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
 body { background: #0f172a; color: #f8fafc; display: flex; flex-direction: column; height: 100vh; }
 header {
-padding: 14px 20px; background: #1e293b; border-bottom: 1px solid #334155;
-display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 12px 20px; background: #1e293b; border-bottom: 1px solid #334155;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;
 }
-.stats { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-.stat-box { background: #0f172a; padding: 8px 14px; border-radius: 8px; border: 1px solid #334155; }
-.stat-box span { font-size: 1.15rem; font-weight: 700; color: #22c55e; }
-.controls { display: flex; gap: 10px; align-items: center; }
+.title-group { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.tabs { display: flex; background: #0f172a; padding: 4px; border-radius: 8px; border: 1px solid #334155; gap: 4px; }
+.tab-btn {
+  background: transparent; color: #94a3b8; border: none; padding: 6px 12px;
+  border-radius: 6px; font-size: 0.85rem; font-weight: 600; cursor: pointer; transition: all 0.15s;
+}
+.tab-btn:hover { color: #f8fafc; }
+.tab-btn.active { background: #334155; color: #f8fafc; }
+
+.stats { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.stat-box { background: #0f172a; padding: 6px 11px; border-radius: 8px; border: 1px solid #334155; font-size: 0.85rem; }
+.stat-box span { font-size: 1.02rem; font-weight: 700; color: #22c55e; }
+
+.controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 input, select {
-background: #0f172a; color: #f8fafc; border: 1px solid #475569;
-padding: 8px 12px; border-radius: 6px; font-size: 0.9rem;
+  background: #0f172a; color: #f8fafc; border: 1px solid #475569;
+  padding: 7px 11px; border-radius: 6px; font-size: 0.88rem;
 }
-#map { flex: 1; width: 100%; min-height: 55vh; }
+
+#map-container { position: relative; flex: 1; width: 100%; min-height: 55vh; }
+#map { width: 100%; height: 100%; }
+
+.legend {
+  position: absolute; bottom: 20px; left: 14px; z-index: 1000;
+  background: rgba(15, 23, 42, 0.92); border: 1px solid #334155;
+  padding: 10px 14px; border-radius: 8px; font-size: 0.8rem;
+  display: none; flex-direction: column; gap: 6px; backdrop-filter: blur(4px);
+}
+.legend.visible { display: flex; }
+.legend-title { font-weight: 700; color: #94a3b8; margin-bottom: 2px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.legend-item { display: flex; align-items: center; gap: 8px; }
+.legend-swatch { width: 13px; height: 13px; border-radius: 50%; border: 1.5px solid #111827; flex-shrink: 0; }
+
 .table-wrap { max-height: 30vh; overflow-y: auto; background: #1e293b; border-top: 1px solid #334155; }
 table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
-th, td { padding: 10px 16px; text-align: left; border-bottom: 1px solid #334155; }
-th { background: #0f172a; position: sticky; top: 0; color: #94a3b8; }
+th, td { padding: 9px 16px; text-align: left; border-bottom: 1px solid #334155; }
+th { background: #0f172a; position: sticky; top: 0; color: #94a3b8; z-index: 10; }
 tr:hover { background: #273549; cursor: pointer; }
+
 .badge-visited { background: #166534; color: #bbf7d0; padding: 2px 8px; border-radius: 999px; font-size: 0.78rem; }
 .badge-unvisited { background: #7f1d1d; color: #fecaca; padding: 2px 8px; border-radius: 999px; font-size: 0.78rem; }
+.pass-badges { display: flex; gap: 5px; flex-wrap: wrap; }
+.pass-pill {
+  padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;
+  color: #ffffff; border: 1px solid #111827; text-shadow: 0 1px 1px rgba(0,0,0,0.45);
+}
+.pass-pill.dark-text { color: #111827; text-shadow: none; }
+.svg-pin { background: transparent; border: none; }
 </style>
 </head>
 <body>
 
 <header>
-<div><h1 style="font-size: 1.2rem;">Ski Resort Progress Map</h1></div>
-<div class="stats">
-<div class="stat-box">US Progress: <span id="us-count">Loading...</span></div>
-<div class="stat-box">Total Visited: <span id="total-count">0</span></div>
-<div class="stat-box">Total Days: <span id="days-count">0</span></div>
-</div>
-<div class="controls">
-<input type="text" id="search" placeholder="Search resort or state..." />
-<select id="filter">
-<option value="all">Show All</option>
-<option value="visited">Visited Only</option>
-<option value="unvisited">Unvisited Only</option>
-</select>
-</div>
+  <div class="title-group">
+    <h1 style="font-size: 1.15rem;">Ski Resort Tracker</h1>
+    <div class="tabs">
+      <button class="tab-btn active" id="tab-progress" onclick="switchMode('progress')">My Progress</button>
+      <button class="tab-btn" id="tab-passes" onclick="switchMode('passes')">Pass Directory</button>
+    </div>
+  </div>
+
+  <div class="stats" id="stats-progress">
+    <div class="stat-box">US Progress: <span id="us-count">Loading...</span></div>
+    <div class="stat-box">Total Visited: <span id="total-count">0</span></div>
+    <div class="stat-box">Total Days: <span id="days-count">0</span></div>
+  </div>
+
+  <div class="stats" id="stats-passes" style="display: none;">
+    <div class="stat-box">Epic: <span id="count-epic" style="color: #F26522;">0</span></div>
+    <div class="stat-box">Ikon: <span id="count-ikon" style="color: #FDB913;">0</span></div>
+    <div class="stat-box">Indy: <span id="count-indy" style="color: #D92B2B;">0</span></div>
+    <div class="stat-box">Mtn Coll: <span id="count-mc" style="color: #1E64B4;">0</span></div>
+    <div class="stat-box">Power: <span id="count-power" style="color: #7E57C2;">0</span></div>
+    <div class="stat-box">Freedom: <span id="count-freedom" style="color: #009688;">0</span></div>
+    <div class="stat-box">Powder All: <span id="count-powder" style="color: #06B6D4;">0</span></div>
+    <div class="stat-box">Independent: <span id="count-indie" style="color: #EC4899;">0</span></div>
+  </div>
+
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search resort or state..." />
+    <select id="pass-filter">
+      <option value="all">All Passes</option>
+      <option value="Epic">Epic Pass</option>
+      <option value="Ikon">Ikon Pass</option>
+      <option value="Indy">Indy Pass</option>
+      <option value="Mountain Collective">Mountain Collective</option>
+      <option value="Power Pass">Power Pass</option>
+      <option value="Freedom Pass">Freedom Pass</option>
+      <option value="Powder Alliance">Powder Alliance</option>
+      <option value="Independent">Independent (No Megapass)</option>
+    </select>
+    <select id="filter">
+      <option value="all">Show All Status</option>
+      <option value="visited">Visited Only</option>
+      <option value="unvisited">Unvisited Only</option>
+    </select>
+  </div>
 </header>
 
-<div id="map"></div>
+<div id="map-container">
+  <div id="map"></div>
+  <div class="legend" id="pass-legend">
+    <div class="legend-title">Pass Colors</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #F26522;"></span> Epic</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #FDB913;"></span> Ikon</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #D92B2B;"></span> Indy</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #1E64B4;"></span> Mountain Collective</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #7E57C2;"></span> Power Pass</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #009688;"></span> Freedom Pass</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #06B6D4;"></span> Powder Alliance</div>
+    <div class="legend-item"><span class="legend-swatch" style="background: #EC4899;"></span> Independent</div>
+    <div class="legend-item" style="margin-top: 2px; border-top: 1px solid #334155; padding-top: 5px;">
+      <span class="legend-swatch" style="background: linear-gradient(90deg, #FDB913 50%, #1E64B4 50%);"></span> Split = Multi-Pass
+    </div>
+  </div>
+</div>
 
 <div class="table-wrap">
-<table>
-<thead>
-<tr>
-<th>Status</th>
-<th>Resort Name</th>
-<th>State</th>
-<th>Days Ridden</th>
-</tr>
-</thead>
-<tbody id="resort-table"></tbody>
-</table>
+  <table>
+    <thead>
+      <tr>
+        <th>Status</th>
+        <th>Resort Name</th>
+        <th>State</th>
+        <th>Pass</th>
+        <th>Days Ridden</th>
+      </tr>
+    </thead>
+    <tbody id="resort-table"></tbody>
+  </table>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
 <script>
 let resorts = [];
+let currentMode = "progress";
+
+const PASS_COLORS = {
+  "epic": "#F26522",
+  "ikon": "#FDB913",
+  "indy": "#D92B2B",
+  "mountain collective": "#1E64B4",
+  "power pass": "#7E57C2",
+  "freedom pass": "#009688",
+  "powder alliance": "#06B6D4",
+  "independent": "#EC4899"
+};
+
 const map = L.map("map").setView([40.5, -98.0], 4);
-L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", { attribution: 'Tiles &copy; Esri' }).addTo(map);
-
-
+L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+  attribution: 'Tiles &copy; Esri'
+}).addTo(map);
 
 const markerLayer = L.layerGroup().addTo(map);
 
-Papa.parse("resorts.csv", {
-download: true,
-header: true,
-skipEmptyLines: true,
-complete: function(results) {
-resorts = results.data
-.filter(r => r.lat && r.lng)
-.map(r => ({
-name: r.name.trim(),
-state: (r.state || "").trim(),
-lat: parseFloat(r.lat),
-lng: parseFloat(r.lng),
-visited: String(r.visited).trim().toLowerCase() === "true",
-days: parseInt(r.days, 10) || 0
-}));
-updateStats();
-render();
+function parsePasses(rawPass) {
+  if (!rawPass || !rawPass.trim()) return ["Independent"];
+  return rawPass.split(";").map(p => p.trim()).filter(Boolean);
 }
+
+function getPassColor(passName) {
+  return PASS_COLORS[passName.toLowerCase()] || "#EC4899";
+}
+
+function createPassIcon(passes) {
+  const colors = passes.map(getPassColor);
+  const size = 15;
+  const r = 6;
+  const cx = size / 2;
+  const cy = size / 2;
+  let innerSvg = "";
+
+  if (colors.length === 1) {
+    innerSvg = `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${colors[0]}" stroke="#111827" stroke-width="1.6"/>`;
+  } else if (colors.length === 2) {
+    innerSvg = `
+      <path d="M ${cx} ${cy - r} A ${r} ${r} 0 0 0 ${cx} ${cy + r} Z" fill="${colors[0]}"/>
+      <path d="M ${cx} ${cy - r} A ${r} ${r} 0 0 1 ${cx} ${cy + r} Z" fill="${colors[1]}"/>
+      <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#111827" stroke-width="1.6"/>
+    `;
+  } else {
+    const sliceColors = colors.slice(0, 3);
+    const paths = sliceColors.map((col, idx) => {
+      const startAngle = (idx * 120 - 90) * (Math.PI / 180);
+      const endAngle = ((idx + 1) * 120 - 90) * (Math.PI / 180);
+      const x1 = cx + r * Math.cos(startAngle);
+      const y1 = cy + r * Math.sin(startAngle);
+      const x2 = cx + r * Math.cos(endAngle);
+      const y2 = cy + r * Math.sin(endAngle);
+      return `<path d="M ${cx} ${cy} L ${x1} ${y1} A ${r} ${r} 0 0 1 ${x2} ${y2} Z" fill="${col}"/>`;
+    }).join("");
+    innerSvg = `${paths}<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#111827" stroke-width="1.6"/>`;
+  }
+
+  return L.divIcon({
+    className: "svg-pin",
+    html: `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">${innerSvg}</svg>`,
+    iconSize: [size, size],
+    iconAnchor: [cx, cy],
+    popupAnchor: [0, -cy]
+  });
+}
+
+function switchMode(mode) {
+  currentMode = mode;
+  document.getElementById("tab-progress").classList.toggle("active", mode === "progress");
+  document.getElementById("tab-passes").classList.toggle("active", mode === "passes");
+  document.getElementById("stats-progress").style.display = mode === "progress" ? "flex" : "none";
+  document.getElementById("stats-passes").style.display = mode === "passes" ? "flex" : "none";
+  document.getElementById("pass-legend").classList.toggle("visible", mode === "passes");
+  render();
+}
+
+Papa.parse("resorts.csv", {
+  download: true,
+  header: true,
+  skipEmptyLines: true,
+  complete: function(results) {
+    resorts = results.data
+      .filter(r => r.lat && r.lng)
+      .map(r => {
+        const rawPassVal = r.pass || r.Pass || "";
+        return {
+          name: r.name.trim(),
+          state: (r.state || "").trim(),
+          lat: parseFloat(r.lat),
+          lng: parseFloat(r.lng),
+          visited: String(r.visited).trim().toLowerCase() === "true",
+          days: parseInt(r.days, 10) || 0,
+          passes: parsePasses(rawPassVal)
+        };
+      });
+    updateStats();
+    render();
+  }
 });
 
 function updateStats() {
-const visitedAll = resorts.filter(r => r.visited);
-const totalUS = resorts.filter(r => r.state !== "ON").length || 500;
-const visitedUS = visitedAll.filter(r => r.state !== "ON").length;
-const totalDays = visitedAll.reduce((sum, r) => sum + r.days, 0);
-const pct = ((visitedUS / totalUS) * 100).toFixed(1);
+  const visitedAll = resorts.filter(r => r.visited);
+  const totalUS = resorts.filter(r => r.state !== "ON").length || 500;
+  const visitedUS = visitedAll.filter(r => r.state !== "ON").length;
+  const totalDays = visitedAll.reduce((sum, r) => sum + r.days, 0);
+  const pct = ((visitedUS / totalUS) * 100).toFixed(1);
 
-document.getElementById("us-count").textContent = `${visitedUS} / ${totalUS} (${pct}%)`;
-document.getElementById("total-count").textContent = visitedAll.length;
-document.getElementById("days-count").textContent = totalDays;
+  document.getElementById("us-count").textContent = `${visitedUS} / ${totalUS} (${pct}%)`;
+  document.getElementById("total-count").textContent = visitedAll.length;
+  document.getElementById("days-count").textContent = totalDays;
+
+  const hasPass = (target) => resorts.filter(r => r.passes.some(p => p.toLowerCase() === target)).length;
+  document.getElementById("count-epic").textContent = hasPass("epic");
+  document.getElementById("count-ikon").textContent = hasPass("ikon");
+  document.getElementById("count-indy").textContent = hasPass("indy");
+  document.getElementById("count-mc").textContent = hasPass("mountain collective");
+  document.getElementById("count-power").textContent = hasPass("power pass");
+  document.getElementById("count-freedom").textContent = hasPass("freedom pass");
+  document.getElementById("count-powder").textContent = hasPass("powder alliance");
+  document.getElementById("count-indie").textContent = hasPass("independent");
+}
+
+function renderPassBadges(passes) {
+  return `<div class="pass-badges">${passes.map(p => {
+    const bg = getPassColor(p);
+    const isLight = ["ikon", "powder alliance"].includes(p.toLowerCase());
+    return `<span class="pass-pill ${isLight ? "dark-text" : ""}" style="background:${bg};">${p}</span>`;
+  }).join("")}</div>`;
 }
 
 function render() {
-const query = document.getElementById("search").value.toLowerCase();
-const filter = document.getElementById("filter").value;
-const tbody = document.getElementById("resort-table");
+  const query = document.getElementById("search").value.toLowerCase();
+  const filter = document.getElementById("filter").value;
+  const passFilter = document.getElementById("pass-filter").value.toLowerCase();
+  const tbody = document.getElementById("resort-table");
 
-markerLayer.clearLayers();
-tbody.innerHTML = "";
+  markerLayer.clearLayers();
+  tbody.innerHTML = "";
 
-resorts
-.filter(r => {
-const matchesText = r.name.toLowerCase().includes(query) || r.state.toLowerCase().includes(query);
-const matchesFilter = filter === "all" || (filter === "visited" && r.visited) || (filter === "unvisited" && !r.visited);
-return matchesText && matchesFilter;
-})
-.forEach(r => {
-const marker = L.circleMarker([r.lat, r.lng], {
-radius: r.visited ? 8 : 5,
-fillColor: r.visited ? "#22c55e" : "#ef4444",
-color: "#0f172a",
-weight: 1.5,
-fillOpacity: r.visited ? 0.95 : 0.65
-}).bindPopup(`
-<strong>${r.name}</strong> (${r.state})<br/>
-${r.visited ? `Visited (${r.days} ${r.days === 1 ? "day" : "days"})` : "Not visited yet"}
-`);
+  resorts
+    .filter(r => {
+      const matchesText = r.name.toLowerCase().includes(query) || r.state.toLowerCase().includes(query);
+      const matchesFilter = filter === "all" || (filter === "visited" && r.visited) || (filter === "unvisited" && !r.visited);
+      const matchesPass = passFilter === "all" || r.passes.some(p => p.toLowerCase() === passFilter);
+      return matchesText && matchesFilter && matchesPass;
+    })
+    .forEach(r => {
+      let marker;
+      const popupHtml = `
+        <strong>${r.name}</strong> (${r.state})<br/>
+        <strong>Pass:</strong> ${r.passes.join(", ")}<br/>
+        ${r.visited ? `Visited (${r.days} ${r.days === 1 ? "day" : "days"})` : "Not visited yet"}
+      `;
 
-marker.addTo(markerLayer);
+      if (currentMode === "progress") {
+        marker = L.circleMarker([r.lat, r.lng], {
+          radius: r.visited ? 8 : 5,
+          fillColor: r.visited ? "#22c55e" : "#ef4444",
+          color: "#111827",
+          weight: 1.5,
+          fillOpacity: r.visited ? 0.95 : 0.7
+        }).bindPopup(popupHtml);
+      } else {
+        marker = L.marker([r.lat, r.lng], {
+          icon: createPassIcon(r.passes)
+        }).bindPopup(popupHtml);
+      }
 
-const tr = document.createElement("tr");
-tr.innerHTML = `
-<td><span class="${r.visited ? "badge-visited" : "badge-unvisited"}">${r.visited ? "Visited" : "Unvisited"}</span></td>
-<td><strong>${r.name}</strong></td>
-<td>${r.state}</td>
-<td>${r.days}</td>
-`;
-tr.onclick = () => {
-map.setView([r.lat, r.lng], 9);
-marker.openPopup();
-};
-tbody.appendChild(tr);
-});
+      marker.addTo(markerLayer);
+
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td><span class="${r.visited ? "badge-visited" : "badge-unvisited"}">${r.visited ? "Visited" : "Unvisited"}</span></td>
+        <td><strong>${r.name}</strong></td>
+        <td>${r.state}</td>
+        <td>${renderPassBadges(r.passes)}</td>
+        <td>${r.days}</td>
+      `;
+      tr.onclick = () => {
+        map.setView([r.lat, r.lng], 9);
+        marker.openPopup();
+      };
+      tbody.appendChild(tr);
+    });
 }
 
 document.getElementById("search").addEventListener("input", render);
 document.getElementById("filter").addEventListener("change", render);
+document.getElementById("pass-filter").addEventListener("change", render);
 </script>
 </body>
 </html>
