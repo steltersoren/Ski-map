@@ -290,7 +290,7 @@
       font-weight: 700;
       padding: 2px 7px;
       border-radius: 999px;
-      border: 1px solid rgba(0, 0, 0, 0.35);
+      border: 1px solid #0f172a;
     }
     .cat-badge {
       background: #0f172a;
@@ -388,12 +388,12 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-  // High-contrast pass palette separating Epic (Orange), Indy (Deep Crimson), and Independent (Magenta)
+  // High-contrast palette: Indy = Crisp White, Independent = Near-Black (#18181B), Epic = Orange
   const PASS_CONFIG = {
     "Epic":                { color: "#FF6B00", text: "#ffffff" },
     "Ikon":                { color: "#FACC15", text: "#0f172a" },
-    "Indy":                { color: "#B91C1C", text: "#ffffff" },
-    "Independent":         { color: "#EC4899", text: "#ffffff" },
+    "Indy":                { color: "#F8FAFC", text: "#0f172a" },
+    "Independent":         { color: "#18181B", text: "#f8fafc" },
     "Mountain Collective": { color: "#2563EB", text: "#ffffff" },
     "Power Pass":          { color: "#8B5CF6", text: "#ffffff" },
     "Freedom Pass":        { color: "#0D9488", text: "#ffffff" },
@@ -420,13 +420,12 @@
   let searchQuery = "";
   let selectedState = "ALL";
 
-  // Initialize Leaflet Map
+  // Initialize Leaflet Map with Esri World Street Map
   const map = L.map("map", { zoomControl: true }).setView([39.5, -98.35], 4);
-L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
-attribution: "Tiles &copy; Esri",
-maxZoom: 19
-}).addTo(map);
-
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Tiles &copy; Esri",
+    maxZoom: 19
+  }).addTo(map);
   const markerLayer = L.layerGroup().addTo(map);
 
   // Robust CSV Parser handling quoted fields & trailing blank category columns
@@ -490,18 +489,18 @@ maxZoom: 19
     return st === "ON" || st === "BC" || st === "AB" || st === "QC" || st === "CAN" || nm.includes("loch lomond");
   }
 
-  // SVG Pie / Circle Marker Generator
-  function createMarkerIcon(passes, visited) {
+  // SVG Pie / Circle Marker Generator (visited ring only shown on My Progress tab)
+  function createMarkerIcon(passes, showVisitedRing) {
     const validPasses = passes.filter(p => p !== "None");
     const colors = validPasses.length
       ? validPasses.map(p => (PASS_CONFIG[p] || PASS_CONFIG["Independent"]).color)
       : [PASS_CONFIG["None"].color];
 
-    const size = visited ? 17 : 13;
+    const size = showVisitedRing ? 17 : 13;
     const r = size / 2;
     const cx = r, cy = r;
-    const borderColor = visited ? "#ffffff" : "#0f172a";
-    const borderWidth = visited ? 2.4 : 1.6;
+    const borderColor = showVisitedRing ? "#38bdf8" : "#0f172a";
+    const borderWidth = showVisitedRing ? 2.4 : 1.7;
 
     let innerSvg = "";
     if (colors.length === 1) {
@@ -534,18 +533,15 @@ maxZoom: 19
   function belongsToTab(r, tab) {
     const intl = isCanadianOrInternational(r);
     if (tab === "public") {
-      // U.S. Public Resorts: standard public + hybrid + snowflex + indoor (excludes Loch Lomond / Canada)
       return !intl && ["public", "hybrid", "snowflex", "indoor"].includes(r.category);
     }
     if (tab === "private") {
-      // Private Clubs, Military, HOA, plus Hybrid conditional-access clubs
       return ["private", "military", "hoa", "hybrid"].includes(r.category);
     }
     if (tab === "tubing") {
       return r.category === "tubing";
     }
     if (tab === "progress") {
-      // Includes Loch Lomond alongside all visited resorts
       return r.visited;
     }
     return true;
@@ -607,25 +603,24 @@ maxZoom: 19
 
     if (activeTab === "public") {
       const totalUS = tabBaseResorts.length;
-      const visitedUS = tabBaseResorts.filter(r => r.visited).length;
-      const pct = totalUS ? ((visitedUS / totalUS) * 100).toFixed(1) : "0.0";
-      const totalDays = allResorts.reduce((acc, r) => acc + (r.days || 0), 0);
+      const standardCount = tabBaseResorts.filter(r => r.category === "public").length;
+      const specialtyCount = tabBaseResorts.filter(r => r.category !== "public").length;
 
       grid.innerHTML = `
         <div class="stat-card">
           <div class="stat-val">${totalUS}</div>
           <div class="stat-lbl">U.S. Public</div>
-          <div class="stat-sub">Official Pool</div>
+          <div class="stat-sub">Total Pool</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">${visitedUS} / ${totalUS}</div>
-          <div class="stat-lbl">U.S. Visited</div>
-          <div class="stat-sub">${pct}% Complete</div>
+          <div class="stat-val">${standardCount}</div>
+          <div class="stat-lbl">Standard</div>
+          <div class="stat-sub">Public Hills</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">${totalDays}</div>
-          <div class="stat-lbl">Total Days</div>
-          <div class="stat-sub">+1 Intl Ridden</div>
+          <div class="stat-val">${specialtyCount}</div>
+          <div class="stat-lbl">Hybrid / Spec</div>
+          <div class="stat-sub">Included</div>
         </div>
       `;
     } else if (activeTab === "private") {
@@ -637,12 +632,12 @@ maxZoom: 19
         <div class="stat-card">
           <div class="stat-val">${tabBaseResorts.length}</div>
           <div class="stat-lbl">Total Listed</div>
-          <div class="stat-sub">Excluded from Public</div>
+          <div class="stat-sub">Restricted View</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">${privOnly} / ${milCount}</div>
-          <div class="stat-lbl">Clubs / Military</div>
-          <div class="stat-sub">Restricted</div>
+          <div class="stat-lbl">Clubs / Mil</div>
+          <div class="stat-sub">Access Rules</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">${hoaHyb}</div>
@@ -656,7 +651,7 @@ maxZoom: 19
         <div class="stat-card">
           <div class="stat-val">${tabBaseResorts.length}</div>
           <div class="stat-lbl">Tubing Hills</div>
-          <div class="stat-sub">Non-Ski Venues</div>
+          <div class="stat-sub">Dedicated List</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">${statesCovered}</div>
@@ -666,7 +661,7 @@ maxZoom: 19
         <div class="stat-card">
           <div class="stat-val">0</div>
           <div class="stat-lbl">In Public Tally</div>
-          <div class="stat-sub">Separated</div>
+          <div class="stat-sub">Excluded</div>
         </div>
       `;
     } else if (activeTab === "progress") {
@@ -677,13 +672,13 @@ maxZoom: 19
       grid.innerHTML = `
         <div class="stat-card">
           <div class="stat-val">${tabBaseResorts.length}</div>
-          <div class="stat-lbl">Career Resorts</div>
+          <div class="stat-lbl">Resorts Ridden</div>
           <div class="stat-sub">${usVisited} U.S. + ${intlVisited} Intl</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">${totalDays}</div>
-          <div class="stat-lbl">Logged Days</div>
-          <div class="stat-sub">All-Time</div>
+          <div class="stat-lbl">Total Days</div>
+          <div class="stat-sub">Personal Log</div>
         </div>
         <div class="stat-card">
           <div class="stat-val">${new Set(tabBaseResorts.map(r => r.state)).size}</div>
@@ -753,6 +748,8 @@ maxZoom: 19
 
   function renderAll() {
     const tabBase = allResorts.filter(r => belongsToTab(r, activeTab));
+    const isProgressTab = activeTab === "progress";
+
     renderSubFilters();
     renderStats(tabBase);
     renderLegend(tabBase);
@@ -760,7 +757,7 @@ maxZoom: 19
 
     const filtered = tabBase.filter(r => {
       if (activeSubFilter !== "ALL") {
-        if (activeTab === "progress") {
+        if (isProgressTab) {
           if (activeSubFilter === "US" && isCanadianOrInternational(r)) return false;
           if (activeSubFilter === "INTL" && !isCanadianOrInternational(r)) return false;
         } else if (r.category !== activeSubFilter) {
@@ -779,7 +776,6 @@ maxZoom: 19
       return true;
     });
 
-    // Render Map Pins
     markerLayer.clearLayers();
     const listEl = document.getElementById("resortList");
     listEl.innerHTML = "";
@@ -790,17 +786,17 @@ maxZoom: 19
         return `<span class="badge" style="background:${cfg.color};color:${cfg.text};">${p}</span>`;
       }).join("");
 
-      const catBadge = r.category !== "public"
+      const catBadge = (activeTab !== "public" && r.category !== "public") || r.category === "hybrid"
         ? `<span class="badge cat-badge">${CATEGORY_LABELS[r.category] || r.category}</span>`
         : "";
 
-      const visitedBadge = r.visited
+      const visitedBadge = (isProgressTab && r.visited)
         ? `<span class="badge visited-badge">Visited${r.days ? ` (${r.days}d)` : ""}</span>`
         : "";
 
       if (!isNaN(r.lat) && !isNaN(r.lng)) {
         const marker = L.marker([r.lat, r.lng], {
-          icon: createMarkerIcon(r.passes, r.visited)
+          icon: createMarkerIcon(r.passes, isProgressTab && r.visited)
         });
         marker.bindPopup(`
           <div class="popup-title">${r.name}</div>
