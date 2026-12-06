@@ -422,10 +422,7 @@
 
   // Initialize Leaflet Map
   const map = L.map("map", { zoomControl: true }).setView([39.5, -98.35], 4);
- L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-attribution: "&copy; OpenStreetMap contributors",
-maxZoom: 19
-}).addTo(map);
+L.tileLayer("[https://tile.openstreetmap.org/](https://tile.openstreetmap.org/){z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap contributors", maxZoom: 19 }).addTo(map);
   const markerLayer = L.layerGroup().addTo(map);
 
   // Robust CSV Parser handling quoted fields & trailing blank category columns
