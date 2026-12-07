@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>U.S. Ski Resort Tracker & Pass Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #1e293b;
+      --panel-2: #273549;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Header & Top Nav */
+    header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      z-index: 1000;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand h1 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tab-btn {
+      background: var(--panel-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { color: var(--text); border-color: #475569; }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #0f172a;
+      border-color: var(--accent);
+    }
+    .tab-count {
+      background: rgba(15, 23, 42, 0.25);
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .tab-btn.active .tab-count {
+      background: rgba(15, 23, 42, 0.2);
+      color: #0f172a;
+    }
+
+    /* Main Workspace */
+    .workspace {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    /* Sidebar */
+    aside {
+      width: 400px;
+      max-width: 100%;
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      z-index: 500;
+    }
+    .sidebar-scroll {
+      padding: 14px;
+      overflow-y: auto;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Stat Cards */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .stat-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+    .stat-val {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .stat-lbl {
+      font-size: 0.7rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-top: 2px;
+    }
+    .stat-sub {
+      font-size: 0.68rem;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    /* Controls & Filters */
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .search-row {
+      display: flex;
+      gap: 6px;
+    }
+    .filter-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+    .filter-field {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .filter-field label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      letter-spacing: 0.3px;
+    }
+    input[type="text"], select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 8px;
+      font-size: 0.82rem;
+      outline: none;
+      width: 100%;
+    }
+    input[type="text"] { flex: 1; }
+    input[type="text"]:focus, select:focus { border-color: var(--accent); }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+    }
+    .filter-pill {
+      background: var(--panel-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-pill.active {
+      background: #e2e8f0;
+      color: #0f172a;
+      border-color: #e2e8f0;
+    }
+    .reset-filters-btn {
+      background: transparent;
+      color: var(--accent);
+      border: none;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-left: auto;
+      padding: 2px 4px;
+    }
+    .reset-filters-btn:hover { text-decoration: underline; }
+
+    /* Pass Legend */
+    .legend-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+    }
+    .legend-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .legend-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+    }
+    .legend-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(15, 23, 42, 0.45);
+      border: 1px solid transparent;
+      border-radius: 6px;
+      padding: 5px 8px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+    .legend-item:hover { border-color: #475569; }
+    .legend-item.selected {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.14);
+    }
+    .legend-left {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow: hidden;
+    }
+    .swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1.5px solid #0f172a;
+      flex-shrink: 0;
+    }
+    .legend-name {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .legend-cnt {
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    /* Resort List */
+    .resort-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .resort-card {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+    .resort-card:hover { border-color: var(--accent); }
+    .resort-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .resort-name {
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+    .resort-state {
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .resort-specs {
+      font-size: 0.74rem;
+      color: #cbd5e1;
+      margin-top: 5px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 6px;
+    }
+    .badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      border: 1px solid #0f172a;
+    }
+    .cat-badge {
+      background: #0f172a;
+      color: #cbd5e1;
+      border: 1px solid #475569;
+      text-transform: uppercase;
+    }
+    .visited-badge {
+      background: #14532d;
+      color: #86efac;
+      border-color: #22c55e;
+    }
+
+    /* Collapsible "View more" details */
+    details.more-info {
+      margin-top: 7px;
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      padding-top: 6px;
+      font-size: 0.76rem;
+    }
+    details.more-info > summary {
+      cursor: pointer;
+      color: var(--accent);
+      font-weight: 600;
+      user-select: none;
+      list-style: none;
+    }
+    details.more-info > summary::-webkit-details-marker { display: none; }
+    details.more-info > summary::before {
+      content: "▸ ";
+      font-size: 0.72rem;
+    }
+    details.more-info[open] > summary::before {
+      content: "▾ ";
+    }
+    .more-body {
+      margin-top: 5px;
+      color: #cbd5e1;
+      line-height: 1.4;
+    }
+    .more-link {
+      display: inline-block;
+      margin-top: 4px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+    .more-link:hover { text-decoration: underline; }
+
+    /* Map */
+    #map {
+      flex: 1;
+      height: 100%;
+      background: #0b1120;
+    }
+
+    /* Leaflet Popup Styling */
+    .leaflet-popup-content-wrapper {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .leaflet-popup-tip { background: var(--panel); }
+    .popup-title { font-size: 0.95rem; font-weight: 700; margin-bottom: 2px; }
+    .popup-meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 6px; }
+    .popup-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 10px;
+      font-size: 0.78rem;
+      margin: 6px 0;
+      color: #e2e8f0;
+    }
+
+    @media (max-width: 820px) {
+      .workspace { flex-direction: column-reverse; }
+      aside { width: 100%; height: 50%; border-right: none; border-top: 1px solid var(--border); }
+      #map { height: 50%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <h1>U.S. Ski Resort Map & Tracker</h1>
+  </div>
+  <nav class="tabs" id="mainTabs">
+    <button class="tab-btn active" data-tab="public">
+      Public Resorts <span class="tab-count" id="cnt-public">0</span>
+    </button>
+    <button class="tab-btn" data-tab="private">
+      Private & Restricted <span class="tab-count" id="cnt-private">0</span>
+    </button>
+    <button class="tab-btn" data-tab="tubing">
+      Tubing Hills <span class="tab-count" id="cnt-tubing">0</span>
+    </button>
+    <button class="tab-btn" data-tab="progress">
+      My Progress <span class="tab-count" id="cnt-progress">0</span>
+    </button>
+  </nav>
+</header>
+
+<div class="workspace">
+  <aside>
+    <div class="sidebar-scroll">
+      <!-- Dynamic Top Stats -->
+      <div class="stats-grid" id="statsGrid"></div>
+
+      <!-- Search, State & Spec Filters -->
+      <div class="controls">
+        <div class="search-row">
+          <input type="text" id="searchInput" placeholder="Search resort, pass, or notes..." />
+          <select id="stateFilter">
+            <option value="ALL">All States</option>
+          </select>
+        </div>
+
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="maxPriceFilter">Max Ticket</label>
+            <select id="maxPriceFilter">
+              <option value="ALL">Any Price</option>
+              <option value="50">≤ $50</option>
+              <option value="100">≤ $100</option>
+              <option value="150">≤ $150</option>
+              <option value="200">≤ $200</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="minVertFilter">Min Vertical</label>
+            <select id="minVertFilter">
+              <option value="0">Any Vert</option>
+              <option value="500">500+ ft</option>
+              <option value="1000">1,000+ ft</option>
+              <option value="1500">1,500+ ft</option>
+              <option value="2000">2,000+ ft</option>
+              <option value="3000">3,000+ ft</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="minAcresFilter">Min Acres</label>
+            <select id="minAcresFilter">
+              <option value="0">Any Acres</option>
+              <option value="100">100+ ac</option>
+              <option value="500">500+ ac</option>
+              <option value="1000">1,000+ ac</option>
+              <option value="2500">2,500+ ac</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Sub-category pills + Night Skiing toggle -->
+        <div class="pill-row" id="subFilterRow"></div>
+        <div class="pill-row">
+          <button class="filter-pill" id="nightSkiingBtn" type="button">Night Skiing</button>
+          <button class="reset-filters-btn" id="resetAllFiltersBtn" type="button">Reset Filters</button>
+        </div>
+      </div>
+
+      <!-- Pass Breakdown / Legend -->
+      <div class="legend-box" id="legendBox">
+        <div class="legend-title">
+          <span>Pass Networks (Click to Filter)</span>
+          <span id="clearPassBtn" style="color:#38bdf8;cursor:pointer;display:none;">Reset</span>
+        </div>
+        <div class="legend-grid" id="legendGrid"></div>
+      </div>
+
+      <!-- Filtered Resort List -->
+      <div class="resort-list" id="resortList"></div>
+    </div>
+  </aside>
+
+  <div id="map"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  // High-contrast palette: Indy = Crisp White, Independent = Near-Black (#18181B), Epic = Orange
+  const PASS_CONFIG = {
+    "Epic":                { color: "#FF6B00", text: "#ffffff" },
+    "Ikon":                { color: "#FACC15", text: "#0f172a" },
+    "Indy":                { color: "#F8FAFC", text: "#0f172a" },
+    "Independent":         { color: "#18181B", text: "#f8fafc" },
+    "Mountain Collective": { color: "#2563EB", text: "#ffffff" },
+    "Power Pass":          { color: "#8B5CF6", text: "#ffffff" },
+    "Freedom Pass":        { color: "#0D9488", text: "#ffffff" },
+    "Powder Alliance":     { color: "#06B6D4", text: "#0f172a" },
+    "Private":             { color: "#64748B", text: "#ffffff" },
+    "None":                { color: "#475569", text: "#e2e8f0" }
+  };
+
+  const CATEGORY_LABELS = {
+    "public":   "Public",
+    "hybrid":   "Weekday Public / Wknd Private",
+    "snowflex": "Snowflex",
+    "indoor":   "Indoor Snow",
+    "private":  "Private Club",
+    "military": "Military Base",
+    "hoa":      "HOA / Community",
+    "tubing":   "Tubing Only"
+  };
+
+  let allResorts = [];
+  let activeTab = "public";
+  let activeSubFilter = "ALL";
+  let activePassFilter = null;
+  let searchQuery = "";
+  let selectedState = "ALL";
+  let maxTicketPrice = null;
+  let minVertical = 0;
+  let minAcres = 0;
+  let nightSkiingOnly = false;
+
+  // Initialize Leaflet Map with Esri World Street Map
+  const map = L.map("map", { zoomControl: true }).setView([39.5, -98.35], 4);
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+    attribution: "Tiles &copy; Esri",
+    maxZoom: 19
+  }).addTo(map);
+  const markerLayer = L.layerGroup().addTo(map);
+
+  function escapeHTML(str) {
+    return String(str || "").replace(/[&<>"']/g, m => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[m]));
+  }
+
+  function parseNumberClean(val) {
+    if (val === undefined || val === null) return null;
+    const cleaned = String(val).replace(/[^0-9.-]+/g, "").trim();
+    if (!cleaned) return null;
+    const num = parseFloat(cleaned);
+    return Number.isFinite(num) ? num : null;
+  }
+
+  function parseBoolClean(val) {
+    const v = String(val || "").trim().toLowerCase();
+    return v === "true" || v === "yes" || v === "1";
+  }
+
+  function normalizeWebsite(raw) {
+    const w = String(raw || "").trim();
+    if (!w || w.toLowerCase() === "[link removed]" || w.toLowerCase() === "n/a") return "";
+    return /^https?:\/\//i.test(w) ? w : "https://" + w;
+  }
+
+  function cleanNotes(raw) {
+    const n = String(raw || "").trim();
+    if (!n || n.toLowerCase() === "[link removed]") return "";
+    return n;
+  }
+
+  // Robust CSV Parser handling quoted fields & commas inside notes
+  function parseCSV(text) {
+    const rows = [];
+    let row = [], cell = "", inQuotes = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i], next = text[i + 1];
+      if (ch === '"') {
+        if (inQuotes && next === '"') { cell += '"'; i++; }
+        else { inQuotes = !inQuotes; }
+      } else if (ch === "," && !inQuotes) {
+        row.push(cell.trim()); cell = "";
+      } else if ((ch === "\n" || ch === "\r") && !inQuotes) {
+        if (ch === "\r" && next === "\n") i++;
+        row.push(cell.trim());
+        if (row.some(c => c !== "")) rows.push(row);
+        row = []; cell = "";
+      } else {
+        cell += ch;
+      }
+    }
+    if (cell.length > 0 || row.length > 0) {
+      row.push(cell.trim());
+      if (row.some(c => c !== "")) rows.push(row);
+    }
+    return rows;
+  }
+
+  function normalizePassName(raw) {
+    const p = raw.trim().toLowerCase();
+    if (!p || p === "none" || p === "n/a") return "None";
+    if (p.includes("epic")) return "Epic";
+    if (p.includes("ikon")) return "Ikon";
+    if (p.includes("indy")) return "Indy";
+    if (p.includes("mountain collective")) return "Mountain Collective";
+    if (p.includes("power")) return "Power Pass";
+    if (p.includes("freedom")) return "Freedom Pass";
+    if (p.includes("powder alliance")) return "Powder Alliance";
+    if (p.includes("private")) return "Private";
+    if (p.includes("independent")) return "Independent";
+    return raw.trim();
+  }
+
+  function normalizeCategory(raw) {
+    const c = (raw || "").trim().toLowerCase();
+    if (!c || c === "public") return "public";
+    if (c.includes("hybrid") || c.includes("semi")) return "hybrid";
+    if (c.includes("snowflex") || c.includes("snowflake")) return "snowflex";
+    if (c.includes("indoor")) return "indoor";
+    if (c.includes("military")) return "military";
+    if (c.includes("hoa")) return "hoa";
+    if (c.includes("private")) return "private";
+    if (c.includes("tubing")) return "tubing";
+    return c;
+  }
+
+  function isCanadianOrInternational(r) {
+    const st = (r.state || "").toUpperCase();
+    const nm = (r.name || "").toLowerCase();
+    return st === "ON" || st === "BC" || st === "AB" || st === "QC" || st === "CAN" || nm.includes("loch lomond");
+  }
+
+  // SVG Pie / Circle Marker Generator (visited ring only shown on My Progress tab)
+  function createMarkerIcon(passes, showVisitedRing) {
+    const validPasses = passes.filter(p => p !== "None");
+    const colors = validPasses.length
+      ? validPasses.map(p => (PASS_CONFIG[p] || PASS_CONFIG["Independent"]).color)
+      : [PASS_CONFIG["None"].color];
+
+    const size = showVisitedRing ? 17 : 13;
+    const r = size / 2;
+    const cx = r, cy = r;
+    const borderColor = showVisitedRing ? "#38bdf8" : "#0f172a";
+    const borderWidth = showVisitedRing ? 2.4 : 1.7;
+
+    let innerSvg = "";
+    if (colors.length === 1) {
+      innerSvg = `<circle cx="${cx}" cy="${cy}" r="${r - borderWidth / 2}" fill="${colors[0]}" stroke="${borderColor}" stroke-width="${borderWidth}"/>`;
+    } else {
+      const sliceAngle = (2 * Math.PI) / colors.length;
+      const rad = r - borderWidth / 2;
+      colors.forEach((col, idx) => {
+        const a1 = idx * sliceAngle - Math.PI / 2;
+        const a2 = (idx + 1) * sliceAngle - Math.PI / 2;
+        const x1 = cx + rad * Math.cos(a1);
+        const y1 = cy + rad * Math.sin(a1);
+        const x2 = cx + rad * Math.cos(a2);
+        const y2 = cy + rad * Math.sin(a2);
+        const largeArc = sliceAngle > Math.PI ? 1 : 0;
+        innerSvg += `<path d="M ${cx} ${cy} L ${x1} ${y1} A ${rad} ${rad} 0 ${largeArc} 1 ${x2} ${y2} Z" fill="${col}"/>`;
+      });
+      innerSvg += `<circle cx="${cx}" cy="${cy}" r="${rad}" fill="none" stroke="${borderColor}" stroke-width="${borderWidth}"/>`;
+    }
+
+    return L.divIcon({
+      className: "",
+      html: `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" style="display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.65));">${innerSvg}</svg>`,
+      iconSize: [size, size],
+      iconAnchor: [r, r]
+    });
+  }
+
+  function buildMoreInfoHTML(r) {
+    const hasNotes = Boolean(r.notes);
+    const hasLink = Boolean(r.website);
+    if (!hasNotes && !hasLink) return "";
+
+    return `
+      <details class="more-info" onclick="event.stopPropagation();">
+        <summary>View more</summary>
+        <div class="more-body">
+          ${hasNotes ? `<div>${escapeHTML(r.notes)}</div>` : ""}
+          ${hasLink ? `<a class="more-link" href="${escapeHTML(r.website)}" target="_blank" rel="noopener noreferrer">Website ↗</a>` : ""}
+        </div>
+      </details>
+    `;
+  }
+
+  function buildPopupHTML(r, passBadges, catBadge, visitedBadge) {
+    const vertStr = r.vertical !== null ? `${r.vertical.toLocaleString()} ft` : "—";
+    const acresStr = r.acres !== null ? `${r.acres.toLocaleString()} ac` : "—";
+    const priceStr = r.ticketPrice !== null ? `$${r.ticketPrice}` : "—";
+    const nightStr = r.nightSkiing ? "Yes" : "No";
+
+    return `
+      <div style="min-width:210px;max-width:265px;">
+        <div class="popup-title">${escapeHTML(r.name)}</div>
+        <div class="popup-meta">${escapeHTML(r.state)}${isCanadianOrInternational(r) ? " (Canada)" : ""}</div>
+        <div class="popup-stats">
+          <div><strong>Vertical:</strong> ${vertStr}</div>
+          <div><strong>Acres:</strong> ${acresStr}</div>
+          <div><strong>Ticket:</strong> ${priceStr}</div>
+          <div><strong>Night:</strong> ${nightStr}</div>
+        </div>
+        <div class="badges">${passBadges}${catBadge}${visitedBadge}</div>
+        ${buildMoreInfoHTML(r)}
+      </div>
+    `;
+  }
+
+  // Tab Membership Rules
+  function belongsToTab(r, tab) {
+    const intl = isCanadianOrInternational(r);
+    if (tab === "public") {
+      return !intl && ["public", "hybrid", "snowflex", "indoor"].includes(r.category);
+    }
+    if (tab === "private") {
+      return ["private", "military", "hoa", "hybrid"].includes(r.category);
+    }
+    if (tab === "tubing") {
+      return r.category === "tubing";
+    }
+    if (tab === "progress") {
+      return r.visited;
+    }
+    return true;
+  }
+
+  function updateTabCounts() {
+    document.getElementById("cnt-public").textContent = allResorts.filter(r => belongsToTab(r, "public")).length;
+    document.getElementById("cnt-private").textContent = allResorts.filter(r => belongsToTab(r, "private")).length;
+    document.getElementById("cnt-tubing").textContent = allResorts.filter(r => belongsToTab(r, "tubing")).length;
+    document.getElementById("cnt-progress").textContent = allResorts.filter(r => belongsToTab(r, "progress")).length;
+  }
+
+  function renderSubFilters() {
+    const row = document.getElementById("subFilterRow");
+    let options = [];
+
+    if (activeTab === "public") {
+      options = [
+        { id: "ALL", label: "All Public" },
+        { id: "public", label: "Standard" },
+        { id: "hybrid", label: "Hybrid" },
+        { id: "snowflex", label: "Snowflex" },
+        { id: "indoor", label: "Indoor" }
+      ];
+    } else if (activeTab === "private") {
+      options = [
+        { id: "ALL", label: "All Restricted" },
+        { id: "private", label: "Private Clubs" },
+        { id: "military", label: "Military" },
+        { id: "hoa", label: "HOA" },
+        { id: "hybrid", label: "Hybrid" }
+      ];
+    } else if (activeTab === "progress") {
+      options = [
+        { id: "ALL", label: "All Visited" },
+        { id: "US", label: "U.S. Only" },
+        { id: "INTL", label: "International" }
+      ];
+    } else {
+      options = [];
+    }
+
+    row.innerHTML = options.map(opt => `
+      <button class="filter-pill ${activeSubFilter === opt.id ? "active" : ""}" data-sub="${opt.id}" type="button">
+        ${opt.label}
+      </button>
+    `).join("");
+
+    row.querySelectorAll(".filter-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeSubFilter = btn.dataset.sub;
+        renderAll();
+      });
+    });
+
+    document.getElementById("nightSkiingBtn").classList.toggle("active", nightSkiingOnly);
+  }
+
+  function renderStats(tabBaseResorts) {
+    const grid = document.getElementById("statsGrid");
+
+    if (activeTab === "public") {
+      const totalUS = tabBaseResorts.length;
+      const standardCount = tabBaseResorts.filter(r => r.category === "public").length;
+      const specialtyCount = tabBaseResorts.filter(r => r.category !== "public").length;
+
+      grid.innerHTML = `
+        <div class="stat-card">
+          <div class="stat-val">${totalUS}</div>
+          <div class="stat-lbl">U.S. Public</div>
+          <div class="stat-sub">Total Pool</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">${standardCount}</div>
+          <div class="stat-lbl">Standard</div>
+          <div class="stat-sub">Public Hills</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">${specialtyCount}</div>
+          <div class="stat-lbl">Hybrid / Spec</div>
+          <div class="stat-sub">Included</div>
+        </div>
+      `;
+    } else if (activeTab === "private") {
+      const privOnly = tabBaseResorts.filter(r => r.category === "private").length;
+      const milCount = tabBaseResorts.filter(r => r.category === "military").length;
+      const hoaHyb = tabBaseResorts.filter(r => r.category === "hoa" || r.category === "hybrid").length;
+
+      grid.innerHTML = `
+        <div class="stat-card">
+          <div class="stat-val">${tabBaseResorts.length}</div>
+          <div class="stat-lbl">Total Listed</div>
+          <div class="stat-sub">Restricted View</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">${privOnly} / ${milCount}</div>
+          <div class="stat-lbl">Clubs / Mil</div>
+          <div class="stat-sub">Access Rules</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">${hoaHyb}</div>
+          <div class="stat-lbl">HOA & Hybrid</div>
+          <div class="stat-sub">Conditional</div>
+        </div>
+      `;
+    } else if (activeTab === "tubing") {
+      const statesCovered = new Set(tabBaseResorts.map(r => r.state).filter(Boolean)).size;
+      grid.innerHTML = `
+        <div class="stat-card">
+          <div class="stat-val">${tabBaseResorts.length}</div>
+          <div class="stat-lbl">Tubing Hills</div>
+          <div class="stat-sub">Dedicated List</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">${statesCovered}</div>
+          <div class="stat-lbl">States</div>
+          <div class="stat-sub">Tracked</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">0</div>
+          <div class="stat-lbl">In Public Tally</div>
+          <div class="stat-sub">Excluded</div>
+        </div>
+      `;
+    } else if (activeTab === "progress") {
+      const usVisited = tabBaseResorts.filter(r => !isCanadianOrInternational(r)).length;
+      const intlVisited = tabBaseResorts.filter(r => isCanadianOrInternational(r)).length;
+      const totalDays = tabBaseResorts.reduce((acc, r) => acc + (r.days || 0), 0);
+
+      grid.innerHTML = `
+        <div class="stat-card">
+          <div class="stat-val">${tabBaseResorts.length}</div>
+          <div class="stat-lbl">Resorts Ridden</div>
+          <div class="stat-sub">${usVisited} U.S. + ${intlVisited} Intl</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">${totalDays}</div>
+          <div class="stat-lbl">Total Days</div>
+          <div class="stat-sub">Personal Log</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">${new Set(tabBaseResorts.map(r => r.state).filter(Boolean)).size}</div>
+          <div class="stat-lbl">States / Prov</div>
+          <div class="stat-sub">Ridden</div>
+        </div>
+      `;
+    }
+  }
+
+  function renderLegend(tabBaseResorts) {
+    const box = document.getElementById("legendBox");
+    const grid = document.getElementById("legendGrid");
+    const clearBtn = document.getElementById("clearPassBtn");
+
+    if (activeTab === "tubing") {
+      box.style.display = "none";
+      return;
+    }
+    box.style.display = "block";
+    clearBtn.style.display = activePassFilter ? "inline" : "none";
+
+    const passOrder = [
+      "Epic", "Ikon", "Indy", "Independent",
+      "Mountain Collective", "Power Pass", "Freedom Pass", "Powder Alliance", "Private"
+    ];
+
+    const counts = {};
+    passOrder.forEach(p => counts[p] = 0);
+    tabBaseResorts.forEach(r => {
+      r.passes.forEach(p => {
+        if (counts[p] !== undefined) counts[p]++;
+      });
+    });
+
+    const visiblePasses = passOrder.filter(p => counts[p] > 0 || (activeTab === "public" && p !== "Private"));
+
+    grid.innerHTML = visiblePasses.map(p => {
+      const cfg = PASS_CONFIG[p] || PASS_CONFIG["Independent"];
+      const isSelected = activePassFilter === p;
+      return `
+        <div class="legend-item ${isSelected ? "selected" : ""}" data-pass="${p}">
+          <div class="legend-left">
+            <span class="swatch" style="background:${cfg.color};"></span>
+            <span class="legend-name">${p}</span>
+          </div>
+          <span class="legend-cnt">${counts[p]}</span>
+        </div>
+      `;
+    }).join("");
+
+    grid.querySelectorAll(".legend-item").forEach(item => {
+      item.addEventListener("click", () => {
+        const p = item.dataset.pass;
+        activePassFilter = (activePassFilter === p) ? null : p;
+        renderAll();
+      });
+    });
+  }
+
+  function populateStateDropdown(tabBaseResorts) {
+    const sel = document.getElementById("stateFilter");
+    const states = Array.from(new Set(tabBaseResorts.map(r => r.state).filter(Boolean))).sort();
+    sel.innerHTML = `<option value="ALL">All States (${states.length})</option>` +
+      states.map(st => `<option value="${st}" ${selectedState === st ? "selected" : ""}>${st}</option>`).join("");
+  }
+
+  function resetAllFilters() {
+    activeSubFilter = "ALL";
+    activePassFilter = null;
+    selectedState = "ALL";
+    searchQuery = "";
+    maxTicketPrice = null;
+    minVertical = 0;
+    minAcres = 0;
+    nightSkiingOnly = false;
+
+    document.getElementById("searchInput").value = "";
+    document.getElementById("stateFilter").value = "ALL";
+    document.getElementById("maxPriceFilter").value = "ALL";
+    document.getElementById("minVertFilter").value = "0";
+    document.getElementById("minAcresFilter").value = "0";
+    document.getElementById("nightSkiingBtn").classList.remove("active");
+  }
+
+  function renderAll() {
+    const tabBase = allResorts.filter(r => belongsToTab(r, activeTab));
+    const isProgressTab = activeTab === "progress";
+
+    renderSubFilters();
+    renderStats(tabBase);
+    renderLegend(tabBase);
+    populateStateDropdown(tabBase);
+
+    const filtered = tabBase.filter(r => {
+      if (activeSubFilter !== "ALL") {
+        if (isProgressTab) {
+          if (activeSubFilter === "US" && isCanadianOrInternational(r)) return false;
+          if (activeSubFilter === "INTL" && !isCanadianOrInternational(r)) return false;
+        } else if (r.category !== activeSubFilter) {
+          return false;
+        }
+      }
+      if (activePassFilter && !r.passes.includes(activePassFilter)) return false;
+      if (selectedState !== "ALL" && r.state !== selectedState) return false;
+
+      if (maxTicketPrice !== null) {
+        if (r.ticketPrice === null || r.ticketPrice > maxTicketPrice) return false;
+      }
+      if (minVertical > 0) {
+        if (r.vertical === null || r.vertical < minVertical) return false;
+      }
+      if (minAcres > 0) {
+        if (r.acres === null || r.acres < minAcres) return false;
+      }
+      if (nightSkiingOnly && !r.nightSkiing) return false;
+
+      if (searchQuery) {
+        const q = searchQuery.toLowerCase();
+        const matchName = r.name.toLowerCase().includes(q);
+        const matchState = r.state.toLowerCase().includes(q);
+        const matchPass = r.passes.some(p => p.toLowerCase().includes(q));
+        const matchNotes = r.notes.toLowerCase().includes(q);
+        if (!matchName && !matchState && !matchPass && !matchNotes) return false;
+      }
+      return true;
+    });
+
+    markerLayer.clearLayers();
+    const listEl = document.getElementById("resortList");
+    listEl.innerHTML = "";
+
+    filtered.forEach(r => {
+      const passBadges = r.passes.map(p => {
+        const cfg = PASS_CONFIG[p] || PASS_CONFIG["Independent"];
+        return `<span class="badge" style="background:${cfg.color};color:${cfg.text};">${escapeHTML(p)}</span>`;
+      }).join("");
+
+      const catBadge = (activeTab !== "public" && r.category !== "public") || r.category === "hybrid"
+        ? `<span class="badge cat-badge">${escapeHTML(CATEGORY_LABELS[r.category] || r.category)}</span>`
+        : "";
+
+      const visitedBadge = (isProgressTab && r.visited)
+        ? `<span class="badge visited-badge">Visited${r.days ? ` (${r.days}d)` : ""}</span>`
+        : "";
+
+      const specBits = [];
+      if (r.vertical !== null) specBits.push(`${r.vertical.toLocaleString()} ft`);
+      if (r.acres !== null) specBits.push(`${r.acres.toLocaleString()} ac`);
+      if (r.ticketPrice !== null) specBits.push(`$${r.ticketPrice}`);
+      if (r.nightSkiing) specBits.push("Night");
+
+      if (!isNaN(r.lat) && !isNaN(r.lng)) {
+        const marker = L.marker([r.lat, r.lng], {
+          icon: createMarkerIcon(r.passes, isProgressTab && r.visited)
+        });
+        marker.bindPopup(buildPopupHTML(r, passBadges, catBadge, visitedBadge));
+        marker.addTo(markerLayer);
+        r._marker = marker;
+      }
+
+      const card = document.createElement("div");
+      card.className = "resort-card";
+      card.innerHTML = `
+        <div class="resort-top">
+          <div class="resort-name">${escapeHTML(r.name)}</div>
+          <div class="resort-state">${escapeHTML(r.state)}</div>
+        </div>
+        ${specBits.length ? `<div class="resort-specs">${specBits.map(s => `<span>${escapeHTML(s)}</span>`).join(" • ")}</div>` : ""}
+        <div class="badges">${passBadges}${catBadge}${visitedBadge}</div>
+        ${buildMoreInfoHTML(r)}
+      `;
+      card.addEventListener("click", () => {
+        if (r._marker && !isNaN(r.lat) && !isNaN(r.lng)) {
+          map.setView([r.lat, r.lng], 10);
+          r._marker.openPopup();
+        }
+      });
+      listEl.appendChild(card);
+    });
+  }
+
+  // Event Listeners
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeTab = btn.dataset.tab;
+      activeSubFilter = "ALL";
+      activePassFilter = null;
+      selectedState = "ALL";
+      renderAll();
+    });
+  });
+
+  document.getElementById("searchInput").addEventListener("input", e => {
+    searchQuery = e.target.value.trim();
+    renderAll();
+  });
+
+  document.getElementById("stateFilter").addEventListener("change", e => {
+    selectedState = e.target.value;
+    renderAll();
+  });
+
+  document.getElementById("maxPriceFilter").addEventListener("change", e => {
+    maxTicketPrice = e.target.value === "ALL" ? null : parseFloat(e.target.value);
+    renderAll();
+  });
+
+  document.getElementById("minVertFilter").addEventListener("change", e => {
+    minVertical = parseInt(e.target.value, 10) || 0;
+    renderAll();
+  });
+
+  document.getElementById("minAcresFilter").addEventListener("change", e => {
+    minAcres = parseInt(e.target.value, 10) || 0;
+    renderAll();
+  });
+
+  document.getElementById("nightSkiingBtn").addEventListener("click", () => {
+    nightSkiingOnly = !nightSkiingOnly;
+    renderAll();
+  });
+
+  document.getElementById("resetAllFiltersBtn").addEventListener("click", () => {
+    resetAllFilters();
+    renderAll();
+  });
+
+  document.getElementById("clearPassBtn").addEventListener("click", () => {
+    activePassFilter = null;
+    renderAll();
+  });
+
+  // Load CSV
+  fetch("resorts.csv?v=" + Date.now())
+    .then(res => res.text())
+    .then(text => {
+      const rows = parseCSV(text);
+      const headers = rows[0].map(h => h.toLowerCase().trim());
+      const idx = {
+        name: headers.indexOf("name"),
+        state: headers.indexOf("state"),
+        lat: headers.indexOf("lat") !== -1 ? headers.indexOf("lat") : headers.indexOf("latitude"),
+        lng: headers.indexOf("lng") !== -1 ? headers.indexOf("lng") : (headers.indexOf("lon") !== -1 ? headers.indexOf("lon") : headers.indexOf("longitude")),
+        visited: headers.indexOf("visited"),
+        days: headers.indexOf("days"),
+        pass: headers.indexOf("pass"),
+        category: headers.indexOf("category"),
+        vertical: headers.indexOf("vertical"),
+        acres: headers.indexOf("acres"),
+        ticketPrice: headers.indexOf("weekday_ticket_price") !== -1 ? headers.indexOf("weekday_ticket_price") : headers.indexOf("ticket_price"),
+        nightSkiing: headers.indexOf("night_skiing"),
+        website: headers.indexOf("website"),
+        notes: headers.indexOf("notes")
+      };
+
+      allResorts = rows.slice(1).map(r => {
+        const rawPasses = (idx.pass !== -1 && r[idx.pass]) ? r[idx.pass].split(";") : ["Independent"];
+        const passes = Array.from(new Set(rawPasses.map(normalizePassName)));
+        return {
+          name: r[idx.name] || "Unnamed Resort",
+          state: r[idx.state] || "",
+          lat: parseFloat(r[idx.lat]),
+          lng: parseFloat(r[idx.lng]),
+          visited: parseBoolClean(idx.visited !== -1 ? r[idx.visited] : ""),
+          days: parseInt(r[idx.days], 10) || 0,
+          passes,
+          category: normalizeCategory(idx.category !== -1 ? r[idx.category] : ""),
+          vertical: idx.vertical !== -1 ? parseNumberClean(r[idx.vertical]) : null,
+          acres: idx.acres !== -1 ? parseNumberClean(r[idx.acres]) : null,
+          ticketPrice: idx.ticketPrice !== -1 ? parseNumberClean(r[idx.ticketPrice]) : null,
+          nightSkiing: idx.nightSkiing !== -1 ? parseBoolClean(r[idx.nightSkiing]) : false,
+          website: idx.website !== -1 ? normalizeWebsite(r[idx.website]) : "",
+          notes: idx.notes !== -1 ? cleanNotes(r[idx.notes]) : ""
+        };
+      });
+
+      updateTabCounts();
+      renderAll();
+    });
+</script>
+</body>
+</html>
