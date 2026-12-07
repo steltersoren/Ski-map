@@ -1,503 +1,503 @@
-name,state,lat,lng,visited,days,pass,category
-"Big Moose Mountain Ski Area, ME",ME,45.49915,-69.70622,FALSE,0,Indy,
-"Hunter Mountain, NY",NY,42.2035,-74.2276,FALSE,0,Epic,
-"Saddleback Mountain, ME",ME,44.9429,-70.5247,FALSE,0,Indy,
-"Cranor Hill Municipal Ski Hill, CO",CO,38.58495,-106.89598,FALSE,0,Independent,
-"Bousquet Mountain, MA",MA,42.415,-73.27964,FALSE,0,Indy,
-"Mont du Lac, WI",WI,46.65007,-92.28411,FALSE,0,Indy,
-"Hidden Valley Resort, PA",PA,40.05892,-79.25252,FALSE,0,Epic,
-"Wolf Creek Ski Area, CO",CO,37.46296,-106.78625,FALSE,0,Independent,
-"Sierra-at-Tahoe Ski Resort, CA",CA,38.7963,-120.0746,FALSE,0,Ikon; Powder Alliance,
-"Middlebury College Snow Bowl, VT",VT,43.93265,-72.95558,FALSE,0,Indy,
-"Hidden Valley, MO",MO,38.53656,-90.6535,FALSE,0,Epic,
-"Chestnut Mountain Resort, IL",IL,42.31781,-90.39793,TRUE,2,Indy,
-"Tamarack Resort, ID",ID,44.68307,-116.14055,TRUE,1,Indy,
-"Holiday Valley, NY",NY,42.25749,-78.6767,FALSE,0,Independent,
-"Quarry Road Trails, ME",ME,44.5836,-69.65694,FALSE,0,Independent,
-"Blacktail Mountain Ski Area, MT",MT,48.02288,-114.37408,FALSE,0,Powder Alliance,
-"Summit Mountain, MI",MI,44.94717,-85.18742,FALSE,0,Independent,
-"Copper Mountain, CO",CO,39.47859,-106.16511,FALSE,0,Ikon,
-"Ober Mountain, TN",TN,35.70167,-83.56026,FALSE,0,Independent,
-"Hermon Mountain, ME",ME,44.7797,-68.96002,FALSE,0,Independent,
-"Cranmore Mountain Resort, NH",NH,44.05877,-71.09921,FALSE,0,Independent,
-"Wildcat Mountain, NH",NH,44.25798,-71.23153,FALSE,0,Epic,
-"Antelope Butte, WY",WY,44.60498,-107.51217,FALSE,0,Indy,
-"Snobowl Bike and Ski area, NV",NV,40.90833,-115.85781,FALSE,0,Independent,
-"Spruce Mountain Ski Slope, ME",ME,44.47733,-70.20528,FALSE,0,Independent,
-"Schweitzer Mountain Resort, ID",ID,48.37882,-116.61502,FALSE,0,Ikon,
-"Birch Hill Ski and Snowboard Area, AK",AK,64.8616,-147.62459,FALSE,0,Private,Military
-"Skytop’s Ski Hill, PA",PA,41.23997,-75.23516,FALSE,0,Independent,
-"Pomerelle Mountain Resort, ID",ID,42.31398,-113.61339,TRUE,2,Indy,
-"Saw Creek Estates Ski Area, PA",PA,41.12679,-75.0503,FALSE,0,Private,HOA
-"Stowe Mountain Resort, VT",VT,44.52963,-72.79086,FALSE,0,Epic,
-"Mt. McSauba, MI",MI,45.33489,-85.24621,FALSE,0,Independent,
-"Bolton Valley Resort, VT",VT,44.39589,-72.85353,FALSE,0,Indy,
-"Montana Snowbowl, MT",MT,47.02147,-114.00395,TRUE,2,Indy,
-"Mountain Creek, NJ",NJ,41.17811,-74.51618,FALSE,0,Independent,
-"Buffalo Ski Club, NY",NY,42.6773,-78.69603,FALSE,0,Indy,Hybrid
-"Steamboat Ski Resort, CO",CO,40.45649,-106.7628,FALSE,0,Ikon,
-"Wild Mountain, MN",MN,45.488,-92.70904,FALSE,0,Ikon,
-"Sun Valley - Dollar Mountain, ID",ID,43.68219,-114.34338,FALSE,0,Ikon; Mountain Collective,
-"Loveland Basin Ski Area, CO",CO,39.67847,-105.91046,TRUE,4,Indy; Powder Alliance,
-"Arapahoe Basin, CO",CO,39.6287,-105.87581,TRUE,1,Ikon,
-"Villa Olivia, IL",IL,42.0128,-88.22103,FALSE,0,Independent,
-"Eldora, CO",CO,39.9406,-105.59586,FALSE,0,Ikon,
-"Powderhouse Hill Ski Area, ME",ME,43.23615,-70.8022,FALSE,0,Independent,
-"Sapphire Valley Ski Resort, NC",NC,35.12313,-83.05936,FALSE,0,Independent,
-"Alpine Valley, OH",OH,41.52839,-81.26112,FALSE,0,Epic,
-"Mt. Holly Ski & Snowboard Resort, MI",MI,42.82923,-83.56491,FALSE,0,Independent,
-"Camden Snow Bowl, ME",ME,44.21363,-69.14031,FALSE,0,Indy,
-"Hard'Ack Ski Area, VT",VT,44.81586,-73.06709,FALSE,0,Independent,
-"Mount Peter, NY",NY,41.24675,-74.29346,FALSE,0,Independent,
-"Gladstone Ski Hill, MI",MI,45.86057,-87.03647,FALSE,0,Independent,
-"Cottonwood Butte Ski Hill, ID",ID,46.07326,-116.45754,FALSE,0,Independent,
-"Canaan Valley Ski Resort, WV",WV,39.00531,-79.43762,FALSE,0,Indy,
-"Cascade Mountain, WI",WI,43.49933,-89.51396,FALSE,0,Independent,
-"The Homestead Ski Area, VA",VA,37.99495,-79.81926,FALSE,0,Independent,
-"Magic Mountain Resort, ID",ID,42.18644,-114.28687,FALSE,0,Indy,
-"Rotarun Ski Area, ID",ID,43.49481,-114.36542,FALSE,0,Independent,
-"Plymouth Notch, VT",VT,43.53081,-72.75056,FALSE,0,Independent,
-"Mount Eyak Ski Area, AK",AK,60.55198,-145.74051,FALSE,0,Indy,
-"Eaglecrest Ski Area, AK",AK,58.26754,-134.51101,FALSE,0,Indy; Freedom Pass; Powder Alliance,
-"Chipmunk Ski Hill, ID",ID,44.46931,-114.32176,FALSE,0,Independent,
-"Arctic Valley Ski Area, AK",AK,61.24635,-149.52294,FALSE,0,Indy,
-"Jackson Hole Mountain Resort, WY",WY,43.59596,-110.84706,FALSE,0,Ikon; Mountain Collective,
-"Blackhawk Ski Club, WI",WI,43.08477,-89.56861,FALSE,0,Private,Private
-"Mad River Mountain, OH",OH,40.31607,-83.67553,FALSE,0,Epic,
-"Bear Creek Mountain Resort Ski Slopes, PA",PA,40.47495,-75.62977,FALSE,0,Independent,
-"Titus Mountain, NY",NY,44.75407,-74.24,FALSE,0,Indy,
-"Great Divide Ski Area, MT",MT,46.75173,-112.32478,TRUE,1,Independent,
-"Alta Ski Area, UT",UT,40.5815,-111.62292,FALSE,0,Ikon; Mountain Collective,
-"Ski Quechee, VT",VT,43.65978,-72.4455,FALSE,0,Independent,
-"Angel Fire Resort, NM",NM,36.37989,-105.24362,FALSE,0,Powder Alliance,
-"Shawnee Mountain, PA",PA,41.03589,-75.07907,FALSE,0,Indy,
-"McCauley Mountain Ski Area, NY",NY,43.69567,-74.96178,FALSE,0,Freedom Pass,
-"Labrador Mountain, NY",NY,42.73966,-76.03553,FALSE,0,Independent,
-"Pine Knob Ski & Snowboard Resort, MI",MI,42.74389,-83.36613,FALSE,0,Independent,
-"Afton Alps, MN",MN,44.85388,-92.78558,FALSE,0,Epic,
-"Andes Tower Hills, MN",MN,45.8512,-95.62063,FALSE,0,Indy,
-"Park City Mountain Resort, UT",UT,40.65339,-111.55393,FALSE,0,Epic,
-"Black Mountain of Maine, ME",ME,44.57973,-70.6215,FALSE,0,Indy,
-"Christmas Mountain, WI",WI,43.60708,-89.86279,FALSE,0,Independent,
-"Heavenly Mountain Resort, NV",CA,38.93386,-119.90748,FALSE,0,Epic,
-"Snow Snake Ski Resort, MI",MI,43.95855,-84.7825,FALSE,0,Independent,
-"Dry Hill Ski Area, NY",NY,43.92974,-75.90187,FALSE,0,Indy,
-"Sleeping Giant Winter Sports Area, WY",WY,44.49001,-109.94401,FALSE,0,Independent,
-"Kelly Canyon Ski Resort, ID",ID,43.63947,-111.62327,TRUE,1,Indy,
-"Ausblick Ski Hill, WI",WI,43.13385,-88.2666,FALSE,0,Private,Private
-"Crotched Mountain Ski & Ride, NH",NH,43.00768,-71.87829,FALSE,0,Epic,
-"Northeast Slopes, VT",VT,44.07113,-72.25277,FALSE,0,Independent,
-"Snowbasin Resort, UT",UT,41.19932,-111.86262,FALSE,0,Ikon; Mountain Collective,
-"Huff Hills Ski Resort, ND",ND,46.62517,-100.7263,FALSE,0,Indy,
-"Cherry Peak Ski Area, UT",UT,41.92197,-111.75449,FALSE,0,Indy; Freedom Pass,
-"Four Lakes Village, IL",IL,41.78067,-88.08376,FALSE,0,Independent,
-"Lost Trail, ID",MT,45.69703,-113.9575,FALSE,0,Indy,
-"Boyne Mountain, MI",MI,45.16749,-84.94407,FALSE,0,Ikon,
-"Black River Basin, MI",MI,46.5024,-90.00323,FALSE,0,Independent,
-"Appalachian Mountain Ski Area, NC",NC,36.17416,-81.66264,FALSE,0,Independent,
-"Granite Peak Ski Area, WI",WI,44.92531,-89.68406,FALSE,0,Ikon,
-"Leavenworth Ski Hill, WA",WA,47.6142,-120.66948,FALSE,0,Independent,
-"Wisp Resort, MD",MD,39.54986,-79.372,FALSE,0,Independent,
-"Spring Mountain Ski Area, PA",PA,40.27075,-75.4536,FALSE,0,Independent,
-"Echo Valley Ski Area, WA",WA,47.9372,-120.05839,FALSE,0,Independent,
-"Timberline Lodge Ski Area, OR",OR,45.33457,-121.71429,FALSE,0,Powder Alliance,
-"Waterville Valley Resort, NH",NH,43.96008,-71.53482,FALSE,0,Indy,
-"Little Ski Hill, ID",ID,44.92811,-116.16123,FALSE,0,Independent,
-"Peek'n Peak Ski Area, NY",NY,42.06384,-79.74043,FALSE,0,Indy,
-"Blue Mountain Resort, PA",PA,40.81538,-75.51159,FALSE,0,Ikon,
-"Anthony Lakes Mountain Resort, OR",OR,44.96036,-118.23998,FALSE,0,Independent,
-"Tyrol Basin Ski And Snowboard Area, WI",WI,43.04583,-89.78492,FALSE,0,Indy,
-"Smugglers' Notch Resort, VT",VT,44.57114,-72.76987,FALSE,0,Indy,
-"Bear Canyon, MT",MT,45.60359,-110.92322,FALSE,0,Independent,
-"Mt. Hood Skibowl, OR",OR,45.29342,-121.77479,FALSE,0,Indy; Powder Alliance,
-"Jack Frost Mountain Resort, PA",PA,41.11026,-75.65176,FALSE,0,Epic,
-"Sugarbush Resort, VT",VT,44.15237,-72.91127,FALSE,0,Ikon,
-"Attitash Mountain Resort, NH",NH,44.07485,-71.23735,FALSE,0,Epic,
-"Bittersweet, MI",MI,42.46489,-85.76113,FALSE,0,Independent,
-"Pico Mountain Resort, VT",VT,43.6517,-72.84051,FALSE,0,Ikon,
-"Mt. La Crosse, WI",WI,43.74464,-91.18521,FALSE,0,Indy,
-"Stevens Pass, WA",WA,47.7355,-121.08754,FALSE,0,Epic,
-"Bruce Mound Winter Sports Area, WI",WI,44.44522,-90.79055,FALSE,0,Indy,
-"Big Snow American Dream, NJ",NJ,40.81029,-74.07035,FALSE,0,Independent,Indoor
-"Blizzard Mountain, ID",ID,43.50629,-113.56354,FALSE,0,Independent,
-"Mad River Glen, VT",VT,44.19869,-72.92576,FALSE,0,Independent,
-"Tahoe Donner Downhill Ski Area, CA",CA,39.35111,-120.26354,FALSE,0,Independent,
-"Porcupine Mountains Winter Sports Complex, MI",MI,46.81481,-89.65419,FALSE,0,Independent,
-"Seven Springs Mountain Resort, PA",PA,40.02282,-79.30138,FALSE,0,Epic,
-"Wilmot Mountain, WI",WI,42.49858,-88.1913,FALSE,0,Epic,
-"Sahalie Ski Club, WA",WA,47.43164,-121.41593,FALSE,0,Private,Private
-"Mount Abram, ME",ME,44.37629,-70.71115,FALSE,0,Indy,
-"Dutch Henry Ski Hill, CO",CO,39.23777,-106.30378,FALSE,0,Independent,
-"Pocono Ranch Lands Ski Mountain, PA",PA,41.16339,-74.961,FALSE,0,Private,HOA
-"Sleepy Hollow Sports Park, IA",IA,41.58814,-93.53463,FALSE,0,Independent,Snowflex
-"Mohawk Mountain Ski Area, CT",CT,41.83586,-73.31049,FALSE,0,Indy,
-"Nashoba Valley Ski Area, MA",MA,42.5426,-71.44876,FALSE,0,Independent,
-"Lookout Pass, ID",MT,47.45034,-115.71601,FALSE,0,Independent,
-"Terry Peak Ski Area, SD",SD,44.3331,-103.83171,TRUE,2,Indy,
-"Abenaki Ski Area, NH",NH,43.60441,-71.22644,FALSE,0,Independent,
-"Cedar Pass, CA",CA,41.55435,-120.26614,FALSE,0,Independent,
-"Granite Gorge Ski Area, NH",NH,42.96877,-72.21268,FALSE,0,Independent,
-"Sipapu Ski and Summer Resort, NM",NM,36.1498,-105.55304,FALSE,0,Power Pass,
-"Purgatory Resort, CO",CO,37.62572,-107.83783,FALSE,0,Power Pass,
-"Roundtop Mountain Resort, PA",PA,40.10824,-76.92884,FALSE,0,Epic,
-"Berkshire East Ski Resort, MA",MA,42.61492,-72.87219,FALSE,0,Indy,
-"King Pine, NH",NH,43.8669,-71.08709,FALSE,0,Indy,
-"Ski Butternut, MA",MA,42.17858,-73.31902,FALSE,0,Indy; Freedom Pass,
-"Baker Mountain Ski Area, ME",ME,45.08693,-69.90946,FALSE,0,Independent,
-"Bristol Mountain Ski Resort, NY",NY,42.74314,-77.41487,FALSE,0,Independent,
-"Willard Mountain, NY",NY,43.0212,-73.5197,FALSE,0,Independent,
-"Soldier Mountain Ski Area, ID",ID,43.4895,-114.84016,FALSE,0,Indy,
-"Elk Mountain Ski Resort, PA",PA,41.71967,-75.55791,FALSE,0,Independent,
-"Sugar Bowl Resort, CA",CA,39.29929,-120.33245,FALSE,0,Mountain Collective,
-"Cortina Valley, NY",NY,42.18442,-74.11978,FALSE,0,Independent,
-"Hillberg Ski Area, AK",AK,61.27448,-149.8171,FALSE,0,Private,Military
-"Veterans Memorial Ski Area, NH",NH,43.44298,-71.69112,FALSE,0,Independent,
-"Cloudmont Ski Hill, AL",AL,34.53435,-85.60133,FALSE,0,Independent,
-"Loup Loup Ski Bowl, WA",WA,48.392,-119.91863,FALSE,0,Indy,
-"Beaver Creek, CO",CO,39.59784,-106.53042,FALSE,0,Epic,
-"Beartooth Basin Summer Ski Area, WY",WY,44.9772,-109.43536,FALSE,0,Independent,
-"49° North Mountain Resort, WA",WA,48.29194,-117.56613,FALSE,0,Indy,
-"Northstar at Tahoe Resort, CA",CA,39.25648,-120.13921,FALSE,0,Epic,
-"Kirkwood Mountain Resort, CA",CA,38.67586,-120.06496,FALSE,0,Epic,
-"Detroit Mountain, MN",MN,46.81537,-95.78406,FALSE,0,Indy,
-"Wissahickon Ski Club, PA",PA,40.07455,-75.27508,FALSE,0,Private,Private
-"Pinnacle Ski Club, ME",ME,44.79577,-69.38867,FALSE,0,Private,Private
-"Sundance Resort, UT",UT,40.37928,-111.58658,FALSE,0,Independent,
-"Mount Snow, VT",VT,42.9614,-72.90767,FALSE,0,Epic,
-"Greek Peak Mountain Resort, NY",NY,42.50107,-76.14295,FALSE,0,Indy,
-"National Winter Activity Center, NJ",NJ,41.18404,-74.47997,FALSE,0,Independent,
-"Lee's Ski Hill, CO",CO,38.0189,-107.66893,FALSE,0,Independent,
-"Brantling Ski Slopes, NY",NY,43.14911,-77.067,FALSE,0,Independent,
-"Schuss Mountain, MI",MI,44.94369,-85.13627,FALSE,0,Indy,
-"Hilltop Ski Area, AK",AK,61.14087,-149.73914,FALSE,0,Indy,
-"Burke Mountain Resort, VT",VT,44.58023,-71.89926,FALSE,0,Indy,
-"Mount Pleasant of Edinboro, PA",PA,41.85126,-80.07449,FALSE,0,Independent,
-"Ragged Mountain Resort, NH",NH,43.47869,-71.84403,FALSE,0,Indy,
-"Black Mountain, NH",NH,44.1726,-71.16527,FALSE,0,Indy; Freedom Pass,
-"Red Hill Outing Club, NH",NH,43.74875,-71.41771,FALSE,0,Independent,
-"Big Bear Ski Resort, PA",PA,41.52561,-75.02108,FALSE,0,Independent,
-"Hunt Hollow Ski Club, NY",NY,42.6425,-77.48254,FALSE,0,Indy,Hybrid
-"Norway Mountain Ski Resort, MI",MI,45.79122,-87.86761,FALSE,0,Freedom Pass,
-"Ski Santa Fe, Santa Fe, NM",NM,35.79045,-105.78965,FALSE,0,Independent,
-"Alpine Valley Ski Area, MI",MI,42.65388,-83.52286,FALSE,0,Independent,
-"Bald Mountain Ski Area, ID",ID,46.56955,-115.87155,FALSE,0,Independent,
-"Quoggy Jo Ski Center, ME",ME,46.72386,-67.92893,FALSE,0,Independent,
-"Tenney Mountain Resort, NH",NH,43.74458,-71.77053,FALSE,0,Indy,
-"Mission Ridge, WA",WA,47.28242,-120.40926,FALSE,0,Indy; Powder Alliance,
-"Sitzmark Ski Hill, WA",WA,48.86329,-119.16084,FALSE,0,Independent,
-"Keystone, CO",CO,39.56778,-105.9351,TRUE,1,Epic,
-"Buena Vista Ski Area, MN",MN,47.65837,-94.87699,FALSE,0,Independent,
-"Mount Rose Ski Tahoe, NV",NV,39.31844,-119.88258,FALSE,0,Independent,
-"Great Bear Recreation Park, SD",SD,43.5771,-96.6646,FALSE,0,Independent,
-"Mount Sunapee, NH",NH,43.32436,-72.07539,FALSE,0,Epic,
-"Heiliger Huegel Ski Club, WI",WI,43.25265,-88.31272,FALSE,0,Private,Private
-"Plattekill Mountain Ski Area, NY",NY,42.28738,-74.65691,FALSE,0,Freedom Pass,
-"Sunburst Ski Area, WI",WI,43.49528,-88.2241,FALSE,0,Independent,
-"Teton Pass Ski Resort, MT",MT,47.93066,-112.81122,FALSE,0,Independent,
-"Harrington Hill, VT",VT,43.83513,-72.37116,FALSE,0,Independent,
-"Loon Mountain Resort, NH",NH,44.04456,-71.635,FALSE,0,Ikon,
-"Grand Targhee Resort, WY",WY,43.78253,-110.94526,FALSE,0,Mountain Collective,
-"Snowflex, VA",VA,37.35282,-79.16591,FALSE,0,Independent,Snowflex
-"Stratton Mountain Resort, VT",VT,43.1005,-72.90385,FALSE,0,Ikon,
-"Dartmouth Skiway, NH",NH,43.78745,-72.09384,FALSE,0,Indy,
-"Palisades Tahoe Alpine Meadows, CA",CA,39.15422,-120.23848,FALSE,0,Ikon,
-"Tubing Hill, AK",AK,64.65031,-146.97934,FALSE,0,None,Tubing
-"Snow Creek, MO",MO,39.46547,-94.96901,FALSE,0,Epic,
-"Vail, CO",CO,39.60174,-106.349,TRUE,1,Epic,
-"Saskadena Six, VT",VT,43.66289,-72.54703,FALSE,0,Indy,
-"The Hermitage Club at Haystack Mountain, VT",VT,42.92378,-72.90139,FALSE,0,Private,Private
-"Crystal Mountain, WA",WA,46.93368,-121.49114,FALSE,0,Ikon,
-"Echo Mountain, CO",CO,39.68549,-105.52071,FALSE,0,Indy,
-"Eagle Rock Ski Resort, PA",PA,40.9266,-76.10681,FALSE,0,Private,HOA
-"Cannonsburg Ski Area, MI",MI,43.05117,-85.50225,FALSE,0,Independent,
-"Big Powderhorn Mountain Resort, MI",MI,46.5064,-90.0938,FALSE,0,Indy,
-"Snowbird, UT",UT,40.56645,-111.65258,FALSE,0,Ikon; Mountain Collective,
-"Skeetawk, AK",AK,61.74314,-149.23724,FALSE,0,Indy,
-"Ski Sundown, CT",CT,41.88293,-72.9422,FALSE,0,Independent,
-"Mt. Spokane, WA",WA,47.92653,-117.10916,FALSE,0,Freedom Pass,
-"Taos Ski Valley, NM",NM,36.58053,-105.451,FALSE,0,Ikon; Mountain Collective,
-"Mount Pisgah Ski Center, NY",NY,44.34402,-74.12664,FALSE,0,Independent,
-"Granby Ranch, CO",CO,40.03057,-105.90286,TRUE,2,Indy,
-"Brundage Mountain, ID",ID,45.00108,-116.14345,TRUE,2,Indy,
-"Willamette Pass, OR",OR,43.60627,-122.02243,FALSE,0,Power Pass,
-"Bretton Woods Ski Area, NH",NH,44.25067,-71.46665,FALSE,0,Independent,
-"Woods Valley, NY",NY,43.2992,-75.37969,FALSE,0,Independent,
-"Lutsen Mountains, MN",MN,47.65853,-90.72199,FALSE,0,Ikon,
-"Snowhaven, ID",ID,45.86782,-116.09315,FALSE,0,Independent,
-"Lee Canyon, NV",NV,36.30014,-115.67997,FALSE,0,Power Pass,
-"Chapman Hill Recreation Area, CO",CO,37.28219,-107.86813,FALSE,0,Independent,
-"Woodward, UT",UT,40.75237,-111.58347,FALSE,0,Independent,
-"Meadowlark Ski Area, WY",WY,44.16091,-107.2174,FALSE,0,Independent,
-"West Mountain Ski Resort, NY",NY,43.28882,-73.7349,FALSE,0,Indy,
-"Powder Ridge, MN",MN,45.34383,-94.30783,FALSE,0,Indy,
-"Nordic Mountain, WI",WI,44.12021,-89.18206,FALSE,0,Indy; Freedom Pass,
-"The Hideout, PA",PA,41.43098,-75.35792,FALSE,0,Private,HOA
-"Victor Constant Ski Area, NY",NY,41.39288,-73.98207,FALSE,0,Private,Military
-"Windham Mountain Club, NY",NY,42.2931,-74.25757,FALSE,0,Ikon,
-"Hatley Pointe, NC",NC,35.95062,-82.50863,FALSE,0,Indy,
-"Fox Hill Ski Area, WI",WI,43.3745,-88.25193,FALSE,0,Private,Private
-"Mount Bohemia, MI",MI,47.39011,-88.0101,FALSE,0,Independent,
-"Hyland Hills Ski Area, MN",MN,44.84362,-93.36485,FALSE,0,Indy,
-"Ski Cloudcroft, NM",NM,32.94853,-105.70801,FALSE,0,Independent,
-"Montage Mountain Ski Area, PA",PA,41.35269,-75.65887,FALSE,0,Indy,
-"Cochran's Ski Area, VT",VT,44.39279,-72.98173,FALSE,0,Indy,
-"Ski Brule, MI",MI,46.02842,-88.70572,FALSE,0,Indy,
-"Whitefish Mountain Resort, MT",MT,48.49387,-114.34495,FALSE,0,Independent,
-"Villa Roma Ski Area, NY",NY,41.76338,-74.97101,FALSE,0,Independent,
-"Warner Canyon Ski Area, OR",OR,42.23317,-120.29707,FALSE,0,Independent,
-"Brighton Resort, UT",UT,40.59272,-111.57788,FALSE,0,Ikon,
-"Aspen Snowmass, CO",CO,39.1862,-106.94829,FALSE,0,Ikon; Mountain Collective,
-"Crystal Mountain, MI",MI,44.52318,-85.99762,FALSE,0,Indy; Freedom Pass,
-"Brandywine Ski Resort, OH",OH,41.28385,-81.55531,FALSE,0,Epic,
-"Newcomb Ski Slope, NY",NY,43.96002,-74.17569,FALSE,0,Independent,
-"Killington Resort, VT",VT,43.61032,-72.79578,FALSE,0,Ikon,
-"Hoodoo Ski Area, OR",OR,44.40413,-121.87998,FALSE,0,Indy,
-"Buck Hill, MN",MN,44.72348,-93.28546,FALSE,0,Independent,
-"Mystic Mountain Ski Area, PA",PA,39.81421,-79.54905,FALSE,0,Independent,
-"Mont Ripley Ski Area, MI",MI,47.13053,-88.56015,FALSE,0,Freedom Pass,
-"Sugar Mountain Resort, NC",NC,36.12776,-81.86686,FALSE,0,Independent,
-"Ski Bradford, MA",MA,42.74342,-71.05687,FALSE,0,Independent,
-"The Mountain Top at Grand Geneva Resort & Spa, WI",WI,42.61102,-88.38787,FALSE,0,Indy,
-"Solitude Mountain Resort, UT",UT,40.61262,-111.60414,FALSE,0,Ikon,
-"Lyndon Outing Club, VT",VT,44.53207,-71.98355,FALSE,0,Independent,
-"Ski Sawmill Family Resort, PA",PA,41.51745,-77.29161,FALSE,0,Indy,
-"Magic Mountain Ski Area, VT",VT,43.19623,-72.76535,FALSE,0,Indy,
-"Mount Zion Ski Area, MI",MI,46.47561,-90.16526,FALSE,0,Independent,
-"Whitecap Mountain, WI",WI,46.40446,-90.40493,FALSE,0,Independent,
-"Pleasant Mountain, ME",ME,44.05202,-70.81691,FALSE,0,Indy,
-"Deer Valley Resort, UT",UT,40.61147,-111.47461,FALSE,0,Ikon,
-"Sun Valley - Bald Mountain, ID",ID,43.65961,-114.39198,FALSE,0,Ikon; Mountain Collective,
-"Mammoth Mountain, CA",CA,37.63954,-119.02601,FALSE,0,Ikon,
-"Sugarloaf, ME",ME,45.04947,-70.31567,FALSE,0,Ikon; Mountain Collective,
-"Grill Hill, VT",VT,43.72862,-72.28058,FALSE,0,Independent,
-"Storrs Hill Ski Area, NH",NH,43.63357,-72.25219,FALSE,0,Independent,
-"Alyeska Resort, AK",AK,60.9607,-149.08345,FALSE,0,Ikon,
-"Blue Knob, PA",PA,40.29294,-78.55919,FALSE,0,Indy,
-"Mount Greylock Ski Club, MA",MA,42.63239,-73.21409,FALSE,0,Independent,
-"Arrowhead Recreation Area, NH",NH,43.35996,-72.33142,FALSE,0,Independent,
-"Brattleboro Ski Hill, VT",VT,42.84642,-72.58579,FALSE,0,Independent,
-"Caberfae Peaks, MI",MI,44.24198,-85.71801,FALSE,0,Indy; Freedom Pass,
-"Telluride Ski Area, CO",CO,37.91572,-107.83895,FALSE,0,Epic,
-"Seven Oaks, IA",IA,42.02975,-93.95458,TRUE,5,Freedom Pass,
-"Boyce Park Ski Area, PA",PA,40.45981,-79.74863,FALSE,0,Independent,
-"Silverton Mountain, CO",CO,37.87306,-107.65685,FALSE,0,Independent,
-"Discovery Ski Area, MT",MT,46.26529,-113.25104,FALSE,0,Independent,
-"Beaver Mountain, UT",UT,41.97206,-111.55221,TRUE,2,Indy,
-"Sunlight Mountain Resort, CO",CO,39.39232,-107.33889,TRUE,1,Indy; Freedom Pass,
-"Snow King Mountain, WY",WY,43.46515,-110.75817,TRUE,1,Indy; Powder Alliance,
-"Buckskin Hills Ski + Tubing Hill, UT",UT,40.47898,-109.4316,FALSE,0,Independent,
-"Laurel Mountain Ski Resort, PA",PA,40.16712,-79.1692,FALSE,0,Epic,
-"Titcomb Mountain, ME",ME,44.64825,-70.17141,FALSE,0,Independent,
-"Red Lodge Mountain, MT",MT,45.18811,-109.35471,TRUE,2,Indy,
-"Jiminy Peak Resort, MA",MA,42.5498,-73.28634,FALSE,0,Independent,
-"Crested Butte Mountain Resort, CO",CO,38.89652,-106.94293,FALSE,0,Epic,
-"Whaleback Mountain, NH",NH,43.59802,-72.18295,FALSE,0,Indy; Freedom Pass,
-"Cuchara Mountain Resort, CO",CO,37.34266,-105.131,FALSE,0,Indy,
-"Ski Cooper, CO",CO,39.35533,-106.2865,TRUE,1,Freedom Pass; Powder Alliance,
-"Catamount Mountain Resort, NY",MA,42.16581,-73.47862,FALSE,0,Indy,
-"Monarch Mountain, CO",CO,38.51373,-106.34162,FALSE,0,Independent,
-"Boston Mills Ski Resort, OH",OH,41.26443,-81.56543,FALSE,0,Epic,
-"Mt. Holiday, MI",MI,44.74166,-85.51546,FALSE,0,Independent,
-"Holimont, NY",NY,42.2697,-78.68683,FALSE,0,Independent,Hybrid
-"Gunstock Recreation Area, NH",NH,43.53567,-71.36643,FALSE,0,Independent,
-"Devil's Head Ski Area, WI",WI,43.42245,-89.62789,FALSE,0,Independent,
-"Hesperus Ski Area, CO",CO,37.29696,-108.05697,FALSE,0,Power Pass,
-"Brian Head Resort, UT",UT,37.69122,-112.84688,FALSE,0,Power Pass,
-"Campgaw Mountain Ski Area, NJ",NJ,41.05939,-74.1971,FALSE,0,Independent,
-"Mount Kato Ski Area, MN",MN,44.13034,-94.03663,FALSE,0,Indy,
-"Silver Mountain Resort, ID",ID,47.49825,-116.12898,TRUE,1,Indy; Powder Alliance,
-"Mt Baker, WA",WA,48.85451,-121.66594,FALSE,0,Independent,
-"Maple Ski Ridge, NY",NY,42.81596,-74.03372,FALSE,0,Independent,
-"Perfect North Slopes, IN",IN,39.14677,-84.88718,FALSE,0,Independent,
-"Giants Ridge Resort, MN",MN,47.56729,-92.31532,FALSE,0,Independent,
-"Hogadon Basin Ski Area, WY",WY,42.74725,-106.34073,FALSE,0,Independent,
-"Big Sky Resort, MT",MT,45.28175,-111.41594,FALSE,0,Ikon; Mountain Collective,
-"Ferguson Ridge Ski Area, OR",OR,45.27816,-117.11415,FALSE,0,Independent,
-"Lost Valley Ski Area, ME",ME,44.13996,-70.28414,FALSE,0,Freedom Pass,
-"Boyne Highlands Resort, MI",MI,45.47666,-84.94344,FALSE,0,Ikon,
-"Locust Lake Village Ski Hill, PA",PA,41.14247,-75.55993,FALSE,0,Private,HOA
-"Big Boulder Ski Resort Area, PA",PA,41.04832,-75.60144,FALSE,0,Epic,
-"Whiteface Mountain Ski Center, NY",NY,44.36676,-73.88315,FALSE,0,Independent,
-"White Pass Ski Area, WA",WA,46.62208,-121.39679,FALSE,0,Indy; Powder Alliance,
-"Kanc Recreation Area, NH",NH,44.05381,-71.66288,FALSE,0,Independent,
-"Mt. Bachelor, OR",OR,43.98752,-121.68571,FALSE,0,Ikon,
-"Welch Village, MN",MN,44.55564,-92.73045,FALSE,0,Independent,
-"Powder Mountain Ski Resort, UT",UT,41.37928,-111.7618,FALSE,0,Independent,
-"Jay Peak Resort, VT",VT,44.93641,-72.51369,FALSE,0,Indy,
-"Breckenridge, CO",CO,39.47494,-106.07991,FALSE,0,Epic,
-"Gore Mountain, NY",NY,43.68027,-74.01808,FALSE,0,Independent,
-"Oglebay Ski and Snowboard Area, WV",WV,40.1095,-80.65204,FALSE,0,Independent,
-"Pats Peak, NH",NH,43.15666,-71.79468,FALSE,0,Indy,
-"Mount Ski Gull, MN",MN,46.44553,-94.37811,FALSE,0,Independent,
-"Mount Jefferson Ski Area, ME",ME,45.35433,-68.28248,FALSE,0,Independent,
-"Kendall Mountain Recreation Area, CO",CO,37.81153,-107.65553,FALSE,0,Independent,
-"Kissing Bridge, NY",NY,42.59971,-78.65788,FALSE,0,Independent,
-"McIntyre Ski Area, NH",NH,43.00561,-71.4405,FALSE,0,Indy; Freedom Pass,
-"Lake City Ski Hill, CO",CO,38.01026,-107.31379,FALSE,0,Independent,
-"The Vermont Tech Rope Tow, VT",VT,43.93649,-72.61127,FALSE,0,Independent,
-"Pine Mountain Ski Hill, MI",MI,45.83726,-88.08684,FALSE,0,Indy,
-"Nordic Valley Resort (Wolf Mountain), UT",UT,41.3006,-111.86722,FALSE,0,Power Pass,
-"Howelson Hill Ski Area, CO",CO,40.48159,-106.83964,FALSE,0,Independent,
-"Winter Park Resort, CO",CO,39.87293,-105.786,FALSE,0,Ikon,
-"Mt Brighton, MI",MI,42.53964,-83.80899,FALSE,0,Epic,
-"Big Rock Mountain, ME",ME,46.52387,-67.82191,FALSE,0,Indy,
-"Thrill Hills, ND",ND,46.53169,-97.93852,FALSE,0,Independent,
-"Frost Fire Park, ND",ND,48.91093,-98.06702,FALSE,0,Independent,
-"Mt. Hood Meadows Ski Resort, OR",OR,45.3398,-121.66482,FALSE,0,Indy,
-"Bogus Basin Mountain Recreation Area, ID",ID,43.76903,-116.09322,FALSE,0,Freedom Pass; Powder Alliance,
-"Belleayre Mountain Ski Center, NY",NY,42.12894,-74.50248,FALSE,0,Independent,
-"Jackson Creek Summit, MI",MI,46.50357,-89.97361,FALSE,0,Indy,
-"Ascutney Outdoors, VT",VT,43.46247,-72.46388,FALSE,0,Independent,
-"Bellows Falls Ski Tow, VT",VT,43.12836,-72.45457,FALSE,0,Independent,
-"Camelback Mountain Resort, PA",PA,41.0486,-75.35092,FALSE,0,Ikon,
-"Homewood Ski Area, CA",CA,39.07794,-120.17299,FALSE,0,Independent,
-"Bear Valley, CA",CA,38.48488,-120.04887,FALSE,0,Indy; Powder Alliance,
-"Mount Southington Ski Area, CT",CT,41.58137,-72.92914,FALSE,0,Freedom Pass,
-"Wintergreen Ski Resort, VA",VA,37.9179,-78.93956,FALSE,0,Indy,
-"Okemo Mountain, VT",VT,43.40859,-72.73278,FALSE,0,Epic,
-"Alpine Valley Resort, WI",WI,42.73342,-88.42738,FALSE,0,Independent,
-"Nub's Nob, MI",MI,45.46706,-84.90147,TRUE,1,Indy,
-"Mount Prospect Ski Tow, NH",NH,44.45592,-71.57392,FALSE,0,Independent,
-"Bromley Mountain Ski Resort, Bromley Mountain, VT",VT,43.22073,-72.93753,FALSE,0,Independent,
-"Song Mountain Resort, NY",NY,42.77076,-76.16198,FALSE,0,Independent,
-"Wasatch Peaks Ranch, UT",UT,41.09662,-111.83233,FALSE,0,Private,Private
-"Palisades Tahoe Olympic Valley, CA",CA,39.19191,-120.25513,FALSE,0,Ikon,
-"Campton Mountain, NH",NH,43.86631,-71.60984,FALSE,0,Independent,
-"Powder Ridge Ski Area, CT",CT,41.50225,-72.73887,FALSE,0,Independent,
-"The Summit at Snoqualmie, WA",WA,47.42084,-121.42132,FALSE,0,Ikon,
-"Cannon Mountain, NH",NH,44.16953,-71.70188,FALSE,0,Indy,
-"Sundown Mountain Resort, IA",IA,42.51662,-90.82291,FALSE,0,Indy,
-"Bridger Bowl, MT",MT,45.81585,-110.91359,TRUE,2,Independent,
-"Utah Olympic Park, UT",UT,40.70803,-111.56533,FALSE,0,Independent,Snowflex
-"Hickory Ski Center, NY",NY,43.47427,-73.81705,FALSE,0,Independent,
-"Missaukee Mountain, MI",MI,44.3923,-85.22792,FALSE,0,Independent,
-"Paul Bunyan, WI",WI,45.32553,-88.52427,FALSE,0,Indy,
-"Bryce Resort, VA",VA,38.81373,-78.76671,FALSE,0,Indy,
-"Cazenovia Ski Club, NY",NY,42.97715,-75.8527,FALSE,0,Private,Private
-"Massanutten Resort, VA",VA,38.39785,-78.76048,FALSE,0,Indy,
-"White Pine Resort, WY",WY,42.973,-109.75102,TRUE,1,Indy,
-"Badger Mountain Ski Area, WA",WA,47.61128,-120.12962,FALSE,0,Independent,
-"Pine Creek Ski Area, WY",WY,42.10297,-110.82883,FALSE,0,Independent,
-"Snow Valley Mountain Resort, CA",CA,34.21448,-117.0363,FALSE,0,Independent,
-"Sunrise Park Resort, AZ",AZ,33.95546,-109.56691,FALSE,0,Independent,
-"Dodge Ridge Ski Area, CA",CA,38.18992,-119.93933,FALSE,0,Indy; Powder Alliance,
-"Bottineau Winter Park, ND",ND,48.95052,-100.47194,FALSE,0,Indy,
-"Triangle Sports Area, WI",WI,44.51098,-87.95001,FALSE,0,Independent,
-"Oak Mountain Ski Center, NY",NY,43.51719,-74.36216,FALSE,0,Independent,
-"Yawgoo Valley Ski Area, RI",RI,41.51703,-71.52976,FALSE,0,Freedom Pass,
-"Treetops Sylvan Resort, MI",MI,45.03808,-84.59176,FALSE,0,Indy,
-"Ski Land (Mt Aurora), AK",AK,65.04578,-147.40992,FALSE,0,Indy,
-"Plumtree, IL",IL,42.16597,-89.89081,FALSE,0,Independent,
-"Dixie Summit, OR",OR,44.53821,-118.5977,FALSE,0,Independent,
-"June Mountain, CA",CA,37.75366,-119.07566,FALSE,0,Ikon,
-"Snowshoe Mountain, WV",WV,38.42216,-79.99334,FALSE,0,Ikon,
-"Ski Ward, MA",MA,42.30001,-71.68111,FALSE,0,Indy,
-"Camp Ethan Allen, VT",VT,44.47648,-72.9448,FALSE,0,Private,Military
-"Mulligan's Hollow, MI",MI,43.05618,-86.23915,FALSE,0,Independent,
-"Proctor Ski Area, NH",NH,43.43085,-71.83045,FALSE,0,Independent,
-"Mountain Green, UT",UT,41.165,-111.72842,FALSE,0,Independent,
-"Mt. Baldy, CA",CA,34.27243,-117.61025,FALSE,0,Independent,
-"Powers Bluff, WI",WI,44.52977,-90.07175,FALSE,0,Independent,
-"Little Switzerland, WI",WI,43.3383,-88.2807,FALSE,0,Freedom Pass,
-"Granlibakken Ski Resort, CA",CA,39.15436,-120.15378,FALSE,0,Independent,
-"Diamond Peak, NV",NV,39.25359,-119.91605,FALSE,0,Independent,
-"Colorado Adventure Park, CO",CO,39.93792,-105.81799,FALSE,0,None,Tubing
-"Thunder Ridge, NY",NY,41.50829,-73.58098,FALSE,0,Independent,
-"Keyes Peak Ski Area, WI",WI,45.89536,-88.29909,FALSE,0,Independent,
-"Silver Mountain, MI",MI,45.88944,-84.82932,FALSE,0,Independent,
-"Steeplechase Ski & Snowboard, MN",MN,44.245,-92.51437,FALSE,0,Freedom Pass,
-"Big Creek Ski Area, OH",OH,41.64709,-81.18388,FALSE,0,Independent,
-"Swiss Valley Ski Lodge, MI",MI,41.95285,-85.82502,FALSE,0,Indy,
-"Badger Pass Ski Area, CA",CA,37.65917,-119.66232,FALSE,0,Independent,
-"Coffee Mill, MN",MN,44.36049,-92.0426,FALSE,0,Independent,
-"Beartown Ski Area, NY",NY,44.76407,-73.5837,FALSE,0,Independent,
-"Wachusett Mountain Ski Area, MA",MA,42.49561,-71.88679,FALSE,0,Independent,
-"Sunday River, ME",ME,44.46687,-70.87441,FALSE,0,Ikon; Mountain Collective,
-"Snow Summit, CA",CA,34.22764,-116.8905,FALSE,0,Ikon,
-"Dynamite Hill, NY",NY,43.65908,-73.79694,FALSE,0,Independent,
-"Big Valley, MI",MI,46.33505,-85.52221,FALSE,0,Independent,
-"Crystella Ski Hill, MI",MI,46.09269,-88.34082,FALSE,0,Independent,
-"Cooper Spur Ski Area, OR",OR,45.4125,-121.6054,FALSE,0,Indy,
-"Pajarito Mountain, NM",NM,35.89093,-106.39257,FALSE,0,Power Pass; Freedom Pass,
-"Spirit Mountain, MN",MN,46.71384,-92.21406,TRUE,1,Indy,
-"Cataloochee Ski Area, NC",NC,35.55875,-83.08958,FALSE,0,Indy,
-"Sault Seal, MI",MI,46.47604,-84.34548,FALSE,0,Independent,
-"Soda Springs, CA",CA,39.31916,-120.38422,FALSE,0,Independent,
-"Cockaigne Ski Resort, NY",NY,42.26445,-79.16645,FALSE,0,Independent,
-"Camp 10, WI",WI,45.55015,-89.50403,FALSE,0,Indy,
-"Liberty Mountain Resort, PA",PA,39.75909,-77.36847,FALSE,0,Epic,
-"Chester Bowl, MN",MN,46.8124,-92.09666,FALSE,0,Independent,
-"Eagle Point, UT",UT,38.32223,-112.37802,FALSE,0,Indy,
-"Snow Park at Alpine Hills, IL",IL,42.2593,-89.03149,FALSE,0,Independent,
-"Northampton Park, NY",NY,43.18541,-77.87542,FALSE,0,Independent,
-"Big Bear Mountain, CA",CA,34.21973,-116.8605,FALSE,0,Ikon,
-"Mount Ashland, OR",OR,42.08326,-122.71284,FALSE,0,Indy; Freedom Pass,
-"Boreal Mountain Resort, CA",CA,39.33145,-120.34812,FALSE,0,Independent,
-"Royal Mountain, NY",NY,43.08362,-74.50713,FALSE,0,Independent,
-"Donner Ski Ranch, CA",CA,39.32132,-120.33698,FALSE,0,Indy,
-"Lakeridge, CT",CT,41.87389,-73.10077,FALSE,0,Independent,
-"Hickory Hills, MI",MI,44.7691,-85.66583,FALSE,0,Independent,
-"Timber Ridge Ski Area, MI",MI,42.39139,-85.78159,FALSE,0,Independent,
-"Otis Ridge, MA",MA,42.19546,-73.10131,FALSE,0,Independent,
-"Winterplace Ski Resort, WV",WV,37.59514,-81.11927,FALSE,0,Indy,
-"Beech Mountain Resort, NC",NC,36.18888,-81.87949,FALSE,0,Freedom Pass,
-"Lonesome Pine Trails, ME",ME,47.24245,-68.59487,FALSE,0,Independent,
-"Camillus, NY",NY,43.03577,-76.28538,FALSE,0,Independent,
-"Val Bialas Ski Center, NY",NY,43.08451,-75.24995,FALSE,0,Independent,
-"Whitetail Resort, PA",PA,39.74369,-77.93768,FALSE,0,Epic,
-"Cosmic Hill, VT",VT,44.25448,-72.75198,FALSE,0,Independent,
-"Bluewood, WA",WA,46.07638,-117.85119,FALSE,0,Indy,
-"China Peak Mountain Resort, CA",CA,37.22644,-119.15805,FALSE,0,Indy; Powder Alliance,
-"Snowy Range, WY",WY,41.3377,-106.18015,FALSE,0,Independent,
-"Petoskey Winter Sports Park, MI",MI,45.37597,-84.94497,FALSE,0,Independent,
-"Paoli Peaks, IN",IN,38.55778,-86.51028,FALSE,0,Epic,
-"Powderhorn, CO",CO,39.06057,-108.1522,FALSE,0,Indy,
-"Swain Ski & Snowboard Resort, NY",NY,42.47311,-77.85496,FALSE,0,Indy,
-"Ski Apache, NM",NM,33.39427,-105.80119,FALSE,0,Independent,
-"Alta Sierra Ski Resort, CA",CA,35.71003,-118.55931,FALSE,0,Independent,
-"The Homestead, MI",MI,44.91629,-85.96508,FALSE,0,Independent,
-"Holiday Mountain, NY",NY,41.62767,-74.61073,FALSE,0,Independent,
-"Mount Itasca, MN",MN,47.284,-93.44891,FALSE,0,Independent,
-"Arizona Snowbowl, AZ",AZ,35.32924,-111.69799,FALSE,0,Power Pass,
-"Snow Trails, OH",OH,40.67107,-82.50187,FALSE,0,Independent,
-"Chestnut Ridge, NY",NY,42.72205,-78.74579,FALSE,0,Independent,
-"Red River Ski Area, NM",NM,36.70077,-105.40867,FALSE,0,Indy; Freedom Pass,
-"Hurricane Ridge, WA",WA,47.97098,-123.49448,FALSE,0,Independent,
-"Sandia Peak Ski Area, NM",NM,35.20141,-106.42333,FALSE,0,Power Pass,
-"Mount Lemmon Ski Valley, AZ",AZ,32.44574,-110.78049,FALSE,0,Independent,
-"Deer Mountain Village, SD",SD,44.30843,-103.81844,FALSE,0,Independent,
-"Christie Mountain Ski Area, WI",WI,45.50755,-91.38342,FALSE,0,Indy,
-"Otsego Club, MI",MI,45.03208,-84.65095,FALSE,0,Private,Private
-"Blue Hills Ski Area, MA",MA,42.21528,-71.11917,FALSE,0,Independent,
-"Meany Lodge, WA",WA,47.2786,-121.31957,FALSE,0,Private,Private
-"Mt. Shasta Ski Park, CA",CA,41.32734,-122.20077,FALSE,0,Indy; Powder Alliance,
-"Trollhaugen Ski Area, WI",WI,45.34961,-92.62196,FALSE,0,Indy,
-"Timberline Mountain, WV",WV,39.03652,-79.39684,FALSE,0,Independent,
-"Crescent Hill, IA",IA,41.39437,-95.86208,FALSE,0,Independent,
-"Ski Snowstar, IL",IL,41.42458,-90.7475,TRUE,1,Indy,
-"Covington Ski Hill, MI",MI,46.54461,-88.55783,FALSE,0,Independent,
-"Pebble Creek, ID",ID,42.77376,-112.15168,FALSE,0,Indy,
-"Mountain High, CA",CA,34.37005,-117.68953,FALSE,0,Indy; Powder Alliance,
-"Forest Springs, WI",WI,45.35728,-90.22093,FALSE,0,Independent,
-"Ridin-Hy, NY",NY,43.63267,-73.74002,FALSE,0,Independent,Hybrid
-"Skaneateles Ski Club, NY",NY,42.91564,-76.33189,FALSE,0,Private,Private
-"Double H Ranch (Hidden Valley), NY",NY,43.37595,-73.78972,FALSE,0,Private,Private
-"Sky Tavern, NV",NV,39.33687,-119.87273,FALSE,0,Independent,
-"Kewaunee County Winter Park, WI",WI,44.46031,-87.55902,FALSE,0,Independent,
-"Kettlebowl, WI",WI,45.27181,-88.90008,FALSE,0,Independent,
-"Easton Ski Area, MA",MA,42.53991,-72.59555,FALSE,0,Independent,
-"Mount Ashwabay, WI",WI,46.77568,-90.89685,FALSE,0,Independent,
-"Turner Mountain, MT",MT,48.60632,-115.64145,FALSE,0,Independent,
-"Marquette Mountain, MI",MI,46.50833,-87.42,FALSE,0,Indy,
-"Snow Ridge, NY",NY,43.6398,-75.42063,FALSE,0,Indy,
-"Coppervale, CA",CA,40.34551,-120.90423,FALSE,0,Independent,
-"Maverick Mountain Ski Area, MT",MT,45.43406,-113.12768,FALSE,0,Independent,
-"Bear Paw Ski Bowl, MT",MT,48.1642,-109.67016,FALSE,0,Independent,
-"Yellowstone Club, MT",MT,45.23966,-111.43264,FALSE,0,Private,Private
-"Mt. Eustis, NH",NH,44.29715,-71.77577,FALSE,0,Independent,
-"Showdown, MT",MT,46.83607,-110.70837,FALSE,0,Indy,
-"Adventure Mountain, MI",MI,46.77189,-89.09017,FALSE,0,Independent,
-"Tussey Mountain, PA",PA,40.76839,-77.75262,FALSE,0,Indy,
-"Crystal Ridge, WI",WI,42.92042,-88.01628,FALSE,0,Freedom Pass,
-"Moose Mountain, AK",,64.9406,-147.9906,FALSE,0,Indy,
-Loch Lomond,ON,48.3069,-89.3353,TRUE,1,Indy,
+name,state,lat,lng,visited,days,pass,category,vertical,acres,weekday_ticket_price,night_skiing,website,notes
+"Big Moose Mountain Ski Area, ME",ME,45.49915,-69.70622,FALSE,0,Indy,,"1,700",400,$50,FALSE,https://skibigmoose.com/,Non-profit 501(c)(3) ski area; cat skiing available
+"Hunter Mountain, NY",NY,42.2035,-74.2276,FALSE,0,Epic,,"1,600",320,$110,FALSE,[link removed],Epic Pass resort; dynamic ticket pricing
+"Saddleback Mountain, ME",ME,44.9429,-70.5247,FALSE,0,Indy,,"2,000",600,$109,FALSE,https://www.saddlebackmaine.com/,Indy Pass resort
+"Cranor Hill Municipal Ski Hill, CO",CO,38.58495,-106.89598,FALSE,0,Independent,,300,40,$35,FALSE,https://www.gunnisonco.gov/departments/parks___recreation/cranor_ski_area.php,City-owned; no snowmaking; closed for 2026 season
+"Bousquet Mountain, MA",MA,42.415,-73.27964,FALSE,0,Indy,,750,200,$65,TRUE,https://www.bousquetmountain.com/,Indy Pass; night skiing available
+"Mont du Lac, WI",WI,46.65007,-92.28411,FALSE,0,Indy,,310,65,$55,TRUE,https://www.mdlresort.com/,Indy Pass; night skiing available
+"Hidden Valley Resort, PA",PA,40.05892,-79.25252,FALSE,0,Epic,,470,110,$75,TRUE,https://www.hiddenvalleyresort.com/,Epic Pass resort; night skiing available
+"Wolf Creek Ski Area, CO",CO,37.46296,-106.78625,FALSE,0,Independent,,"1,604","1,600",$91,FALSE,https://wolfcreekski.com/,Independent; high average snowfall
+"Sierra-at-Tahoe Ski Resort, CA",CA,38.7963,-120.0746,FALSE,0,Ikon; Powder Alliance,,"2,212","2,000",$129,FALSE,https://www.sierraattahoe.com/,Ikon & Powder Alliance; dynamic pricing
+"Middlebury College Snow Bowl, VT",VT,43.93265,-72.95558,FALSE,0,Indy,,"1,050",115,$65,TRUE,https://www.middleburysnowbowl.com/,Indy Pass; night skiing on select nights
+"Hidden Valley, MO",MO,38.53656,-90.6535,FALSE,0,Epic,,320,65,$65,TRUE,https://www.hiddenvalleyski.com/,Epic Pass resort; night skiing available
+"Chestnut Mountain Resort, IL",IL,42.31781,-90.39793,TRUE,2,Indy,,475,220,$60,TRUE,https://www.chestnutmtn.com/,Indy Pass; night skiing available
+"Tamarack Resort, ID",ID,44.68307,-116.14055,TRUE,1,Indy,,"2,800","1,530",$115,FALSE,https://tamarackidaho.com/,Indy Pass; recent terrain & lift expansions
+"Holiday Valley, NY",NY,42.25749,-78.6767,FALSE,0,Independent,,750,290,$85,TRUE,https://www.holidayvalley.com/,Extensive night skiing
+"Quarry Road Trails, ME",ME,44.5836,-69.65694,FALSE,0,Independent,,150,20,$25,TRUE,https://www.quarryroad.org/,Municipal ski area; primarily Nordic with alpine T-bar
+"Blacktail Mountain Ski Area, MT",MT,48.02288,-114.37408,FALSE,0,Powder Alliance,,"1,440","1,000",$65,FALSE,https://blacktailmountain.com/,Top-down resort (base lodge at summit)
+"Summit Mountain, MI",MI,44.94717,-85.18742,FALSE,0,Independent,,300,45,$50,TRUE,https://www.shantycreek.com/,Part of Shanty Creek Resort (Summit Village)
+"Copper Mountain, CO",CO,39.47859,-106.16511,FALSE,0,Ikon,,"2,738","2,538",$199,FALSE,https://www.coppercolorado.com/,Ikon Pass; $99 Thursday promo starting Jan
+"Ober Mountain, TN",TN,35.70167,-83.56026,FALSE,0,Independent,,600,38,$79,TRUE,https://obermountain.com/,Only ski area in Tennessee; aerial tramway access
+"Hermon Mountain, ME",ME,44.7797,-68.96002,FALSE,0,Independent,,350,70,$35,TRUE,https://www.skihermonmountain.com/,Night skiing Wed-Sat
+"Cranmore Mountain Resort, NH",NH,44.05877,-71.09921,FALSE,0,Independent,,"1,200",200,$95,TRUE,https://www.cranmore.com/,Night skiing on select nights & tubing park
+"Wildcat Mountain, NH",NH,44.25798,-71.23153,FALSE,0,Epic,,"2,112",225,$99,FALSE,https://www.skiwildcat.com/,Epic Pass resort; no night skiing
+"Antelope Butte, WY",WY,44.60498,-107.51217,FALSE,0,Indy,,"1,000",225,$58,FALSE,https://antelopebuttefoundation.org/,Non-profit ski area; Wed-Sun operations
+"Snobowl Bike and Ski area, NV",NV,40.90833,-115.85781,FALSE,0,Independent,,700,120,$30,FALSE,[link removed],Community surface-lift hill near Elko
+"Spruce Mountain Ski Slope, ME",ME,44.47733,-70.20528,FALSE,0,Independent,,300,25,$20,TRUE,[link removed],Volunteer-run; Wed-Fri evenings & weekends
+"Schweitzer Mountain Resort, ID",ID,48.37882,-116.61502,FALSE,0,Ikon,,"2,400","2,900",$139,TRUE,https://www.schweitzer.com/,Ikon Pass; night skiing Fri-Sat
+"Birch Hill Ski and Snowboard Area, AK",AK,64.8616,-147.62459,FALSE,0,Private,Military,450,60,$35,TRUE,https://wainwright.armymwr.com/programs/birch-hill-ski-snowboard-area,Military installation (Fort Wainwright); public access with DoD ID/pass
+"Skytop’s Ski Hill, PA",PA,41.23997,-75.23516,FALSE,0,Independent,,200,15,$30,FALSE,https://www.skytop.com/,Resort guest amenity at Skytop Lodge
+"Pomerelle Mountain Resort, ID",ID,42.31398,-113.61339,TRUE,2,Indy,,"1,000",500,$65,TRUE,https://pomerelle.com/,Indy Pass; night skiing Tue-Sat
+"Saw Creek Estates Ski Area, PA",PA,41.12679,-75.0503,FALSE,0,Private,HOA,150,10,,FALSE,https://www.sawcreek.org/,Private HOA community ski hill
+"Stowe Mountain Resort, VT",VT,44.52963,-72.79086,FALSE,0,Epic,,"2,360",485,$189,FALSE,https://www.stowe.com/,Epic Pass resort; dynamic pricing
+"Mt. McSauba, MI",MI,45.33489,-85.24621,FALSE,0,Independent,,140,25,$25,TRUE,[link removed],City-owned rope-tow hill; night skiing
+"Bolton Valley Resort, VT",VT,44.39589,-72.85353,FALSE,0,Indy,,"1,704",300,$99,TRUE,https://www.boltonvalley.com/,Indy Pass; extensive night skiing Tue-Sat
+"Montana Snowbowl, MT",MT,47.02147,-114.00395,TRUE,2,Indy,,"2,600",950,$75,FALSE,https://www.montanasnowbowl.com/,Indy Pass; famous for steep terrain
+"Mountain Creek, NJ",NJ,41.17811,-74.51618,FALSE,0,Independent,,"1,040",167,$89,TRUE,https://www.mountaincreek.com/,Night skiing daily
+"Buffalo Ski Club, NY",NY,42.6773,-78.69603,FALSE,0,Indy,Hybrid,500,225,$65,TRUE,https://www.buffaloskiclub.com/,Hybrid private club with public/Indy Pass access
+"Steamboat Ski Resort, CO",CO,40.45649,-106.7628,FALSE,0,Ikon,,"3,668","3,741",$269,TRUE,https://www.steamboat.com/,Ikon Pass; Mahogany Ridge expansion; night skiing Thu-Mon
+"Wild Mountain, MN",MN,45.488,-92.70904,FALSE,0,Ikon,,300,100,$64,TRUE,https://www.wildmountain.com/,Ikon Pass partner; night skiing
+"Sun Valley - Dollar Mountain, ID",ID,43.68219,-114.34338,FALSE,0,Ikon; Mountain Collective,,628,120,$115,FALSE,https://www.sunvalley.com/,Beginner/terrain park mountain; separate from Bald Mtn
+"Loveland Basin Ski Area, CO",CO,39.67847,-105.91046,TRUE,4,Indy; Powder Alliance,,"2,210","1,800",$129,FALSE,https://skiloveland.com/,Indy & Powder Alliance; Continental Divide
+"Arapahoe Basin, CO",CO,39.6287,-105.87581,TRUE,1,Ikon,,"2,530","1,428",$139,FALSE,https://www.arapahoebasin.com/,Ikon Pass; $80 Wednesday lift ticket promos
+"Villa Olivia, IL",IL,42.0128,-88.22103,FALSE,0,Independent,,180,15,$45,TRUE,https://www.bartlettparks.org/villa-olivia/,Park district operated; night skiing
+"Eldora, CO",CO,39.9406,-105.59586,FALSE,0,Ikon,,"1,400",680,$159,FALSE,https://www.eldora.com/,Ikon Pass; closest major resort to Boulder
+"Powderhouse Hill Ski Area, ME",ME,43.23615,-70.8022,FALSE,0,Independent,,175,15,$10,TRUE,[link removed],Volunteer-run rope tow; Wed/Fri nights & weekends
+"Sapphire Valley Ski Resort, NC",NC,35.12313,-83.05936,FALSE,0,Independent,,200,8,$65,TRUE,https://www.skisapphirevalley.com/,Small resort hill; Thu-Sun & holidays
+"Alpine Valley, OH",OH,41.52839,-81.26112,FALSE,0,Epic,,230,72,$62,TRUE,https://www.alpinevalleyohio.com/,Epic Pass resort; night skiing
+"Mt. Holly Ski & Snowboard Resort, MI",MI,42.82923,-83.56491,FALSE,0,Independent,,350,100,$58,TRUE,https://www.skimtholly.com/,Night skiing daily
+"Camden Snow Bowl, ME",ME,44.21363,-69.14031,FALSE,0,Indy,,950,100,$51,TRUE,https://www.camdensnowbowl.com/,Municipal ski area with ocean views; night skiing Wed-Fri
+"Hard'Ack Ski Area, VT",VT,44.81586,-73.06709,FALSE,0,Independent,,150,20,$0,TRUE,[link removed],Free municipal rope-tow hill
+"Mount Peter, NY",NY,41.24675,-74.29346,FALSE,0,Independent,,400,69,$65,TRUE,https://www.mtpeter.com/,Oldest operating ski area in NY; night skiing
+"Gladstone Ski Hill, MI",MI,45.86057,-87.03647,FALSE,0,Independent,,110,20,$20,TRUE,https://www.gladstonemi.org/,City-owned; evening & weekend hours
+"Cottonwood Butte Ski Hill, ID",ID,46.07326,-116.45754,FALSE,0,Independent,,845,260,$35,FALSE,https://www.cottonwoodbutte.org/,Non-profit community ski hill; weekends & holidays
+"Canaan Valley Ski Resort, WV",WV,39.00531,-79.43762,FALSE,0,Indy,,850,95,$79,FALSE,https://www.canaanresort.com/,State park resort; Indy Pass
+"Cascade Mountain, WI",WI,43.49933,-89.51396,FALSE,0,Independent,,460,175,$89,TRUE,https://www.cascademountain.com/,Kids 12 & under ski free with paid adult; night skiing
+"The Homestead Ski Area, VA",VA,37.99495,-79.81926,FALSE,0,Independent,,700,45,$95,FALSE,https://www.omnihotels.com/hotels/homestead-virginia,Omni Homestead Resort ski area
+"Magic Mountain Resort, ID",ID,42.18644,-114.28687,FALSE,0,Indy,,700,120,$45,FALSE,https://www.magicmountainresort.com/,Indy Pass; Thu-Sun operations
+"Rotarun Ski Area, ID",ID,43.49481,-114.36542,FALSE,0,Independent,,475,35,$30,TRUE,https://www.rotarun.org/,Non-profit community hill; Wed/Fri night skiing
+"Plymouth Notch, VT",VT,43.53081,-72.75056,FALSE,0,Private,Closed,200,20,,FALSE,,Small community/private tow; No operation since 2018
+"Mount Eyak Ski Area, AK",AK,60.55198,-145.74051,FALSE,0,Indy,,800,200,$40,FALSE,https://www.mteyak.org/,Indy Pass; single chairlift; Thu-Sun operations
+"Eaglecrest Ski Area, AK",AK,58.26754,-134.51101,FALSE,0,Indy; Freedom Pass; Powder Alliance,,"1,620",640,$74,FALSE,https://skieaglecrest.com/,City-owned (Juneau); Indy Pass & Powder Alliance
+"Chipmunk Ski Hill, ID",ID,44.46931,-114.32176,FALSE,0,Independent,,200,20,,FALSE,,Small community/private rope tow near Challis
+"Arctic Valley Ski Area, AK",AK,61.24635,-149.52294,FALSE,0,Indy,,"1,500",500,$60,FALSE,https://arcticvalley.org/,Non-profit; weekend & holiday operations only
+"Jackson Hole Mountain Resort, WY",WY,43.59596,-110.84706,FALSE,0,Ikon; Mountain Collective,,"4,139","2,500",$225,FALSE,https://www.jacksonhole.com/,Ikon & Mountain Collective; advance purchase required
+"Blackhawk Ski Club, WI",WI,43.08477,-89.56861,FALSE,0,Independent,Private,180,30,,TRUE,https://www.blackhawkskiclub.org/,Private non-profit ski club; $330 membership required with waitlist
+"Mad River Mountain, OH",OH,40.31607,-83.67553,FALSE,0,Epic,,300,144,$65,TRUE,https://www.skimadriver.com/,Epic Pass resort; night skiing
+"Bear Creek Mountain Resort Ski Slopes, PA",PA,40.47495,-75.62977,FALSE,0,Independent,,510,86,$69,TRUE,https://www.bcmountainresort.com/,Night skiing daily
+"Titus Mountain, NY",NY,44.75407,-74.24,FALSE,0,Indy,,"1,200",380,$59,TRUE,https://www.titusmountain.com/,Indy Pass; night skiing Fri-Sat
+"Great Divide Ski Area, MT",MT,46.75173,-112.32478,TRUE,1,Independent,,"1,580","1,600",$62,TRUE,https://www.skigd.com/,Night skiing on Fridays
+"Alta Ski Area, UT",UT,40.5815,-111.62292,FALSE,0,Ikon; Mountain Collective,,"2,538","2,614",$184,FALSE,https://www.alta.com/,Skiers only (no snowboards); parking reservations required
+"Ski Quechee, VT",VT,43.65978,-72.4455,FALSE,0,Independent,,650,70,$55,FALSE,https://www.quecheeclub.com/,Semi-private; open to public on select days
+"Angel Fire Resort, NM",NM,36.37989,-105.24362,FALSE,0,Powder Alliance,,"2,077",560,$109,TRUE,https://www.angelfireresort.com/,Powder Alliance; night skiing Fri-Sat
+"Shawnee Mountain, PA",PA,41.03589,-75.07907,FALSE,0,Indy,,700,125,$75,TRUE,https://www.shawneemt.com/,Indy Pass; night skiing
+"McCauley Mountain Ski Area, NY",NY,43.69567,-74.96178,FALSE,0,Freedom Pass,,633,70,$35,FALSE,https://www.mccauleyny.com/,Freedom Pass; town-operated
+"Labrador Mountain, NY",NY,42.73966,-76.03553,FALSE,0,Independent,,700,250,$65,TRUE,https://www.skicny.com/,Night skiing Mon-Sat
+"Pine Knob Ski & Snowboard Resort, MI",MI,42.74389,-83.36613,FALSE,0,Independent,,300,80,$60,TRUE,https://www.skipineknob.com/,Night skiing daily
+"Afton Alps, MN",MN,44.85388,-92.78558,FALSE,0,Epic,,350,300,$75,TRUE,https://www.aftonalps.com/,Epic Pass resort; night skiing
+"Andes Tower Hills, MN",MN,45.8512,-95.62063,FALSE,0,Indy,,290,55,$56,TRUE,https://www.andestowerhills.com/,Indy Pass; night skiing Thu-Sat
+"Park City Mountain Resort, UT",UT,40.65339,-111.55393,FALSE,0,Epic,,"3,226","7,300",$275,FALSE,https://www.parkcitymountain.com/,Epic Pass; largest ski area in US
+"Black Mountain of Maine, ME",ME,44.57973,-70.6215,FALSE,0,Indy,,"1,380",300,$55,TRUE,https://skiblackmountain.org/,Indy Pass; Fri-Sun + night skiing
+"Christmas Mountain, WI",WI,43.60708,-89.86279,FALSE,0,Independent,,250,40,$55,TRUE,[link removed],Night skiing available
+"Heavenly Mountain Resort, NV",CA,38.93386,-119.90748,FALSE,0,Epic,,"3,500","4,800",$245,FALSE,https://www.skiheavenly.com/,Epic Pass; straddles CA/NV border
+"Snow Snake Ski Resort, MI",MI,43.95855,-84.7825,FALSE,0,Independent,,210,40,$48,TRUE,https://www.snowsnake.net/,Night skiing Fri-Sat
+"Dry Hill Ski Area, NY",NY,43.92974,-75.90187,FALSE,0,Indy,,300,35,$39,TRUE,https://www.skidryhill.com/,Indy Pass; night skiing Thu-Fri
+"Sleeping Giant Winter Sports Area, WY",WY,44.49001,-109.94401,FALSE,0,Independent,Closed,810,184,,FALSE,https://skisg.com/,Closed for 2025-26/2026-27 seasons
+"Kelly Canyon Ski Resort, ID",ID,43.63947,-111.62327,TRUE,1,Indy,,"1,000",640,$62,TRUE,https://kellycanyonresort.com/,Indy Pass; night skiing Mon-Sat
+"Ausblick Ski Hill, WI",WI,43.13385,-88.2666,FALSE,0,Private,Private,260,35,,TRUE,https://www.ausblick.org/,"Private ski club; $4,300 membership required"
+"Crotched Mountain Ski & Ride, NH",NH,43.00768,-71.87829,FALSE,0,Epic,,"1,016",100,$89,TRUE,https://www.crotchedmtn.com/,Epic Pass; Midnight Madness night skiing
+"Northeast Slopes, VT",VT,44.07113,-72.25277,FALSE,0,Independent,,360,35,$25,FALSE,https://www.northeastslopes.org/,Oldest continuously operating rope tow in US; weekends/holidays
+"Snowbasin Resort, UT",UT,41.19932,-111.86262,FALSE,0,Ikon; Mountain Collective,,"3,000","3,000",$199,FALSE,https://www.snowbasin.com/,Ikon & Mountain Collective
+"Huff Hills Ski Resort, ND",ND,46.62517,-100.7263,FALSE,0,Indy,,425,160,$54,FALSE,https://www.huffhills.com/,Indy Pass; Thu-Sun operations
+"Cherry Peak Ski Area, UT",UT,41.92197,-111.75449,FALSE,0,Indy; Freedom Pass,,"1,265",400,$52,TRUE,https://www.skicherrypeak.com/,Indy & Freedom Pass; night skiing Mon-Sat
+"Four Lakes Village, IL",IL,41.78067,-88.08376,FALSE,0,Independent,,100,10,$32,TRUE,https://www.fourlakessnowsports.com/,Night skiing available; rope tows only
+"Lost Trail, ID",MT,45.69703,-113.9575,FALSE,0,Indy,,"1,800","1,800",$64,FALSE,https://losttrail.com/,Indy Pass; Thu-Sun operations; straddles ID/MT border
+"Boyne Mountain, MI",MI,45.16749,-84.94407,FALSE,0,Ikon,,500,415,$95,TRUE,https://www.boynemountain.com/,Ikon Pass; night skiing
+"Black River Basin, MI",MI,46.5024,-90.00323,FALSE,0,Independent,,400,200,$75,FALSE,https://snowriver.com/,Part of Snowriver Mountain Resort (formerly Indianhead)
+"Appalachian Mountain Ski Area, NC",NC,36.17416,-81.66264,FALSE,0,Independent,,365,27,$50,TRUE,https://appskimtn.com/,Night skiing daily
+"Granite Peak Ski Area, WI",WI,44.92531,-89.68406,FALSE,0,Ikon,,700,225,$109,TRUE,https://www.skigranitepeak.com/,Ikon Pass; night skiing
+"Leavenworth Ski Hill, WA",WA,47.6142,-120.66948,FALSE,0,Independent,,240,25,$25,TRUE,https://skileavenworth.com/,Non-profit; rope tows & Nordic center; night skiing
+"Wisp Resort, MD",MD,39.54986,-79.372,FALSE,0,Independent,,700,172,$79,TRUE,https://www.wispresort.com/,Only ski resort in Maryland; night skiing
+"Spring Mountain Ski Area, PA",PA,40.27075,-75.4536,FALSE,0,Independent,,450,45,$59,TRUE,https://springmountainadventures.com/,Night skiing daily
+"Echo Valley Ski Area, WA",WA,47.9372,-120.05839,FALSE,0,Independent,,800,70,$35,FALSE,https://skiechovalley.com/,Non-profit; weekend & holiday operations
+"Timberline Lodge Ski Area, OR",OR,45.33457,-121.71429,FALSE,0,Powder Alliance,Year-Round,"3,690","1,415",$115,TRUE,https://www.timberlinelodge.com/,Year-round skiing (Palmer Snowfield); night skiing Fri-Sat
+"Waterville Valley Resort, NH",NH,43.96008,-71.53482,FALSE,0,Indy,,"2,020",265,$99,FALSE,https://www.waterville.com/,Indy Pass resort
+"Little Ski Hill, ID",ID,44.92811,-116.16123,FALSE,0,Independent,,405,50,$28,TRUE,https://www.littleskihill.org/,Non-profit; Wed/Fri night skiing
+"Peek'n Peak Ski Area, NY",NY,42.06384,-79.74043,FALSE,0,Indy,,400,130,$69,TRUE,https://www.pknpk.com/,Indy Pass; night skiing daily
+"Blue Mountain Resort, PA",PA,40.81538,-75.51159,FALSE,0,Ikon,,"1,082",171,$69,TRUE,https://www.skibluemt.com/,Highest vertical in PA; Ikon Pass; night skiing
+"Anthony Lakes Mountain Resort, OR",OR,44.96036,-118.23998,FALSE,0,Independent,,900,"1,100",$50,FALSE,https://anthonylakes.com/,"Highest base elevation in OR (7,100 ft); Thu-Sun"
+"Tyrol Basin Ski And Snowboard Area, WI",WI,43.04583,-89.78492,FALSE,0,Indy,,300,40,$55,TRUE,https://www.tyrolbasin.com/,Indy Pass; night skiing Tue-Sat
+"Smugglers' Notch Resort, VT",VT,44.57114,-72.76987,FALSE,0,Indy,,"2,610","1,000",$99,FALSE,https://www.smuggs.com/,Indy Pass; family-focused resort
+"Bear Canyon, MT",MT,45.60359,-110.92322,FALSE,0,Private,Private,300,20,,FALSE,,Private/historic ski hill near Bozeman
+"Mt. Hood Skibowl, OR",OR,45.29342,-121.77479,FALSE,0,Powder Alliance,,"1,500",960,$75,TRUE,https://skibowl.com/,Largest night ski area in US; Powder Alliance
+"Jack Frost Mountain Resort, PA",PA,41.11026,-75.65176,FALSE,0,Epic,,600,100,$79,FALSE,https://www.jfbb.com/,Epic Pass; paired with Big Boulder (no night skiing at JF)
+"Sugarbush Resort, VT",VT,44.15237,-72.91127,FALSE,0,Ikon,,"2,600",581,$159,FALSE,https://www.sugarbush.com/,Ikon Pass resort
+"Attitash Mountain Resort, NH",NH,44.07485,-71.23735,FALSE,0,Epic,,"1,750",311,$109,FALSE,https://www.attitash.com/,Epic Pass resort
+"Bittersweet, MI",MI,42.46489,-85.76113,FALSE,0,Independent,,350,100,$52,TRUE,https://www.skibittersweet.com/,Night skiing daily
+"Pico Mountain Resort, VT",VT,43.6517,-72.84051,FALSE,0,Ikon,,"1,967",468,$99,FALSE,https://www.picomountain.com/,Ikon Pass; Thu-Mon operations
+"Mt. La Crosse, WI",WI,43.74464,-91.18521,FALSE,0,Indy,,516,100,$58,TRUE,https://www.mtlacrosse.com/,Indy Pass; night skiing Tue-Sat
+"Stevens Pass, WA",WA,47.7355,-121.08754,FALSE,0,Epic,,"1,800","1,125",$139,TRUE,https://www.stevenspass.com/,Epic Pass; night skiing Wed-Sun
+"Bruce Mound Winter Sports Area, WI",WI,44.44522,-90.79055,FALSE,0,Indy,,375,45,$25,TRUE,https://www.clarkcountywi.gov/,County-owned; Fri night & weekends
+"Big Snow American Dream, NJ",NJ,40.81029,-74.07035,FALSE,0,Independent,Indoor,160,4,$55,FALSE,https://www.bigsnowamericandream.com/,Indoor real-snow ski dome; year-round; timed sessions
+"Blizzard Mountain, ID",ID,43.50629,-113.56354,FALSE,0,Independent,,200,15,$10,FALSE,,Community volunteer rope tow near Arco; irregular snow-dependent; typically runs Saturdays
+"Mad River Glen, VT",VT,44.19869,-72.92576,FALSE,0,Independent,,"2,037",115,$99,FALSE,https://www.madriverglen.com/,Skiers only (no snowboards); co-op owned; single chair
+"Tahoe Donner Downhill Ski Area, CA",CA,39.35111,-120.26354,FALSE,0,Independent,,600,120,$89,FALSE,https://www.tahoedonner.com/,Family/HOA-owned resort open to public
+"Porcupine Mountains Winter Sports Complex, MI",MI,46.81481,-89.65419,FALSE,0,Independent,,641,250,$50,FALSE,https://www.michigan.gov/porkies,State park ski area; Fri-Mon operations
+"Seven Springs Mountain Resort, PA",PA,40.02282,-79.30138,FALSE,0,Epic,,750,285,$89,TRUE,https://www.7springs.com/,Epic Pass; night skiing
+"Wilmot Mountain, WI",WI,42.49858,-88.1913,FALSE,0,Epic,,230,120,$69,TRUE,https://www.wilmotmountain.com/,Epic Pass; night skiing
+"Sahalie Ski Club, WA",WA,47.43164,-121.41593,FALSE,0,Private,Private,500,40,,FALSE,[link removed],Private ski club; membership required
+"Mount Abram, ME",ME,44.37629,-70.71115,FALSE,0,Indy,,"1,150",450,$42,FALSE,https://www.mtabram.com/,Indy Pass; Thu-Sun operations
+"Dutch Henry Ski Hill, CO",CO,39.23777,-106.30378,FALSE,0,Independent,,150,15,$0,FALSE,https://www.lakecountyco.com/,Free municipal tubing/ski hill in Leadville
+"Pocono Ranch Lands Ski Mountain, PA",PA,41.16339,-74.961,FALSE,0,Private,HOA,200,15,,FALSE,[link removed],Private HOA community ski hill
+"Sleepy Hollow Sports Park, IA",IA,41.58814,-93.53463,FALSE,0,Independent,Snowflex,125,10,$35,TRUE,https://www.sleepyhollowsportspark.com/,Snowflex synthetic slope & tubing; night skiing
+"Mohawk Mountain Ski Area, CT",CT,41.83586,-73.31049,FALSE,0,Indy,,650,107,$65,TRUE,https://www.mohawkmtn.com/,Indy Pass; night skiing Mon-Sat
+"Nashoba Valley Ski Area, MA",MA,42.5426,-71.44876,FALSE,0,Independent,,240,52,$65,TRUE,https://www.skinashoba.com/,Night skiing daily
+"Lookout Pass, ID",MT,47.45034,-115.71601,FALSE,0,Independent,,"1,650","1,023",$62,FALSE,https://skilookout.com/,Eagle Peak expansion; straddles ID/MT border
+"Terry Peak Ski Area, SD",SD,44.3331,-103.83171,TRUE,2,Indy,,"1,100",450,$74,FALSE,https://www.terrypeak.com/,Indy Pass; highest lift-served skiing between Rockies & Alps
+"Abenaki Ski Area, NH",NH,43.60441,-71.22644,FALSE,0,Independent,,220,18,$25,TRUE,https://www.wolfeboronh.us/,Oldest municipal ski area in US; night skiing
+"Cedar Pass, CA",CA,41.55435,-120.26614,FALSE,0,Independent,,450,50,$25,FALSE,[link removed],Volunteer-run; weekends & holidays
+"Granite Gorge Ski Area, NH",NH,42.96877,-72.21268,FALSE,0,Independent,,525,65,$45,TRUE,[link removed],Night skiing & tubing
+"Sipapu Ski and Summer Resort, NM",NM,36.1498,-105.55304,FALSE,0,Power Pass,,"1,055",200,$55,FALSE,https://www.sipapu.ski/,Power Pass; dynamic advance pricing
+"Purgatory Resort, CO",CO,37.62572,-107.83783,FALSE,0,Power Pass,,"2,029","1,635",$89,FALSE,https://www.purgatory.ski/,Power Pass; dynamic advance pricing
+"Roundtop Mountain Resort, PA",PA,40.10824,-76.92884,FALSE,0,Epic,,600,103,$75,TRUE,https://www.skiroundtop.com/,Epic Pass; night skiing
+"Berkshire East Ski Resort, MA",MA,42.61492,-72.87219,FALSE,0,Indy,,"1,180",180,$69,TRUE,https://berkshireeast.com/,Indy Pass; 100% renewable powered; night skiing
+"King Pine, NH",NH,43.8669,-71.08709,FALSE,0,Indy,,350,50,$55,TRUE,https://www.kingpine.com/,Indy Pass; night skiing Tue/Fri/Sat
+"Ski Butternut, MA",MA,42.17858,-73.31902,FALSE,0,Indy; Freedom Pass,,"1,000",110,$40,FALSE,https://skibutternut.com/,Indy & Freedom Pass; $40 weekday tickets
+"Baker Mountain Ski Area, ME",ME,45.08693,-69.90946,FALSE,0,Independent,,460,40,$20,FALSE,https://www.bakermountain.org/,Volunteer-run; weekends only
+"Bristol Mountain Ski Resort, NY",NY,42.74314,-77.41487,FALSE,0,Independent,,"1,200",138,$86,TRUE,https://www.bristolmountain.com/,Highest vertical between Adirondacks & Rockies; night skiing
+"Willard Mountain, NY",NY,43.0212,-73.5197,FALSE,0,Independent,,505,50,$48,TRUE,https://www.willardmountain.com/,Night skiing Tue-Sat
+"Soldier Mountain Ski Area, ID",ID,43.4895,-114.84016,FALSE,0,Indy,,"1,425","1,142",$65,FALSE,https://soldiermountain.com/,Indy Pass; Thu-Sun operations
+"Elk Mountain Ski Resort, PA",PA,41.71967,-75.55791,FALSE,0,Independent,,"1,000",180,$75,TRUE,https://www.elkskier.com/,Night skiing available
+"Sugar Bowl Resort, CA",CA,39.29929,-120.33245,FALSE,0,Mountain Collective,,"1,500","1,650",$149,FALSE,https://www.sugarbowl.com/,Mountain Collective; Donner Summit
+"Cortina Valley, NY",NY,42.18442,-74.11978,FALSE,0,Independent,Closed,625,65,,FALSE,,Inactive/closed or private event site
+"Hillberg Ski Area, AK",AK,61.27448,-149.8171,FALSE,0,Private,Military,340,25,$25,TRUE,https://www.jberlife.com/,Military installation (JBER); DoD ID/sponsored guests; night skiing
+"Veterans Memorial Ski Area, NH",NH,43.44298,-71.69112,FALSE,0,Independent,,220,20,$20,TRUE,[link removed],Municipal ski hill; night skiing
+"Cloudmont Ski Hill, AL",AL,34.53435,-85.60133,FALSE,0,Independent,,150,9,$50,TRUE,https://www.cloudmont.com/,Only ski area in Alabama; weather-dependent
+"Loup Loup Ski Bowl, WA",WA,48.392,-119.91863,FALSE,0,Indy,,"1,240",300,$58,FALSE,https://skitheloup.com/,"Indy Pass; Wed, Fri-Sun operations"
+"Beaver Creek, CO",CO,39.59784,-106.53042,FALSE,0,Epic,,"3,340","2,082",$299,FALSE,https://www.beavercreek.com/,Epic Pass; McCoy Park terrain expansion
+"Beartooth Basin Summer Ski Area, WY",WY,44.9772,-109.43536,FALSE,0,Independent,Summer,"1,000",600,$55,FALSE,https://www.beartoothbasin.com/,Summer-only ski area (May-July)
+"49° North Mountain Resort, WA",WA,48.29194,-117.56613,FALSE,0,Indy,,"1,851","2,325",$79,FALSE,https://www.ski49n.com/,Indy Pass; second largest ski area in WA
+"Northstar at Tahoe Resort, CA",CA,39.25648,-120.13921,FALSE,0,Epic,,"2,280","3,170",$229,FALSE,https://www.northstarcalifornia.com/,Epic Pass resort
+"Kirkwood Mountain Resort, CA",CA,38.67586,-120.06496,FALSE,0,Epic,,"2,000","2,300",$199,FALSE,https://www.kirkwood.com/,Epic Pass resort
+"Detroit Mountain, MN",MN,46.81537,-95.78406,FALSE,0,Indy,,210,50,$42,TRUE,https://detroitmountain.com/,Indy Pass; night skiing Thu-Sat
+"Wissahickon Ski Club, PA",PA,40.07455,-75.27508,FALSE,0,Independent,Private,100,5,,FALSE,[link removed],Private ski club; membership required
+"Pinnacle Ski Club, ME",ME,44.79577,-69.38867,FALSE,0,Independent,Private,150,10,,TRUE,[link removed],Private non-profit ski club; $40 membership
+"Sundance Resort, UT",UT,40.37928,-111.58658,FALSE,0,Independent,,"2,150",540,$119,TRUE,https://www.sundanceresort.com/,Independent; night skiing Mon/Wed/Fri/Sat
+"Mount Snow, VT",VT,42.9614,-72.90767,FALSE,0,Epic,,"1,700",600,$139,FALSE,https://www.mountsnow.com/,Epic Pass; Carinthia Parks
+"Greek Peak Mountain Resort, NY",NY,42.50107,-76.14295,FALSE,0,Indy,,952,220,$74,TRUE,https://www.greekpeak.net/,Indy Pass; night skiing
+"National Winter Activity Center, NJ",NJ,41.18404,-74.47997,FALSE,0,Indy,Private,150,15,,FALSE,https://www.winter4kids.org/,Non-profit youth winter sports center; not open to general public
+"Lee's Ski Hill, CO",CO,38.0189,-107.66893,FALSE,0,Independent,,75,5,$0,FALSE,https://www.cityofouray.com/,Free municipal rope-tow hill in Ouray
+"Brantling Ski Slopes, NY",NY,43.14911,-77.067,FALSE,0,Independent,,250,20,$35,TRUE,https://www.brantling.com/,Night skiing Wed-Sat
+"Schuss Mountain, MI",MI,44.94369,-85.13627,FALSE,0,Indy,,450,100,$65,TRUE,https://www.shantycreek.com/,Part of Shanty Creek Resort; Indy Pass; night skiing
+"Hilltop Ski Area, AK",AK,61.14087,-149.73914,FALSE,0,Indy,,294,30,$45,TRUE,https://www.hilltopskiarea.org/,Indy Pass; night skiing
+"Burke Mountain Resort, VT",VT,44.58023,-71.89926,FALSE,0,Indy,,"2,011",270,$85,FALSE,https://skiburke.com/,Indy Pass resort
+"Mount Pleasant of Edinboro, PA",PA,41.85126,-80.07449,FALSE,0,Independent,,350,40,$45,TRUE,https://www.skimountpleasant.com/,Night skiing daily
+"Ragged Mountain Resort, NH",NH,43.47869,-71.84403,FALSE,0,Indy,,"1,250",250,$89,FALSE,https://www.raggedmountainresort.com/,Indy Pass resort
+"Black Mountain, NH",NH,44.1726,-71.16527,FALSE,0,Indy; Freedom Pass,,"1,100",143,$69,FALSE,https://www.blackmt.com/,Indy & Freedom Pass; historic resort
+"Red Hill Outing Club, NH",NH,43.74875,-71.41771,FALSE,0,Independent,,150,15,$10,TRUE,[link removed],Volunteer-run rope tow; Wed/Fri nights & weekends
+"Big Bear Ski Resort, PA",PA,41.52561,-75.02108,FALSE,0,Independent,,650,50,$59,TRUE,https://www.ski-bigbear.com/,Masthope Mountain; night skiing Fri-Sat
+"Hunt Hollow Ski Club, NY",NY,42.6425,-77.48254,FALSE,0,Indy,Hybrid,825,100,$65,TRUE,https://www.hunthollow.com/,Hybrid private club; Indy Pass & non-member weekdays
+"Norway Mountain Ski Resort, MI",MI,45.79122,-87.86761,FALSE,0,Freedom Pass,,500,185,$50,FALSE,https://www.norwaymountain.com/,Freedom Pass; Thu-Sun operations
+"Ski Santa Fe, Santa Fe, NM",NM,35.79045,-105.78965,FALSE,0,Independent,,"1,725",660,$112,FALSE,https://skisantafe.com/,"Highest base elevation in NM (10,350 ft)"
+"Alpine Valley Ski Area, MI",MI,42.65388,-83.52286,FALSE,0,Independent,,300,100,$58,TRUE,https://www.skialpinevalley.com/,Night skiing daily
+"Bald Mountain Ski Area, ID",ID,46.56955,-115.87155,FALSE,0,Independent,,684,140,$35,FALSE,https://www.skibaldmountain.com/,Non-profit; weekend & holiday operations
+"Quoggy Jo Ski Center, ME",ME,46.72386,-67.92893,FALSE,0,Independent,,180,20,$20,TRUE,[link removed],Volunteer-run; night skiing
+"Tenney Mountain Resort, NH",NH,43.74458,-71.77053,FALSE,0,Indy,,"1,400",130,$65,FALSE,https://www.skitenney.com/,Indy Pass; Wed-Sun operations
+"Mission Ridge, WA",WA,47.28242,-120.40926,FALSE,0,Indy; Powder Alliance,,"2,250","2,000",$99,TRUE,https://www.missionridge.com/,Indy & Powder Alliance; expanded night skiing
+"Sitzmark Ski Hill, WA",WA,48.86329,-119.16084,FALSE,0,Independent,,400,80,$40,FALSE,https://www.skisitzmark.org/,Non-profit; weekends & holidays
+"Keystone, CO",CO,39.56778,-105.9351,TRUE,1,Epic,,"3,128","3,149",$259,TRUE,https://www.keystoneresort.com/,Epic Pass; Bergman Bowl expansion; night skiing
+"Buena Vista Ski Area, MN",MN,47.65837,-94.87699,FALSE,0,Independent,,230,30,$48,FALSE,https://www.bvskiarea.com/,Family-owned; Fri-Sun operations
+"Mount Rose Ski Tahoe, NV",NV,39.31844,-119.88258,FALSE,0,Independent,,"1,800","1,200",$139,FALSE,https://skirose.com/,"Highest base elevation in Lake Tahoe (8,260 ft)"
+"Great Bear Recreation Park, SD",SD,43.5771,-96.6646,FALSE,0,Independent,,175,25,$39,TRUE,https://greatbearpark.com/,City-owned; night skiing
+"Mount Sunapee, NH",NH,43.32436,-72.07539,FALSE,0,Epic,,"1,510",233,$109,FALSE,https://www.mountsunapee.com/,Epic Pass resort
+"Heiliger Huegel Ski Club, WI",WI,43.25265,-88.31272,FALSE,0,Private,Private,200,25,,TRUE,https://www.hhskiclub.com/,Private ski club; $450 membership required
+"Plattekill Mountain Ski Area, NY",NY,42.28738,-74.65691,FALSE,0,Freedom Pass,,"1,100",110,$65,FALSE,https://plattekill.com/,Freedom Pass; Fri-Sun & powder days
+"Sunburst Ski Area, WI",WI,43.49528,-88.2241,FALSE,0,Independent,,214,37,$52,TRUE,https://www.skisunburst.com/,Night skiing daily
+"Teton Pass Ski Resort, MT",MT,47.93066,-112.81122,FALSE,0,Independent,,"1,010",400,$50,FALSE,https://www.skitetonmt.com/,Thu-Sun operations
+"Harrington Hill, VT",VT,43.83513,-72.37116,FALSE,0,Independent,,150,10,$0,FALSE,,Small/private volunteer community hill
+"Loon Mountain Resort, NH",NH,44.04456,-71.635,FALSE,0,Ikon,,"2,190",403,$129,FALSE,https://www.loonmtn.com/,Ikon Pass; South Peak expansion
+"Grand Targhee Resort, WY",WY,43.78253,-110.94526,FALSE,0,Mountain Collective,,"2,270","2,602",$145,FALSE,https://www.grandtarghee.com/,Mountain Collective; Peaked Mountain expansion
+"Snowflex, VA",VA,37.35282,-79.16591,FALSE,0,Independent,Snowflex,150,3,$18,TRUE,https://www.liberty.edu/campusrec/snowflex/,Year-round synthetic Snowflex slope; $10 Tuesdays
+"Stratton Mountain Resort, VT",VT,43.1005,-72.90385,FALSE,0,Ikon,,"2,003",670,$149,FALSE,https://www.stratton.com/,Ikon Pass resort
+"Dartmouth Skiway, NH",NH,43.78745,-72.09384,FALSE,0,Indy,,968,107,$55,FALSE,https://sites.dartmouth.edu/skiway/,Indy Pass; college-owned ski area
+"Palisades Tahoe Alpine Meadows, CA",CA,39.15422,-120.23848,FALSE,0,Ikon,,"1,802","2,400",$229,FALSE,https://www.palisadestahoe.com/,Ikon Pass; Base to Base Gondola connects to Olympic Valley
+"Tubing Hill, AK",AK,64.65031,-146.97934,FALSE,0,None,Tubing,100,10,$20,FALSE,https://www.eielsonforcesupport.com/,Military tubing hill (Eielson AFB); DoD ID required
+"Snow Creek, MO",MO,39.46547,-94.96901,FALSE,0,Epic,,300,25,$65,TRUE,https://www.skisnowcreek.com/,Epic Pass; night skiing
+"Vail, CO",CO,39.60174,-106.349,TRUE,1,Epic,,"3,450","5,317",$309,FALSE,https://www.vail.com/,Epic Pass; dynamic pricing
+"Saskadena Six, VT",VT,43.66289,-72.54703,FALSE,0,Indy,,650,100,$69,FALSE,https://www.saskadenasix.com/,Indy Pass; formerly Suicide Six; Wed-Sun
+"The Hermitage Club at Haystack Mountain, VT",VT,42.92378,-72.90139,FALSE,0,Private,Private,"1,400",194,,FALSE,https://hermitageclub.com/,Private members-only ski club 
+"Crystal Mountain, WA",WA,46.93368,-121.49114,FALSE,0,Ikon,,"3,100","2,600",$169,FALSE,https://www.crystalmountainresort.com/,Ikon Pass; largest ski resort in WA
+"Echo Mountain, CO",CO,39.68549,-105.52071,FALSE,0,Indy,,600,60,$69,TRUE,[link removed],Indy Pass; closest ski area to Denver; night skiing
+"Eagle Rock Ski Resort, PA",PA,40.9266,-76.10681,FALSE,0,Private,HOA,550,45,,TRUE,https://www.eaglerockresort.com/,Private gated HOA community resort
+"Cannonsburg Ski Area, MI",MI,43.05117,-85.50225,FALSE,0,Independent,,250,100,$49,TRUE,https://cannonsburg.com/,Night skiing daily
+"Big Powderhorn Mountain Resort, MI",MI,46.5064,-90.0938,FALSE,0,Indy,,600,253,$72,FALSE,https://www.bigpowderhorn.net/,Indy Pass; family-owned
+"Snowbird, UT",UT,40.56645,-111.65258,FALSE,0,Ikon; Mountain Collective,,"3,240","2,500",$194,TRUE,https://www.snowbird.com/,Ikon & Mountain Collective; night skiing on Chickadee
+"Skeetawk, AK",AK,61.74314,-149.23724,FALSE,0,Indy,,300,30,$38,TRUE,https://www.skeetawk.com/,Indy Pass; non-profit community ski area
+"Ski Sundown, CT",CT,41.88293,-72.9422,FALSE,0,Independent,,625,70,$69,TRUE,https://www.skisundown.com/,Night skiing daily
+"Mt. Spokane, WA",WA,47.92653,-117.10916,FALSE,0,Freedom Pass,,"2,000","1,704",$65,TRUE,https://www.mtspokane.com/,Freedom Pass; non-profit; night skiing Wed-Sat
+"Taos Ski Valley, NM",NM,36.58053,-105.451,FALSE,0,Ikon; Mountain Collective,,"3,281","1,294",$155,FALSE,https://www.skitaos.com/,Ikon & Mountain Collective; certified B Corp
+"Mount Pisgah Ski Center, NY",NY,44.34402,-74.12664,FALSE,0,Independent,,300,35,$25,TRUE,https://www.saranaclakeny.gov/,Municipal ski hill; night skiing Tue-Fri
+"Granby Ranch, CO",CO,40.03057,-105.90286,TRUE,2,Indy,,"1,000",406,$99,TRUE,https://www.granbyranch.com/,Indy Pass; night skiing on select dates
+"Brundage Mountain, ID",ID,45.00108,-116.14345,TRUE,2,Indy,,"1,921","1,920",$99,FALSE,https://brundage.com/,Indy Pass; Centennial Express & lodge upgrades
+"Willamette Pass, OR",OR,43.60627,-122.02243,FALSE,0,Power Pass,,"1,563",555,$59,FALSE,https://www.willamettepass.ski/,Power Pass; dynamic advance pricing
+"Bretton Woods Ski Area, NH",NH,44.25067,-71.46665,FALSE,0,Independent,,"1,500",464,$119,TRUE,https://www.brettonwoods.com/,Largest ski area in NH; night skiing Fri-Sat
+"Woods Valley, NY",NY,43.2992,-75.37969,FALSE,0,Independent,,500,100,$50,TRUE,https://www.woodsvalleyskiarea.com/,Night skiing Wed-Sat
+"Lutsen Mountains, MN",MN,47.65853,-90.72199,FALSE,0,Ikon,,825,"1,000",$99,FALSE,https://www.lutsen.com/,Ikon Pass partner; largest ski area in Midwest
+"Snowhaven, ID",ID,45.86782,-116.09315,FALSE,0,Independent,,400,40,$25,FALSE,https://www.grangeville.us/,City-owned (Grangeville); weekends & holidays
+"Lee Canyon, NV",NV,36.30014,-115.67997,FALSE,0,Power Pass,,860,195,$79,FALSE,https://www.leecanyonlv.com/,Power Pass; 1 hour from Las Vegas
+"Chapman Hill Recreation Area, CO",CO,37.28219,-107.86813,FALSE,0,Independent,,500,7,$25,TRUE,https://www.durangogov.org/,City-owned (Durango); night skiing
+"Woodward Park City, UT",UT,40.75237,-111.58347,FALSE,0,Independent,,125,60,$69,TRUE,https://www.woodwardparkcity.com/,Action sports hub; year-round terrain park & tubing; night skiing
+"Meadowlark Ski Area, WY",WY,44.16091,-107.2174,FALSE,0,Independent,,"1,000",300,$55,FALSE,[link removed],Fri-Sun operations in Bighorn Mountains
+"West Mountain Ski Resort, NY",NY,43.28882,-73.7349,FALSE,0,Indy,,"1,010",124,$65,TRUE,https://www.westmountain.com/,Indy Pass; night skiing
+"Powder Ridge, MN",MN,45.34383,-94.30783,FALSE,0,Indy,,310,60,$55,TRUE,https://www.powderridge.com/,Indy Pass; night skiing
+"Nordic Mountain, WI",WI,44.12021,-89.18206,FALSE,0,Indy; Freedom Pass,,265,60,$55,TRUE,https://www.nordicmountain.com/,Indy & Freedom Pass; night skiing
+"The Hideout, PA",PA,41.43098,-75.35792,FALSE,0,Private,HOA,150,10,,FALSE,https://www.hideoutassoc.com/,Private gated HOA community ski hill
+"Victor Constant Ski Area, NY",NY,41.39288,-73.98207,FALSE,0,Private,Military,500,20,$45,TRUE,https://westpoint.armymwr.com/,Military installation (West Point); open to DoD/public
+"Windham Mountain Club, NY",NY,42.2931,-74.25757,FALSE,0,Ikon,,"1,600",285,$175,FALSE,https://www.windhammountainclub.com/,Ikon Pass; semi-private club model
+"Hatley Pointe, NC",NC,35.95062,-82.50863,FALSE,0,Indy,,700,54,$75,TRUE,https://www.hatleypointe.com/,Indy Pass; formerly Wolf Ridge; boutique renovation
+"Fox Hill Ski Area, WI",WI,43.3745,-88.25193,FALSE,0,Independent,Private,150,15,,TRUE,[link removed],Private ski club; $200 membership required
+"Mount Bohemia, MI",MI,47.39011,-88.0101,FALSE,0,Independent,,900,585,$99,FALSE,https://www.mtbohemia.com/,Expert-only ungroomed terrain; no beginners
+"Hyland Hills Ski Area, MN",MN,44.84362,-93.36485,FALSE,0,Indy,,175,35,$50,TRUE,https://www.threeriversparks.org/,Indy Pass; park district owned; night skiing
+"Ski Cloudcroft, NM",NM,32.94853,-105.70801,FALSE,0,Independent,,700,74,$58,FALSE,https://www.skicloudcroft.net/,Southernmost ski area in NM; weather-dependent
+"Montage Mountain Ski Area, PA",PA,41.35269,-75.65887,FALSE,0,Indy,,"1,000",140,$69,TRUE,https://www.montagemountainresorts.com/,Indy Pass; night skiing daily
+"Cochran's Ski Area, VT",VT,44.39279,-72.98173,FALSE,0,Indy,,350,35,$25,TRUE,https://www.cochranskiarea.com/,First non-profit ski area in US; Indy Pass; night skiing Fri
+"Ski Brule, MI",MI,46.02842,-88.70572,FALSE,0,Indy,,500,150,$68,TRUE,https://skibrule.com/,Indy Pass; night skiing Fri-Sat
+"Whitefish Mountain Resort, MT",MT,48.49387,-114.34495,FALSE,0,Independent,,"2,353","3,000",$99,TRUE,https://skiwhitefish.com/,Independent; night skiing Fri-Sat
+"Villa Roma Ski Area, NY",NY,41.76338,-74.97101,FALSE,0,Independent,,250,25,$45,FALSE,https://www.villaroma.com/,Resort hotel ski hill; open to public
+"Warner Canyon Ski Area, OR",OR,42.23317,-120.29707,FALSE,0,Independent,,740,200,$45,FALSE,https://www.warnercanyonski.com/,Non-profit; weekends & holidays
+"Brighton Resort, UT",UT,40.59272,-111.57788,FALSE,0,Ikon,,"1,875","1,050",$139,TRUE,https://www.brightonresort.com/,Ikon Pass; extensive night skiing Mon-Sat
+"Aspen Snowmass, CO",CO,39.1862,-106.94829,FALSE,0,Ikon; Mountain Collective,,"4,406","5,517",$254,FALSE,https://www.aspensnowmass.com/,Ikon & Mountain Collective; 4 mountains; Hero's expansion
+"Crystal Mountain, MI",MI,44.52318,-85.99762,FALSE,0,Indy; Freedom Pass,,375,103,$75,TRUE,https://www.crystalmountain.com/,Indy & Freedom Pass; night skiing
+"Brandywine Ski Resort, OH",OH,41.28385,-81.55531,FALSE,0,Epic,,240,88,$62,TRUE,https://www.bmbw.com/,Epic Pass; paired with Boston Mills; night skiing
+"Newcomb Ski Slope, NY",NY,43.96002,-74.17569,FALSE,0,Independent,,150,10,$0,FALSE,https://www.newcombny.com/,Free town-owned rope tow; weekends
+"Killington Resort, VT",VT,43.61032,-72.79578,FALSE,0,Ikon,,"3,050","1,509",$179,FALSE,https://www.killington.com/,Ikon Pass; largest ski area in Eastern US
+"Hoodoo Ski Area, OR",OR,44.40413,-121.87998,FALSE,0,Indy,,"1,035",806,$65,TRUE,https://www.skihoodoo.com/,Indy Pass; night skiing Thu-Sat
+"Buck Hill, MN",MN,44.72348,-93.28546,FALSE,0,Independent,,309,45,$55,TRUE,https://buckhill.com/,Night skiing daily
+"Mystic Mountain Ski Area, PA",PA,39.81421,-79.54905,FALSE,0,Independent,Hybrid,300,25,,FALSE,https://www.nemacolin.com/,Nemacolin Resort amenity; resort guests & members $800
+"Mont Ripley Ski Area, MI",MI,47.13053,-88.56015,FALSE,0,Freedom Pass,,440,112,$55,TRUE,https://www.mtu.edu/mont-ripley/,Freedom Pass; Michigan Tech owned; night skiing
+"Sugar Mountain Resort, NC",NC,36.12776,-81.86686,FALSE,0,Independent,,"1,200",125,$62,TRUE,https://www.skisugar.com/,Largest vertical drop in NC; night skiing
+"Ski Bradford, MA",MA,42.74342,-71.05687,FALSE,0,Independent,,248,48,$55,TRUE,https://skibradford.com/,Night skiing Mon-Sat
+"The Mountain Top at Grand Geneva Resort & Spa, WI",WI,42.61102,-88.38787,FALSE,0,Indy,,211,30,$50,TRUE,https://www.grandgeneva.com/,Indy Pass; night skiing
+"Solitude Mountain Resort, UT",UT,40.61262,-111.60414,FALSE,0,Ikon,,"2,494","1,200",$149,FALSE,https://www.solitudemountain.com/,Unlimited on Ikon Base; parking reservations required
+"Lyndon Outing Club, VT",VT,44.53207,-71.98355,FALSE,0,Independent,,430,40,$15,TRUE,https://www.skilyndon.com/,Volunteer-run non-profit; night skiing
+"Ski Sawmill Family Resort, PA",PA,41.51745,-77.29161,FALSE,0,Indy,,515,25,$45,TRUE,https://www.skisawmill.com/,Indy Pass; night skiing Thu-Sat
+"Magic Mountain Ski Area, VT",VT,43.19623,-72.76535,FALSE,0,Indy,,"1,500",205,$84,FALSE,https://magicmtn.com/,Indy Pass; Thu-Sun operations
+"Mount Zion Ski Area, MI",MI,46.47561,-90.16526,FALSE,0,Independent,,300,30,$25,TRUE,https://www.gogebic.edu/,Gogebic Community College owned; night skiing
+"Whitecap Mountain, WI",WI,46.40446,-90.40493,FALSE,0,Independent,,400,400,$69,FALSE,https://whitecapresort.com/,400 acres across 3 peaks
+"Pleasant Mountain, ME",ME,44.05202,-70.81691,FALSE,0,Indy,,"1,300",250,$50,TRUE,https://www.pleasantmountain.com/,Indy Pass; formerly Shawnee Peak; night skiing
+"Deer Valley Resort, UT",UT,40.61147,-111.47461,FALSE,0,Ikon,,"3,000","4,300",$279,FALSE,https://www.deervalley.com/,"Skiers only (no snowboards); East Village expansion to 4,300+ acres"
+"Sun Valley - Bald Mountain, ID",ID,43.65961,-114.39198,FALSE,0,Ikon; Mountain Collective,,"3,400","2,054",$189,FALSE,https://www.sunvalley.com/,Ikon & Mountain Collective; Sunrise expansion
+"Mammoth Mountain, CA",CA,37.63954,-119.02601,FALSE,0,Ikon,,"3,100","3,500",$219,FALSE,https://www.mammothmountain.com/,Ikon Pass; long season (Nov-June+)
+"Sugarloaf, ME",ME,45.04947,-70.31567,FALSE,0,Ikon; Mountain Collective,,"2,820","1,360",$65,FALSE,https://www.sugarloaf.com/,Ikon & Mountain Collective; West Mountain expansion
+"Grill Hill, VT",VT,43.72862,-72.28058,FALSE,0,Private,Private,150,10,,FALSE,,Small/private hill; invite only
+"Storrs Hill Ski Area, NH",NH,43.63357,-72.25219,FALSE,0,Independent,,300,20,$15,TRUE,[link removed],Free for Lebanon youth; volunteer-run; night skiing
+"Alyeska Resort, AK",AK,60.9607,-149.08345,FALSE,0,Ikon,,"2,500","1,610",$129,TRUE,https://www.alyeskaresort.com/,Ikon Pass; night skiing Fri-Sat
+"Blue Knob, PA",PA,40.29294,-78.55919,FALSE,0,Indy,,"1,072",100,$65,TRUE,https://blueknob.com/,Indy Pass; highest skiable mountain in PA; night skiing
+"Mount Greylock Ski Club, MA",MA,42.63239,-73.21409,FALSE,0,Independent,Private,400,25,,FALSE,https://www.mtgreylockskiclub.com/,Private non-profit ski club; $75 membership required with rope tow help
+"Arrowhead Recreation Area, NH",NH,43.35996,-72.33142,FALSE,0,Independent,,150,15,$15,TRUE,https://www.arrowheadnh.com/,Volunteer-run; night skiing Fri
+"Brattleboro Ski Hill, VT",VT,42.84642,-72.58579,FALSE,0,Independent,,220,12,$10,TRUE,[link removed],Volunteer-run T-bar; night skiing Fri
+"Caberfae Peaks, MI",MI,44.24198,-85.71801,FALSE,0,Indy; Freedom Pass,,485,200,$55,TRUE,https://caberfaepeaks.com/,Indy & Freedom Pass; night skiing
+"Telluride Ski Area, CO",CO,37.91572,-107.83895,FALSE,0,Epic,,"4,425","2,000",$229,FALSE,https://tellurideskiresort.com/,Epic Pass (7 days full Epic only)
+"Seven Oaks, IA",IA,42.02975,-93.95458,TRUE,5,Freedom Pass,,275,35,$52,TRUE,https://www.sevenoaksrec.com/,Freedom Pass; night skiing
+"Boyce Park Ski Area, PA",PA,40.45981,-79.74863,FALSE,0,Independent,,180,15,$30,TRUE,https://www.alleghenycounty.us/,County-owned park; night skiing
+"Silverton Mountain, CO",CO,37.87306,-107.65685,FALSE,0,Independent,,"3,087","1,819",$109,FALSE,https://silvertonmountain.com/,Expert-only backcountry-style; guided/unguided seasons
+"Discovery Ski Area, MT",MT,46.26529,-113.25104,FALSE,0,Independent,,"2,388","2,200",$72,FALSE,https://www.skidiscovery.com/,Independent; famous for Limelight backside
+"Beaver Mountain, UT",UT,41.97206,-111.55221,TRUE,2,Indy,,"1,700",828,$70,FALSE,https://www.skithebeav.com/,Indy Pass; oldest family-owned resort in US
+"Sunlight Mountain Resort, CO",CO,39.39232,-107.33889,TRUE,1,Indy; Freedom Pass,,"2,010",730,$85,FALSE,https://sunlightmtn.com/,Indy & Freedom Pass
+"Snow King Mountain, WY",WY,43.46515,-110.75817,TRUE,1,Indy; Powder Alliance,,"1,571",500,$85,TRUE,https://snowkingmountain.com/,Indy & Powder Alliance; night skiing
+"Buckskin Hills Ski + Tubing Hill, UT",UT,40.47898,-109.4316,FALSE,0,Independent,,120,10,$15,FALSE,[link removed],Municipal ski & tubing hill in Vernal; weekends
+"Laurel Mountain Ski Resort, PA",PA,40.16712,-79.1692,FALSE,0,Epic,,761,70,$69,TRUE,https://www.laurelmountainski.com/,Epic Pass; steepest slope in PA (Lower Wildcat); night skiing
+"Titcomb Mountain, ME",ME,44.64825,-70.17141,FALSE,0,Independent,,350,45,$25,TRUE,https://www.titcombmountain.com/,Non-profit; night skiing Tue-Sat
+"Red Lodge Mountain, MT",MT,45.18811,-109.35471,TRUE,2,Indy,,"2,400","1,635",$89,FALSE,https://www.redlodgemountain.com/,Indy Pass resort
+"Jiminy Peak Resort, MA",MA,42.5498,-73.28634,FALSE,0,Independent,,"1,150",167,$89,TRUE,https://www.jiminypeak.com/,Night skiing daily; wind turbine powered
+"Crested Butte Mountain Resort, CO",CO,38.89652,-106.94293,FALSE,0,Epic,,"3,062","1,547",$199,FALSE,https://www.skicb.com/,Epic Pass resort
+"Whaleback Mountain, NH",NH,43.59802,-72.18295,FALSE,0,Indy; Freedom Pass,,700,85,$50,TRUE,https://www.whaleback.com/,Indy & Freedom Pass; non-profit; night skiing Tue-Fri
+"Cuchara Mountain Resort, CO",CO,37.34266,-105.131,FALSE,0,Indy,,"1,562",230,$50,FALSE,https://www.cucharamountainpark.org/,Community-revived Cuchara Mountain Park; limited lift/snowcat
+"Ski Cooper, CO",CO,39.35533,-106.2865,TRUE,1,Freedom Pass; Powder Alliance,,"1,200",480,$49,FALSE,https://www.skicooper.com/,Freedom Pass & Powder Alliance; $49 weekday tickets
+"Catamount Mountain Resort, NY",MA,42.16581,-73.47862,FALSE,0,Indy,,"1,000",136,$65,TRUE,https://catamountski.com/,Indy Pass; straddles NY/MA border; night skiing
+"Monarch Mountain, CO",CO,38.51373,-106.34162,FALSE,0,Independent,,"1,162",800,$69,FALSE,https://skimonarch.com/,100% natural snow; No Name Basin expansion
+"Boston Mills Ski Resort, OH",OH,41.26443,-81.56543,FALSE,0,Epic,,240,79,$62,TRUE,https://www.bmbw.com/,Epic Pass; paired with Brandywine; night skiing
+"Mt. Holiday, MI",MI,44.74166,-85.51546,FALSE,0,Independent,,200,45,$35,TRUE,https://www.mtholiday.org/,Non-profit ski & tubing area; night skiing
+"Holimont, NY",NY,42.2697,-78.68683,FALSE,0,Independent,Hybrid,700,135,$79,FALSE,https://www.holimont.com/,Largest private ski club in North America; open to public Mon-Fri
+"Gunstock Recreation Area, NH",NH,43.53567,-71.36643,FALSE,0,Independent,,"1,340",227,$99,TRUE,https://www.gunstock.com/,County-owned; night skiing Tue-Sat
+"Devil's Head Ski Area, WI",WI,43.42245,-89.62789,FALSE,0,Independent,,500,300,$69,TRUE,https://www.devilsheadresort.com/,Highest vertical in Southern WI; night skiing
+"Hesperus Ski Area, CO",CO,37.29696,-108.05697,FALSE,0,Power Pass,Closed,700,160,,TRUE,https://www.ski-hesperus.com/,Closed for 2024-25 through 2025-26+ seasons
+"Brian Head Resort, UT",UT,37.69122,-112.84688,FALSE,0,Power Pass,,"1,548",650,$59,TRUE,https://www.brianhead.com/,"Power Pass; highest base elevation in UT (9,600 ft); night skiing Fri-Sat"
+"Campgaw Mountain Ski Area, NJ",NJ,41.05939,-74.1971,FALSE,0,Independent,,274,23,$52,TRUE,https://www.skicampgaw.com/,County park; night skiing daily
+"Mount Kato Ski Area, MN",MN,44.13034,-94.03663,FALSE,0,Indy,,240,55,$52,TRUE,https://www.mountkato.com/,Night skiing daily
+"Silver Mountain Resort, ID",ID,47.49825,-116.12898,TRUE,1,Indy; Powder Alliance,,"2,200","1,600",$85,FALSE,https://www.silvermt.com/,Indy Pass; longest single-stage gondola in North America
+"Mt Baker, WA",WA,48.85451,-121.66594,FALSE,0,Independent,,"1,500","1,000",$99,FALSE,https://www.mtbaker.us/,Independent; world-record snowfall
+"Maple Ski Ridge, NY",NY,42.81596,-74.03372,FALSE,0,Independent,,450,25,$45,TRUE,https://www.mapleskiridge.com/,Night skiing Wed-Fri
+"Perfect North Slopes, IN",IN,39.14677,-84.88718,FALSE,0,Independent,,400,100,$65,TRUE,https://perfectnorth.com/,Night skiing daily; extensive snowmaking
+"Giants Ridge Resort, MN",MN,47.56729,-92.31532,FALSE,0,Independent,,500,202,$69,FALSE,https://www.giantsridge.com/,State-owned Iron Range resort
+"Hogadon Basin Ski Area, WY",WY,42.74725,-106.34073,FALSE,0,Independent,,630,92,$46,FALSE,https://www.hogadon.net/,City-owned (Casper); Wed-Sun operations
+"Big Sky Resort, MT",MT,45.28175,-111.41594,FALSE,0,Ikon; Mountain Collective,,"4,350","5,850",$225,FALSE,https://bigskyresort.com/,Ikon & Mountain Collective; Lone Peak Tram; dynamic pricing
+"Ferguson Ridge Ski Area, OR",OR,45.27816,-117.11415,FALSE,0,Independent,,640,65,$25,FALSE,https://www.skifergi.com/,Non-profit volunteer-run; weekends & holidays
+"Lost Valley Ski Area, ME",ME,44.13996,-70.28414,FALSE,0,Freedom Pass,,240,45,$49,TRUE,https://www.lostvalleyski.com/,Indy Pass; night skiing
+"Boyne Highlands Resort, MI",MI,45.47666,-84.94344,FALSE,0,Ikon,,552,435,$95,TRUE,https://www.highlandsharborsprings.com/,The Highlands at Harbor Springs; Ikon Pass; night skiing
+"Locust Lake Village Ski Hill, PA",PA,41.14247,-75.55993,FALSE,0,Private,HOA,100,10,,FALSE,https://www.locustlakevillage.org/,Private HOA community ski hill
+"Big Boulder Ski Resort Area, PA",PA,41.04832,-75.60144,FALSE,0,Epic,,475,55,$79,TRUE,https://www.jfbb.com/,Epic Pass; paired with Jack Frost; night skiing
+"Whiteface Mountain Ski Center, NY",NY,44.36676,-73.88315,FALSE,0,Independent,,"3,430",299,$114,FALSE,https://whiteface.com/,Greatest vertical drop in Eastern US; Olympic mountain
+"White Pass Ski Area, WA",WA,46.62208,-121.39679,FALSE,0,Indy; Powder Alliance,,"2,050","1,402",$92,FALSE,https://skiwhitepass.com/,Indy Pass; Pacific Crest Trail
+"Kanc Recreation Area, NH",NH,44.05381,-71.66288,FALSE,0,Independent,,150,15,$10,TRUE,[link removed],Municipal rope tow in Lincoln; night skiing
+"Mt. Bachelor, OR",OR,43.98752,-121.68571,FALSE,0,Ikon,,"3,365","4,323",$149,FALSE,https://www.mtbachelor.com/,Ikon Pass; 360-degree skiing off volcanic cone
+"Welch Village, MN",MN,44.55564,-92.73045,FALSE,0,Independent,,360,140,$64,TRUE,https://www.welchvillage.com/,Night skiing daily
+"Powder Mountain Ski Resort, UT",UT,41.37928,-111.7618,FALSE,0,Independent,Hybrid,"2,615","5,000",$169,TRUE,https://powdermountain.com/,Independent; capped daily tickets; night skiing; new DMI lift
+"Jay Peak Resort, VT",VT,44.93641,-72.51369,FALSE,0,Indy,,"2,153",385,$105,FALSE,https://jaypeakresort.com/,Indy Pass; highest average snowfall in Eastern US
+"Breckenridge, CO",CO,39.47494,-106.07991,FALSE,0,Epic,,"3,398","2,908",$259,FALSE,https://www.breckenridge.com/,Epic Pass; 5 peaks; dynamic pricing
+"Gore Mountain, NY",NY,43.68027,-74.01808,FALSE,0,Independent,,"2,537",453,$109,TRUE,https://goremountain.com/,Largest ski area in NY; night skiing at Ski Bowl
+"Oglebay Ski and Snowboard Area, WV",WV,40.1095,-80.65204,FALSE,0,Independent,,168,12,$35,TRUE,https://oglebay.com/,Public park resort; night skiing
+"Pats Peak, NH",NH,43.15666,-71.79468,FALSE,0,Indy,,770,115,$89,TRUE,https://www.patspeak.com/,Indy Pass; 100% lit for night skiing
+"Mount Ski Gull, MN",MN,46.44553,-94.37811,FALSE,0,Independent,,300,40,$45,TRUE,https://www.mountskigull.com/,Non-profit; night skiing Thu-Fri
+"Mount Jefferson Ski Area, ME",ME,45.35433,-68.28248,FALSE,0,Independent,,432,35,$35,FALSE,https://www.skimtjefferson.com/,Independent; weekends & holidays
+"Kendall Mountain Recreation Area, CO",CO,37.81153,-107.65553,FALSE,0,Independent,,240,35,$35,FALSE,[link removed],Town-owned (Silverton); Fri-Sun operations
+"Kissing Bridge, NY",NY,42.59971,-78.65788,FALSE,0,Independent,,550,700,$62,TRUE,[link removed],Night skiing Mon-Sat
+"McIntyre Ski Area, NH",NH,43.00561,-71.4405,FALSE,0,Indy; Freedom Pass,,169,25,$42,TRUE,https://www.mcintyreskiarea.com/,City-owned (Manchester); night skiing
+"Lake City Ski Hill, CO",CO,38.01026,-107.31379,FALSE,0,Independent,,240,20,$20,FALSE,https://www.townoflakecity.co/,Town-owned Poma lift; weekends
+"The Vermont Tech Rope Tow, VT",VT,43.93649,-72.61127,FALSE,0,Independent,Private,150,10,,FALSE,https://www.vermontstate.edu/,College-operated rope tow; VTSU students and staff only
+"Pine Mountain Ski Hill, MI",MI,45.83726,-88.08684,FALSE,0,Indy,,500,160,$65,FALSE,https://www.pinemountainresort.com/,Indy Pass; historic ski jump nearby
+"Nordic Valley Resort (Wolf Mountain), UT",UT,41.3006,-111.86722,FALSE,0,Power Pass,,"1,700",450,$49,TRUE,https://www.nordicvalley.ski/,Power Pass; night skiing
+"Howelson Hill Ski Area, CO",CO,40.48159,-106.83964,FALSE,0,Independent,,440,50,$74,TRUE,https://www.steamboatsprings.net/,Oldest continuously operating ski area in North America; Ski Free Sundays
+"Winter Park Resort, CO",CO,39.87293,-105.786,FALSE,0,Ikon,,"3,060","3,081",$219,FALSE,https://www.winterparkresort.com/,Ikon Pass; Wild Spur Express upgrade
+"Mt Brighton, MI",MI,42.53964,-83.80899,FALSE,0,Epic,,230,130,$65,TRUE,https://www.mtbrighton.com/,Epic Pass; night skiing daily
+"Big Rock Mountain, ME",ME,46.52387,-67.82191,FALSE,0,Indy,,980,120,$49,TRUE,https://www.bigrockmaine.com/,Indy Pass; non-profit; night skiing Fri
+"Thrill Hills, ND",ND,46.53169,-97.93852,FALSE,0,Indy,,150,20,$40,FALSE,,Inactive/closed ski hill in Fort Ransom
+"Frost Fire Park, ND",ND,48.91093,-98.06702,FALSE,0,Indy,,330,40,$45,FALSE,https://www.frostfirepark.org/,Non-profit; Fri-Sun operations
+"Mt. Hood Meadows Ski Resort, OR",OR,45.3398,-121.66482,FALSE,0,Indy,,"2,777","2,150",$119,TRUE,https://www.skihood.com/,Indy Pass; night skiing Wed-Sun
+"Bogus Basin Mountain Recreation Area, ID",ID,43.76903,-116.09322,FALSE,0,Freedom Pass; Powder Alliance,,"1,800","2,600",$79,TRUE,https://bogusbasin.org/,Non-profit; night skiing daily
+"Belleayre Mountain Ski Center, NY",NY,42.12894,-74.50248,FALSE,0,Independent,,"1,404",175,$99,FALSE,https://www.belleayre.com/,State-owned (ORDA); gondola access
+"Jackson Creek Summit, MI",MI,46.50357,-89.97361,FALSE,0,Indy,,638,400,$75,FALSE,https://snowriver.com/,Part of Snowriver Mountain Resort
+"Ascutney Outdoors, VT",VT,43.46247,-72.46388,FALSE,0,Independent,,475,35,$25,FALSE,https://www.ascutneyoutdoors.org/,Community non-profit T-bar & backcountry
+"Bellows Falls Ski Tow, VT",VT,43.12836,-72.45457,FALSE,0,Independent,,150,10,$0,FALSE,,Free community rope tow (snow-dependent)
+"Camelback Mountain Resort, PA",PA,41.0486,-75.35092,FALSE,0,Ikon,,800,166,$79,TRUE,https://www.camelbackresort.com/,Ikon Pass; night skiing daily
+"Homewood Ski Area, CA",CA,39.07794,-120.17299,FALSE,0,Independent,,"1,650","1,260",$119,FALSE,https://www.skihomewood.com/,Lake Tahoe views; check seasonal operating status
+"Bear Valley, CA",CA,38.48488,-120.04887,FALSE,0,Indy; Powder Alliance,,"1,900","1,680",$109,FALSE,https://www.bearvalley.com/,Cali Pass; Highway 4
+"Mount Southington Ski Area, CT",CT,41.58137,-72.92914,FALSE,0,Freedom Pass,,425,51,$62,TRUE,https://www.mountsouthington.com/,Night skiing daily
+"Wintergreen Ski Resort, VA",VA,37.9179,-78.93956,FALSE,0,Indy,,"1,003",129,$89,TRUE,https://www.wintergreenresort.com/,Night skiing Fri-Sat
+"Okemo Mountain, VT",VT,43.40859,-72.73278,FALSE,0,Epic,,"2,200",667,$159,FALSE,https://www.okemo.com/,Epic Pass resort
+"Alpine Valley Resort, WI",WI,42.73342,-88.42738,FALSE,0,Independent,,388,90,$65,TRUE,https://www.alpinevalleyresort.com/,Night skiing daily
+"Nub's Nob, MI",MI,45.46706,-84.90147,TRUE,1,Indy,,427,248,$79,TRUE,https://www.nubsnob.com/,Indy Pass; night skiing Wed-Sat
+"Mount Prospect Ski Tow, NH",NH,44.45592,-71.57392,FALSE,0,Independent,Closed,200,15,,FALSE,,Small/historic community rope tow; Dormant since 2021
+"Bromley Mountain Ski Resort, Bromley Mountain, VT",VT,43.22073,-72.93753,FALSE,0,Independent,,"1,334",178,$94,FALSE,https://www.bromley.com/,Southern-facing slopes
+"Song Mountain Resort, NY",NY,42.77076,-76.16198,FALSE,0,Independent,,700,93,$65,TRUE,https://www.skicny.com/,Night skiing Tue-Sat
+"Wasatch Peaks Ranch, UT",UT,41.09662,-111.83233,FALSE,0,Private,Private,"4,000","3,000",,FALSE,https://www.wasatchpeaksranch.com/,Ultra-exclusive private ski community
+"Palisades Tahoe Olympic Valley, CA",CA,39.19191,-120.25513,FALSE,0,Ikon,,"2,850","3,600",$229,FALSE,https://www.palisadestahoe.com/,Ikon Pass; Base to Base Gondola to Alpine Meadows
+"Campton Mountain, NH",NH,43.86631,-71.60984,FALSE,0,Independent,,300,25,$25,TRUE,[link removed],Community ski hill; night skiing
+"Powder Ridge Ski Area, CT",CT,41.50225,-72.73887,FALSE,0,Independent,,550,80,$59,TRUE,https://powderridgepark.com/,Year-round snowflex & winter snow; night skiing
+"The Summit at Snoqualmie, WA",WA,47.42084,-121.42132,FALSE,0,Ikon,,"2,280","1,994",$109,TRUE,https://www.summitatsnoqualmie.com/,Ikon Pass; 4 base areas including Alpental; night skiing
+"Cannon Mountain, NH",NH,44.16953,-71.70188,FALSE,0,Indy,,"2,180",285,$99,FALSE,https://www.cannonmt.com/,State-owned (Franconia Notch); Indy Pass
+"Sundown Mountain Resort, IA",IA,42.51662,-90.82291,FALSE,0,Indy,,475,55,$59,TRUE,https://www.sundownmtn.com/,Indy Pass; night skiing daily
+"Bridger Bowl, MT",MT,45.81585,-110.91359,TRUE,2,Independent,,"2,600","2,000",$89,FALSE,https://bridgerbowl.com/,Non-profit; Ridge terrain requires avalanche transceiver
+"Utah Olympic Park, UT",UT,40.70803,-111.56533,FALSE,0,Independent,Training,500,30,,FALSE,https://utaholympiclegacy.org/,Olympic training venue; $148 coached airbag sessions; no public lift skiing
+"Hickory Ski Center, NY",NY,43.47427,-73.81705,FALSE,0,Independent,,"1,200",250,$55,FALSE,[link removed],100% natural snow; surface lifts; weekends
+"Missaukee Mountain, MI",MI,44.3923,-85.22792,FALSE,0,Independent,,250,30,$20,FALSE,[link removed],County-owned; weekends only; natural snow
+"Paul Bunyan, WI",WI,45.32553,-88.52427,FALSE,0,Indy,,150,15,$30,FALSE,,Small/historic local ski hill
+"Bryce Resort, VA",VA,38.81373,-78.76671,FALSE,0,Indy,,500,25,$69,TRUE,https://bryceresort.com/,Indy Pass; night skiing Fri-Sat
+"Cazenovia Ski Club, NY",NY,42.97715,-75.8527,FALSE,0,Indy,Private,350,35,,TRUE,[link removed],Private non-profit ski club; $740 membership required or Indy pass
+"Massanutten Resort, VA",VA,38.39785,-78.76048,FALSE,0,Indy,,"1,110",82,$79,TRUE,https://www.massresort.com/,Indy Pass; night skiing daily
+"White Pine Resort, WY",WY,42.973,-109.75102,TRUE,1,Indy,,"1,100",370,$58,FALSE,https://www.whitepineski.com/,Indy Pass; Fri-Sun operations
+"Badger Mountain Ski Area, WA",WA,47.61128,-120.12962,FALSE,0,Independent,,380,20,$15,FALSE,[link removed],Non-profit volunteer-run; weekends & holidays
+"Pine Creek Ski Area, WY",WY,42.10297,-110.82883,FALSE,0,Independent,,"1,400",350,$50,FALSE,https://www.pinecreekskiresort.com/,Thu-Sun operations
+"Snow Valley Mountain Resort, CA",CA,34.21448,-117.0363,FALSE,0,Independent,,"1,041",240,$99,TRUE,https://www.bigbearmountainresort.com/,Ikon Pass; part of Big Bear Mountain Resort; night skiing
+"Sunrise Park Resort, AZ",AZ,33.95546,-109.56691,FALSE,0,Independent,,"1,800",800,$95,FALSE,https://www.sunrise.ski/,Owned by White Mountain Apache Tribe; Indy Pass
+"Dodge Ridge Ski Area, CA",CA,38.18992,-119.93933,FALSE,0,Indy; Powder Alliance,,"1,600",862,$109,FALSE,https://www.dodgeridge.com/,Cali Pass; Indy Pass
+"Bottineau Winter Park, ND",ND,48.95052,-100.47194,FALSE,0,Indy,,180,35,$38,TRUE,[link removed],Indy Pass; night skiing Fri
+"Triangle Sports Area, WI",WI,44.51098,-87.95001,FALSE,0,Independent,,85,10,$15,TRUE,https://greenbaywi.gov/,City-owned (Green Bay); night skiing
+"Oak Mountain Ski Center, NY",NY,43.51719,-74.36216,FALSE,0,Independent,,650,46,$55,FALSE,https://www.oakmountainski.com/,Fri-Sun operations
+"Yawgoo Valley Ski Area, RI",RI,41.51703,-71.52976,FALSE,0,Freedom Pass,,245,30,$55,TRUE,https://yawgoo.com/,Only ski area in Rhode Island; night skiing
+"Treetops Sylvan Resort, MI",MI,45.03808,-84.59176,FALSE,0,Indy,,225,80,$55,TRUE,https://www.treetops.com/,Indy Pass; night skiing
+"Ski Land (Mt Aurora), AK",AK,65.04578,-147.40992,FALSE,0,Indy,,"1,027",530,$55,FALSE,https://www.skiland.org/,Northernmost chairlift in North America; Thu-Sun
+"Plumtree, IL",IL,42.16597,-89.89081,FALSE,0,Independent,HOA,210,20,,FALSE,https://www.golakecarroll.com/,Private HOA facility (Lake Carroll); tubing hill
+"Dixie Summit, OR",OR,44.53821,-118.5977,FALSE,0,Independent,,150,15,,FALSE,,Oregon's smallest ski area; sporadic tow operation; historically $5 when running
+"June Mountain, CA",CA,37.75366,-119.07566,FALSE,0,Ikon,,"2,590","1,500",$139,FALSE,https://www.junemountain.com/,Ikon Pass; kids 12 & under ski free
+"Snowshoe Mountain, WV",WV,38.42216,-79.99334,FALSE,0,Ikon,,"1,500",257,$139,TRUE,https://www.snowshoemtn.com/,Ikon Pass; upside-down resort; night skiing at Silver Creek
+"Ski Ward, MA",MA,42.30001,-71.68111,FALSE,0,Indy,,220,45,$58,TRUE,https://www.skiward.com/,Night skiing daily
+"Camp Ethan Allen, VT",VT,44.47648,-72.9448,FALSE,0,Private,Military,500,50,,FALSE,https://vt.public.ng.mil/,Closed to public; active military training installation
+"Mulligan's Hollow, MI",MI,43.05618,-86.23915,FALSE,0,Independent,,130,10,$20,TRUE,[link removed],Non-profit community hill; night skiing
+"Proctor Ski Area, NH",NH,43.43085,-71.83045,FALSE,0,Independent,Private,350,40,,FALSE,https://www.proctoracademy.org/,Private boarding school ski area (Proctor Academy)
+"Mountain Green, UT",UT,41.165,-111.72842,FALSE,0,Private,Private,200,20,,FALSE,,Small/private community hill
+"Mt. Baldy, CA",CA,34.27243,-117.61025,FALSE,0,Independent,,"2,100",800,$99,FALSE,https://mtbaldyresort.com/,Closest major ski area to Los Angeles
+"Powers Bluff, WI",WI,44.52977,-90.07175,FALSE,0,Independent,,250,20,$20,FALSE,https://www.woodcountywi.gov/,County-owned park; weekends
+"Little Switzerland, WI",WI,43.3383,-88.2807,FALSE,0,Freedom Pass,,200,50,$55,TRUE,https://www.littleswitz.com/,Indy Pass; night skiing daily
+"Granlibakken Ski Resort, CA",CA,39.15436,-120.15378,FALSE,0,Independent,,300,74,$40,FALSE,https://granlibakken.com/,Historic Tahoe resort; Fri-Sun & holidays
+"Diamond Peak, NV",NV,39.25359,-119.91605,FALSE,0,Independent,,"1,840",655,$139,FALSE,https://www.diamondpeak.com/,Community-owned (Incline Village); Lake Tahoe views
+"Colorado Adventure Park, CO",CO,39.93792,-105.81799,FALSE,0,None,Tubing,100,15,$35,TRUE,https://coloradoadventurepark.com/,Snow tubing hill in Fraser (no alpine skiing)
+"Thunder Ridge, NY",NY,41.50829,-73.58098,FALSE,0,Independent,,500,100,$60,TRUE,https://thunderridgeski.com/,Night skiing daily; Metro-North train access
+"Keyes Peak Ski Area, WI",WI,45.89536,-88.29909,FALSE,0,Independent,,220,20,$20,TRUE,https://www.florencecountywi.com/,County-owned; Fri-Sun & night skiing
+"Silver Mountain, MI",MI,45.88944,-84.82932,FALSE,0,Independent,,200,15,,FALSE,,Small/historic local ski hill in Upper Peninsula
+"Steeplechase Ski & Snowboard, MN",MN,44.245,-92.51437,FALSE,0,Freedom Pass,,220,35,$55,FALSE,,Newer MN hill near Rochester
+"Big Creek Ski Area, OH",OH,41.64709,-81.18388,FALSE,0,Independent,Private,150,20,,FALSE,https://www.clevelandskiclub.com/,Private club (Cleveland Ski Club); $290 membership required
+"Swiss Valley Ski Lodge, MI",MI,41.95285,-85.82502,FALSE,0,Indy,,225,60,$65,TRUE,https://www.skiswissvalley.com/,Indy Pass; night skiing daily
+"Badger Pass Ski Area, CA",CA,37.65917,-119.66232,FALSE,0,Independent,,800,90,$62,FALSE,https://www.travelyosemite.com/,Inside Yosemite National Park; oldest ski area in CA
+"Coffee Mill, MN",MN,44.36049,-92.0426,FALSE,0,Independent,,425,45,$50,FALSE,https://www.coffeemillski.com/,Wed-Sun operations overlooking Mississippi River
+"Beartown Ski Area, NY",NY,44.76407,-73.5837,FALSE,0,Independent,,150,15,$25,TRUE,[link removed],Non-profit volunteer-run; Fri night & weekends
+"Wachusett Mountain Ski Area, MA",MA,42.49561,-71.88679,FALSE,0,Independent,,"1,000",112,$82,TRUE,https://www.wachusett.com/,Night skiing daily; MBTA commuter rail access
+"Sunday River, ME",ME,44.46687,-70.87441,FALSE,0,Ikon; Mountain Collective,,"2,340",884,$81,TRUE,https://www.sundayriver.com/,Ikon & Mountain Collective; Barker 6 & Jordan 8 lifts; night skiing Fri-Sat
+"Snow Summit, CA",CA,34.22764,-116.8905,FALSE,0,Ikon,,"1,209",240,$139,TRUE,https://www.bigbearmountainresort.com/,Ikon Pass; part of Big Bear Mountain Resort; night skiing
+"Dynamite Hill, NY",NY,43.65908,-73.79694,FALSE,0,Independent,,100,10,$0,TRUE,[link removed],Free municipal rope tow in Chestertown; night skiing
+"Big Valley, MI",MI,46.33505,-85.52221,FALSE,0,Independent,,100,10,$25,FALSE,,Small beginner/tubing hill near Newberry; weekends
+"Crystella Ski Hill, MI",MI,46.09269,-88.34082,FALSE,0,Independent,,120,15,$15,FALSE,https://www.crystalfalls.org/,City-owned volunteer-run rope tow; Jan-Mar
+"Cooper Spur Ski Area, OR",OR,45.4125,-121.6054,FALSE,0,Indy,,350,50,$52,TRUE,https://www.cooperspur.com/,Sister resort to Mt. Hood Meadows; night skiing
+"Pajarito Mountain, NM",NM,35.89093,-106.39257,FALSE,0,Power Pass; Freedom Pass,,"1,440",750,$59,FALSE,https://www.pajarito.ski/,Power Pass; Fri-Sun operations
+"Spirit Mountain, MN",MN,46.71384,-92.21406,TRUE,1,Indy,,700,175,$79,TRUE,https://www.spiritmt.com/,City-owned (Duluth); night skiing
+"Cataloochee Ski Area, NC",NC,35.55875,-83.08958,FALSE,0,Indy,,740,50,$59,TRUE,https://cataloochee.com/,Indy Pass; night skiing daily
+"Sault Seal, MI",MI,46.47604,-84.34548,FALSE,0,Independent,,150,15,$20,TRUE,https://www.saultcity.com/,City-owned tubing & ski hill; night skiing
+"Soda Springs, CA",CA,39.31916,-120.38422,FALSE,0,Independent,,650,200,$75,FALSE,https://www.skisodasprings.com/,Power Pass; family & tubing resort
+"Cockaigne Ski Resort, NY",NY,42.26445,-79.16645,FALSE,0,Independent,,430,100,$49,TRUE,[link removed],Night skiing Wed-Sat
+"Camp 10, WI",WI,45.55015,-89.50403,FALSE,0,Indy,,250,50,$45,FALSE,[link removed],Thu-Sun operations
+"Liberty Mountain Resort, PA",PA,39.75909,-77.36847,FALSE,0,Epic,,620,100,$75,TRUE,https://www.libertymountainresort.com/,Epic Pass; night skiing daily
+"Chester Bowl, MN",MN,46.8124,-92.09666,FALSE,0,Independent,,175,15,$10,TRUE,https://www.chesterbowl.org/,Non-profit municipal park; night skiing
+"Eagle Point, UT",UT,38.32223,-112.37802,FALSE,0,Indy,Closed,"1,500",650,,FALSE,https://www.eaglepointresort.com/,Closed for 2026-27 season
+"Snow Park at Alpine Hills, IL",IL,42.2593,-89.03149,FALSE,0,Independent,,50,5,$17,TRUE,https://rockfordparkdistrict.org/,Park district terrain park & tubing; night skiing
+"Northampton Park, NY",NY,43.18541,-77.87542,FALSE,0,Independent,,150,15,$15,FALSE,https://www.monroecounty.gov/,County-owned park; weekends
+"Big Bear Mountain, CA",CA,34.21973,-116.8605,FALSE,0,Ikon,,"1,665",198,$139,FALSE,https://www.bigbearmountainresort.com/,Ikon Pass; Bear Mountain base area
+"Mount Ashland, OR",OR,42.08326,-122.71284,FALSE,0,Indy; Freedom Pass,,"1,150",240,$69,TRUE,https://www.mtashland.com/,Indy & Freedom Pass; non-profit; night skiing Thu-Fri
+"Boreal Mountain Resort, CA",CA,39.33145,-120.34812,FALSE,0,Independent,,500,380,$99,TRUE,https://www.rideboreal.com/,Night skiing daily until 8pm
+"Royal Mountain, NY",NY,43.08362,-74.50713,FALSE,0,Independent,,550,40,$50,FALSE,https://www.royalmountain.com/,Weekends & holidays
+"Donner Ski Ranch, CA",CA,39.32132,-120.33698,FALSE,0,Indy,,750,505,$99,FALSE,https://www.donnerskiranch.com/,Indy Pass; oldest continuously operating in Tahoe
+"Lakeridge, CT",CT,41.87389,-73.10077,FALSE,0,Independent,HOA,250,20,,FALSE,[link removed],Private HOA community ski hill
+"Hickory Hills, MI",MI,44.7691,-85.66583,FALSE,0,Independent,,240,35,$25,TRUE,https://www.traversecitymi.gov/,City-owned (Traverse City); night skiing
+"Timber Ridge Ski Area, MI",MI,42.39139,-85.78159,FALSE,0,Independent,,250,50,$50,TRUE,https://www.timberridgeski.com/,Night skiing Tue-Sat
+"Otis Ridge, MA",MA,42.19546,-73.10131,FALSE,0,Independent,,400,60,$45,TRUE,https://www.otisridge.com/,Night skiing Wed-Sat
+"Winterplace Ski Resort, WV",WV,37.59514,-81.11927,FALSE,0,Indy,,603,90,$75,TRUE,https://www.winterplace.com/,Indy Pass; night skiing daily
+"Beech Mountain Resort, NC",NC,36.18888,-81.87949,FALSE,0,Freedom Pass,,830,98,$65,TRUE,https://www.beechmountainresort.com/,Freedom Pass; highest ski resort in Eastern US; night skiing
+"Lonesome Pine Trails, ME",ME,47.24245,-68.59487,FALSE,0,Independent,,500,40,$25,TRUE,[link removed],Volunteer-run; night skiing Wed & Fri-Sat
+"Camillus, NY",NY,43.03577,-76.28538,FALSE,0,Independent,,150,10,$10,TRUE,https://www.townofcamillus.com/,Town-owned community ski hill; night skiing
+"Val Bialas Ski Center, NY",NY,43.08451,-75.24995,FALSE,0,Independent,,250,20,$20,TRUE,https://www.cityofutica.com/,City-owned (Utica); night skiing
+"Whitetail Resort, PA",PA,39.74369,-77.93768,FALSE,0,Epic,,935,120,$79,TRUE,https://www.skiwhitetail.com/,Epic Pass; night skiing daily
+"Cosmic Hill, VT",VT,44.25448,-72.75198,FALSE,0,Private,Private,150,10,,FALSE,,Small/private hill; invite only
+"Bluewood, WA",WA,46.07638,-117.85119,FALSE,0,Indy,,"1,125",355,$72,FALSE,https://www.bluewood.com/,Indy Pass; Wed-Sun operations
+"China Peak Mountain Resort, CA",CA,37.22644,-119.15805,FALSE,0,Indy; Powder Alliance,,"1,679","1,400",$109,FALSE,https://www.skichinapeak.com/,Indy & Powder Alliance; Cali Pass
+"Snowy Range, WY",WY,41.3377,-106.18015,FALSE,0,Independent,,990,250,$65,FALSE,https://www.snowyrangeski.com/,Independent; Medicine Bow Mountains
+"Petoskey Winter Sports Park, MI",MI,45.37597,-84.94497,FALSE,0,Independent,,100,10,$0,TRUE,https://www.petoskey.us/,Free city-owned sledding/ski park; night skiing
+"Paoli Peaks, IN",IN,38.55778,-86.51028,FALSE,0,Epic,,300,65,$65,TRUE,https://www.paolipeaks.com/,Epic Pass; night skiing
+"Powderhorn, CO",CO,39.06057,-108.1522,FALSE,0,Indy,,"1,650","1,600",$89,FALSE,https://www.powderhorn.com/,Indy Pass; Grand Mesa
+"Swain Ski & Snowboard Resort, NY",NY,42.47311,-77.85496,FALSE,0,Indy,,650,130,$65,TRUE,https://www.swain.com/,Indy Pass; night skiing
+"Ski Apache, NM",NM,33.39427,-105.80119,FALSE,0,Independent,,"1,900",750,$109,FALSE,https://www.skiapache.com/,Owned by Mescalero Apache Tribe
+"Alta Sierra Ski Resort, CA",CA,35.71003,-118.55931,FALSE,0,Independent,,600,75,$59,FALSE,https://www.altasierra.com/,Southern Sierra; Thu-Sun operations
+"The Homestead, MI",MI,44.91629,-85.96508,FALSE,0,Independent,,320,16,$45,TRUE,https://www.thehomesteadresort.com/,Lake Michigan views; Thu-Sun
+"Holiday Mountain, NY",NY,41.62767,-74.61073,FALSE,0,Independent,,400,37,$50,TRUE,[suspicious link removed],Night skiing Wed-Sat
+"Mount Itasca, MN",MN,47.284,-93.44891,FALSE,0,Independent,,170,20,$20,TRUE,https://www.mtitasca.com/,Non-profit; biathlon & alpine; night skiing
+"Arizona Snowbowl, AZ",AZ,35.32924,-111.69799,FALSE,0,Power Pass,,"2,300",777,$119,FALSE,https://www.snowbowl.ski/,"Power Pass; highest lift in AZ (11,500 ft); dynamic pricing"
+"Snow Trails, OH",OH,40.67107,-82.50187,FALSE,0,Independent,,300,80,$62,TRUE,https://www.snowtrails.com/,First commercial ski area in Ohio; night skiing
+"Chestnut Ridge, NY",NY,42.72205,-78.74579,FALSE,0,Independent,,150,15,$0,FALSE,https://www3.erie.gov/,County park; free tow rope when snow permits
+"Red River Ski Area, NM",NM,36.70077,-105.40867,FALSE,0,Indy; Freedom Pass,,"1,600",209,$99,FALSE,https://www.redriverskiarea.com/,Indy & Freedom Pass
+"Hurricane Ridge, WA",WA,47.97098,-123.49448,FALSE,0,Independent,,700,120,$45,FALSE,https://hurricaneridge.com/,Inside Olympic National Park; weekends only
+"Sandia Peak Ski Area, NM",NM,35.20141,-106.42333,FALSE,0,Power Pass,,"1,700",200,$69,FALSE,https://www.sandiapeak.com/,Power Pass; tramway access from Albuquerque
+"Mount Lemmon Ski Valley, AZ",AZ,32.44574,-110.78049,FALSE,0,Independent,,950,200,$70,FALSE,https://www.skithelemmon.com/,Southernmost ski area in US; natural snow
+"Deer Mountain Village, SD",SD,44.30843,-103.81844,FALSE,0,Private,Private,850,200,,FALSE,https://deermountainvillage.com/,Private residential ski community
+"Christie Mountain Ski Area, WI",WI,45.50755,-91.38342,FALSE,0,Indy,,350,45,$49,TRUE,https://www.christiemountain.com/,Indy Pass; night skiing Fri-Sat
+"Otsego Club, MI",MI,45.03208,-84.65095,FALSE,0,Private,Private,300,65,,TRUE,https://otsegoclub.com/,Private resort & ski club; members & lodging guests
+"Blue Hills Ski Area, MA",MA,42.21528,-71.11917,FALSE,0,Independent,,309,60,$59,TRUE,https://bluehillsboston.com/,Closest ski area to Boston; night skiing
+"Meany Lodge, WA",WA,47.2786,-121.31957,FALSE,0,Independent,Private,450,45,,FALSE,https://www.mountaineers.org/,Private club (The Mountaineers); hike/snowcat access; $750
+"Mt. Shasta Ski Park, CA",CA,41.32734,-122.20077,FALSE,0,Indy; Powder Alliance,,"1,390",425,$89,TRUE,https://www.skipark.com/,Indy & Powder Alliance; night skiing Fri-Sat
+"Trollhaugen Ski Area, WI",WI,45.34961,-92.62196,FALSE,0,Indy,,260,86,$60,TRUE,https://trollhaugen.com/,Indy Pass; night skiing daily
+"Timberline Mountain, WV",WV,39.03652,-79.39684,FALSE,0,Independent,,"1,000",100,$79,TRUE,https://timberlinemountain.com/,High-speed 6-pack; night skiing Fri-Sat
+"Crescent Hill, IA",IA,41.39437,-95.86208,FALSE,0,Independent,,300,30,$49,TRUE,[link removed],Mt. Crescent; county-owned; night skiing
+"Ski Snowstar, IL",IL,41.42458,-90.7475,TRUE,1,Indy,,262,28,$49,TRUE,https://www.skisnowstar.com/,Indy Pass; night skiing
+"Covington Ski Hill, MI",MI,46.54461,-88.55783,FALSE,0,Independent,,150,15,$0,FALSE,,Small/historic local ski hill; Sat-Sun only
+"Pebble Creek, ID",ID,42.77376,-112.15168,FALSE,0,Indy,,"2,200","1,100",$68,TRUE,https://pebblecreekskiarea.com/,Indy Pass; night skiing Wed-Sat
+"Mountain High, CA",CA,34.37005,-117.68953,FALSE,0,Indy; Powder Alliance,,"1,600",290,$119,TRUE,https://www.mthigh.com/,Indy & Powder Alliance; night skiing
+"Forest Springs, WI",WI,45.35728,-90.22093,FALSE,0,Independent,Private,150,15,$15,FALSE,https://www.forestsprings.us/,Christian camp ski hill; public during designated days
+"Ridin-Hy, NY",NY,43.63267,-73.74002,FALSE,0,Independent,Lodging,150,15,,FALSE,https://ridinhy.com/,"All-inclusive ranch; lodging required (typically 2-night min around $1,000)"
+"Skaneateles Ski Club, NY",NY,42.91564,-76.33189,FALSE,0,Independent,Private,300,25,,TRUE,[link removed],Private ski club; $350 membership required
+"Double H Ranch (Hidden Valley), NY",NY,43.37595,-73.78972,FALSE,0,Private,Private,150,15,,FALSE,https://www.doublehranch.org/,Private camp for seriously ill children; not public
+"Sky Tavern, NV",NV,39.33687,-119.87273,FALSE,0,Independent,,600,140,$0,FALSE,https://skytavern.org/,Non-profit junior ski program; community access
+"Kewaunee County Winter Park, WI",WI,44.46031,-87.55902,FALSE,0,Independent,,150,20,$20,TRUE,https://www.kewauneeco.org/,County-owned; tubing & ski hill; night skiing
+"Kettlebowl, WI",WI,45.27181,-88.90008,FALSE,0,Independent,,325,30,$15,FALSE,[link removed],Volunteer-run; weekends only
+"Easton Ski Area, MA",MA,42.53991,-72.59555,FALSE,0,Independent,Private,100,10,,FALSE,,Small/historic local ski hill; Students and staff only
+"Mount Ashwabay, WI",WI,46.77568,-90.89685,FALSE,0,Independent,,317,65,$35,TRUE,https://www.mtashwabay.org/,Non-profit; Lake Superior views; night skiing
+"Turner Mountain, MT",MT,48.60632,-115.64145,FALSE,0,Independent,,"2,110","1,000",$50,FALSE,https://skiturner.com/,Non-profit volunteer-run; Fri-Sun operations
+"Marquette Mountain, MI",MI,46.50833,-87.42,FALSE,0,Indy,,600,169,$65,TRUE,https://marquettemountain.com/,Indy Pass; night skiing
+"Snow Ridge, NY",NY,43.6398,-75.42063,FALSE,0,Indy,,500,130,$50,TRUE,https://snowridge.com/,Indy Pass; lake-effect snow capital; night skiing Thu-Fri
+"Coppervale, CA",CA,40.34551,-120.90423,FALSE,0,Independent,,750,50,$25,FALSE,https://www.lassencollege.edu/,Owned by Lassen Community College; Tue/Thu/Sat/Sun
+"Maverick Mountain Ski Area, MT",MT,45.43406,-113.12768,FALSE,0,Independent,,"2,020",255,$55,FALSE,https://www.skimaverick.com/,Thu-Sun operations
+"Bear Paw Ski Bowl, MT",MT,48.1642,-109.67016,FALSE,0,Independent,,900,80,$30,FALSE,https://www.skibearpaw.com/,Volunteer-run; weekends only
+"Yellowstone Club, MT",MT,45.23966,-111.43264,FALSE,0,Private,Private,"2,700","2,900",,FALSE,https://yellowstoneclub.com/,Ultra-exclusive private ski & golf community
+"Mt. Eustis, NH",NH,44.29715,-71.77577,FALSE,0,Independent,,225,15,$5,TRUE,https://www.mteustis.org/,Non-profit community rope tow; night skiing
+"Showdown, MT",MT,46.83607,-110.70837,FALSE,0,Indy,,"1,400",640,$69,FALSE,https://www.showdownmontana.com/,Indy Pass; Wed-Sun operations
+"Adventure Mountain, MI",MI,46.77189,-89.09017,FALSE,0,Independent,,250,40,$25,FALSE,,Small community hill in Greenland; natural snow
+"Tussey Mountain, PA",PA,40.76839,-77.75262,FALSE,0,Indy,,520,38,$49,TRUE,https://www.tusseymountain.com/,Indy Pass; night skiing daily
+"Crystal Ridge, WI",WI,42.92042,-88.01628,FALSE,0,Freedom Pass,,200,35,$49,TRUE,[link removed],Freedom Pass; night skiing; built on former landfill
+"Moose Mountain, AK",,64.9406,-147.9906,FALSE,0,Indy,,"1,300",750,$55,FALSE,https://www.shredthemoose.com/,Indy Pass; heated bus lift instead of chairlifts
+Loch Lomond,ON,48.3069,-89.3353,TRUE,1,Indy,,750,60,$65,TRUE,https://www.lochlomond.ca/,"Indy Pass; Ontario, Canada; night skiing"
